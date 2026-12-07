@@ -91288,5 +91288,915 @@
       "Cilia"
     ],
     "first_seen": "2026-11-30"
+  },
+  {
+    "pmid": "43132608",
+    "title": "Low vision rehabilitation and ophthalmic features in clinically diagnosed Bardet-Biedl syndrome: a tertiary center experience.",
+    "authors": "Onaran Uner Z, Bicer Karaca O, Subasi Y, Sahli E.",
+    "journal": "Ophthalmic genetics",
+    "date": "2026-12-03",
+    "ai_summary": "Gene: BBS10\nFinding: BBS10 was the most frequently mutated gene (9/19, 47.4%) among patients with available genetic data, and all patients had retinal dystrophy with severe visual impairment, though individualized low-vision aids improved near acuity.\nDisease: Bardet-Biedl syndrome",
+    "source_link": "https://doi.org/10.1080/13816810.2026.2772367",
+    "genes": [
+      "BBS10"
+    ],
+    "diseases": [
+      "Bardet-Biedl syndrome",
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43135006",
+    "title": "Atypical Presentations of Adult Dominant Polycystic Kidney Disease With Ciliary Variant Candidates: A Case Series.",
+    "authors": "Moinuddin I, Ahmed AK, Moinuddin I.",
+    "journal": "Case reports in nephrology",
+    "date": "2026-12-03",
+    "ai_summary": "Gene: IFT122, GLI3, IFT140\nFinding: In a case series of patients with ADPKD-spectrum cystic disease, novel monoallelic variants in IFT122 and GLI3 were identified in two patients, and a monoallelic truncating IFT140 variant was found in a third whose presentation was more consistent with acquired cystic kidney disease, supporting a possible two-hit model in which monoallelic ciliary-signaling defects contribute to cyst formation with variable penetrance.\nDisease: ADPKD-spectrum cystic disease / acquired cystic kidney disease (ACKD)",
+    "source_link": "https://doi.org/10.1155/crin/7843922",
+    "genes": [
+      "DNAJB11",
+      "GLI3",
+      "IFT122",
+      "IFT140",
+      "PKD1",
+      "PKD2"
+    ],
+    "diseases": [
+      "Cilia",
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43107285",
+    "title": "A Possible Pseudociliopathy in a Patient With Retinitis Pigmentosa and Compound Heterozygous GNB3 Variants: A Case Report.",
+    "authors": "Ramirez Gandia AI, Garcia M, Izquierdo N.",
+    "journal": "Cureus",
+    "date": "2026-10-29",
+    "ai_summary": "Gene: GNB3\nFinding: A 20-year-old male with a retinitis pigmentosa-like retinal phenotype (optic disc pallor, vessel attenuation, bone-spicule pigmentation, retinal nerve fiber layer thinning, severe visual field loss) carried compound heterozygous GNB3 variants of uncertain significance, c.667del (p.Thr223Leufs*39) and c.680C>T (p.Ser227Leu) in trans, suggesting the GNB3 phenotypic spectrum may extend beyond previously described stationary retinal disorders.\nDisease: Retinitis pigmentosa (proposed \"pseudociliopathy\" phenocopy)",
+    "source_link": "https://doi.org/10.7759/cureus.118795",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Ciliopathy",
+      "Retinitis pigmentosa"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43124162",
+    "title": "Molecular heterogeneity of the transition zone defines cilia states in mammalian multiciliated cells.",
+    "authors": "Choi M, Sirotkin I, Park H, Lou Z, Wan B, Chiu PCN, Chan KKL, Lu H, Liu Z, Gao Y, Gao B, Chen NP, Ni T, He M.",
+    "journal": "Science advances",
+    "date": "2026-12-02",
+    "ai_summary": "The study mapped the molecular architecture of the ciliary transition zone across four types of mammalian multiciliated cells using expansion microscopy, STED microscopy, and in situ cryo-electron tomography. While peripheral transition zone filter proteins were broadly expressed, microtubule-associated components differed between sensory and motile cilia: motile cilia transition zones contained a distinct inner scaffold (CAPSL) and the linker ECT2L, whereas sensory cilia lacked these and instead showed an expanded CEP131 region at the base. These findings establish the transition zone as an intrinsically heterogeneous scaffold whose architecture is linked to tissue-specific cilia functions and the pleiotropic manifestations of ciliopathies.",
+    "source_link": "https://doi.org/10.1126/sciadv.aek2611",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43118255",
+    "title": "Regulation of FGF/MAPK signaling at the primary cilium base controls the proliferation-neurogenesis balance in human cerebellar organoids.",
+    "authors": "Brunetti L, Wiegering A, Anselme I, Vu MN, Pollara L, Grappin M, Catala M, Saulnier O, Antoniewski C, Valente EM, Schneider-Maunoury S, Vesque C.",
+    "journal": "PLoS biology",
+    "date": "2026-12-01",
+    "ai_summary": "Gene: RPGRIP1L\nFinding: Loss of RPGRIP1L in human cerebellar organoids causes prolonged FGF/MAPK overactivation at the primary cilium base, driving increased progenitor proliferation, impaired neurogenesis, and reduced Purkinje cell markers, all of which are rescued by pharmacological FGF receptor inhibition without correcting the ciliary defects.\nDisease: Joubert syndrome (cerebellar hypoplasia and dysplasia)",
+    "source_link": "https://doi.org/10.1371/journal.pbio.3004133",
+    "genes": [
+      "RPGRIP1L"
+    ],
+    "diseases": [
+      "Cilia",
+      "Ciliopathy",
+      "Joubert syndrome"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43132946",
+    "title": "Real-world Pseudomonas aeruginosa eradication therapy in primary ciliary dyskinesia: microbiological and lung function outcomes.",
+    "authors": "Bar-On O, Elazari SL, Dotan M, Hillel YD, Mussaffi H, Mei-Zahav M, Stafler P, Jacobi E, Shmueli E, Heching M, Prais D, Levine H.",
+    "journal": "European journal of pediatrics",
+    "date": "2026-12-03",
+    "ai_summary": "This retrospective cohort of 83 patients with primary ciliary dyskinesia (40 with Pseudomonas aeruginosa-positive cultures) evaluated 91 eradication courses, 45 of which were in children. Eradication (three consecutive negative cultures) succeeded in about 41% of courses overall and was significantly more frequent in pediatric than adult courses (51% vs 30%). Successful clearance was not associated with short-term improvement in FEV1, leaving open whether early eradication yields longer-term benefit in children.",
+    "source_link": "https://doi.org/10.1007/s00431-026-07680-1",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Primary ciliary dyskinesia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43132433",
+    "title": "Multicentre Familial Concordance Study in Primary Ciliary Dyskinesia: Younger siblings are diagnosed earlier and demonstrate better lung function across life.",
+    "authors": "Kouis P, Anagnostopoulou P, Raidt J, Holgersen MG, Michanikou A, Protopapas A, Rovira-Amigo S, Boon M, Carr SB, Crowley S, Dehlink E, Dunø M, Ordukaya NE, Erdem Eralp E, Şismanlar Eyuboglu T, Fashho B, Goutaki M, Gracci S, Gwozdziewicz K, Haarman EG, Hogg C, Karadag B, Lucas JS, Maj D, Martinu V, Mazurek H, Nygaard CMT, Pifferi M, Qvist T, Riepenhausen S, Roehmel J, Rumman N, Schlegtendal A, Shoemark A, Ullmann N, Walker WT, Zhang K, Ziętkiewicz E, Storck M, Middleton N, Marthin JK, Pennekamp P, Omran H, Nielsen KG, Yiallouros PK.",
+    "journal": "The European respiratory journal",
+    "date": "2026-12-03",
+    "ai_summary": "A multicentre retrospective study of 395 siblings with primary ciliary dyskinesia from 186 families found only low-to-moderate concordance in clinical symptoms among siblings sharing the same genetic defect. Younger siblings were diagnosed earlier and had better lung function than older siblings across cross-sectional, time-averaged and longitudinal analyses (higher FEV1 and FVC z-scores, and a better longitudinal FEV1 slope), with the effect probably mediated and modified by age at diagnosis and more pronounced the earlier diagnosis was made. The findings highlight the importance of timely diagnosis to preserve lung function in PCD.",
+    "source_link": "https://doi.org/10.1183/13993003.00582-2026",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Primary ciliary dyskinesia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43145959",
+    "title": "Identification of a Novel Deep-Intronic Variant in DNAH11 Causing Primary Ciliary Dyskinesia.",
+    "authors": "Lipton AJ, Walkiewicz MA, Gosh R, Beltran AS, Pillai DK, Bergerson JRE, Knowles MR, Olivier KN, Ostrowski LE, Zariwala MA.",
+    "journal": "Pediatric pulmonology",
+    "date": "2026-12-01",
+    "ai_summary": null,
+    "source_link": "https://doi.org/10.1002/ppul.71910",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Primary ciliary dyskinesia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43121687",
+    "title": "Clinical features and genetic spectrum of primary ciliary dyskinesia suspected children in southwestern China: a single-center retrospective analysis.",
+    "authors": "Li J, Wei Q, Lu F, Lv L, Chen X, Liu J, Li C, Zhang X, Su J, Guo L, Li Y.",
+    "journal": "Frontiers in medicine",
+    "date": "2026-11-17",
+    "ai_summary": "Gene: HYDIN\nFinding: HYDIN was the most frequently mutated gene (6/22) in a southwestern Chinese PCD cohort, and variants in DNAH7, DNAH11, and HYDIN were linked for the first time to bronchiolitis obliterans-like changes.\nDisease: Primary ciliary dyskinesia",
+    "source_link": "https://doi.org/10.3389/fmed.2026.1961853",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Primary ciliary dyskinesia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43137769",
+    "title": "[Brainstem and cerebellar malformations].",
+    "authors": "Warmann S.",
+    "journal": "Radiologie (Heidelberg, Germany)",
+    "date": "2026-12-04",
+    "ai_summary": "This narrative review describes the MRI features that distinguish three cerebellar and brainstem malformations and guide differential diagnosis. Cerebellar hypoplasia is a heterogeneous morphological finding that must be separated from atrophy and checked for coexisting dysplasia; Joubert syndrome is marked by the molar tooth sign; and rhombencephalosynapsis involves fusion of the cerebellar hemispheres with partial or complete absence of the vermis. The authors stress that associated cerebral and extracerebral abnormalities are essential to diagnosis, and that imaging, clinical phenotype, and genetic findings must be interpreted together, since morphology alone cannot reliably predict individual outcomes.",
+    "source_link": "https://doi.org/10.1007/s00117-026-01692-6",
+    "genes": [],
+    "diseases": [
+      "Joubert syndrome"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43122339",
+    "title": "Modelling the human PKHD1 T36M variant in mice reveals unexpectedly mild autosomal recessive polycystic kidney disease.",
+    "authors": "Malik SA, Richards T, Modarage K, Aravindan R, Paudyal A, Harrison J, Stewart M, Goggolidou P.",
+    "journal": "Biology open",
+    "date": "2026-12-02",
+    "ai_summary": "Gene: PKHD1\nFinding: The Pkhd1 T37M/T37M mouse, carrying the most severe recurrent human PKHD1 mutation, shows loss of fibrocystin but only mild renal disease with defective tubulomorphogenesis and cytoskeletal disorganisation rather than overt cysts, plus progressive liver fibrosis and dysregulated metabolic gene expression.\nDisease: Autosomal recessive polycystic kidney disease (ARPKD)",
+    "source_link": "https://doi.org/10.1242/bio.062749",
+    "genes": [
+      "DZIP1L",
+      "PKHD1"
+    ],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43146016",
+    "title": "Joubert Syndrome Behind a Label of Intellectual Disability in a Man With Psychotic Symptoms: A Case Report.",
+    "authors": "Gibrata Q, Shukry A, Bin Kamil AlShamsi MK, Alameeri S, Baldo A.",
+    "journal": "Cureus",
+    "date": "2026-11-05",
+    "ai_summary": "A 43-year-old man with long-standing behavioral difficulties, epilepsy, hearing impairment, and a label of intellectual disability was admitted with psychotic symptoms (persecutory beliefs, command hallucinations) and mood instability. A prior MRI showing the molar tooth sign—thickened, elongated superior cerebellar peduncles with vermian dysplasia—indicated Joubert syndrome, diagnosed on imaging without genetic confirmation. Psychotic symptoms resolved with medication adjustment, but limited developmental history and absent formal cognitive testing made it hard to distinguish a primary psychiatric disorder from behavioral features of the underlying neurodevelopmental condition. The case underscores diagnostic overshadowing in adults with chronic behavioral problems and the value of integrating neurological history, collateral information, neuroimaging, and multidisciplinary assessment.",
+    "source_link": "https://doi.org/10.7759/cureus.119201",
+    "genes": [],
+    "diseases": [
+      "Joubert syndrome"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43106591",
+    "title": "Inclisiran treatment in a kidney transplant patient with atherosclerotic cardiovascular disease and high low-density lipoprotein cholesterol: a case report.",
+    "authors": "Elleisy N, Mensch J, Walter M, Steinhagen-Thiessen E.",
+    "journal": "Journal of medical case reports",
+    "date": "2026-11-28",
+    "ai_summary": "This case report describes a 54-year-old male kidney transplant recipient with atherosclerotic cardiovascular disease whose LDL cholesterol remained at 2.58 mmol/L despite high-dose atorvastatin and ezetimibe. Adding inclisiran produced a sustained reduction of LDL-C below the ESC/EAS guideline-recommended target, with no deterioration in kidney function, suggesting inclisiran is an effective and safe option in this population where prior experience was lacking.",
+    "source_link": "https://doi.org/10.1186/s13256-026-06892-1",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43146326",
+    "title": "Autosomal Dominant Polycystic Kidney Disease in Thailand: Clinical, Genetics and Outcomes.",
+    "authors": "Vareesangthip K, Wongboonsin J, Rochaikun K, Punuch K, Bunditvorapoom D, Ridchuayrod N, Thongnoppakhun W, Yenchitsomanus PT, Pithukpakorn M, Limwongse C, Vareesangthip K.",
+    "journal": "Kidney medicine",
+    "date": "2026-10-09",
+    "ai_summary": "Gene: PKD1\nFinding: Both PKD1 truncating and non-truncating variants were associated with a markedly increased risk of progression to kidney failure compared with PKD2 variants (adjusted HR 12.70 and 11.62, respectively), with PKD1 truncating variants showing the most severe outcomes.\nDisease: Autosomal dominant polycystic kidney disease (ADPKD)",
+    "source_link": "https://doi.org/10.1016/j.xkme.2026.101562",
+    "genes": [
+      "PKD1",
+      "PKD2"
+    ],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43122076",
+    "title": "TurboID-Mediated Proteomic Study in the Primary Cilia of Embryonic Mouse Brain.",
+    "authors": "Liu X, Ge X.",
+    "journal": "Bio-protocol",
+    "date": "2026-11-20",
+    "ai_summary": "This protocol describes in vivo proximity-labeling proteomics of radial glial primary cilia in the embryonic mouse telencephalon using a Cilium-TurboID transgenic mouse, in which TurboID is targeted to cilia via a ΔARL13B-GFP fusion under the BLBP promoter. Freshly dissected embryonic brain tissue undergoes rapid biotin labeling, subcellular fractionation, neutravidin-based enrichment, on-bead digestion, TMT labeling, and quantitative mass spectrometry. The workflow avoids physical cilia isolation and H2O2, improves recovery of low-abundance ciliary proteins, and offers better temporal resolution than conventional BioID, enabling region-specific comparison of ciliary proteomes between dorsal and ventral telencephalon.",
+    "source_link": "https://doi.org/10.21769/bioprotoc.5868",
+    "genes": [
+      "ARL13B"
+    ],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43121393",
+    "title": "Perirenal hemorrhage with contralateral recurrence after repeated massage chair use in a patient receiving hemodialysis.",
+    "authors": "Guetta O.",
+    "journal": "Clinical kidney journal",
+    "date": "2026-11-10",
+    "ai_summary": "A 53-year-old hemodialysis patient with end-stage renal disease developed perirenal hemorrhage shortly after vigorous massage chair sessions on two occasions nine months apart, the second occurring in the contralateral kidney with active bleeding; both were treated with renal artery coil embolization. The repeated temporal association supports earlier reports linking chair massage to perirenal hemorrhage, with cystic abnormalities and possible uremic platelet dysfunction proposed as predisposing factors, though causation cannot be established. The authors suggest targeted questioning about minimal trauma may reveal an avoidable exposure.",
+    "source_link": "https://doi.org/10.1093/ckj/sfag395",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43054231",
+    "title": "Laparoscopic Cholecystectomy and Common Bile Duct Exploration in Situs Inversus Totalis: A Case Report and Literature Review.",
+    "authors": "Yang HJ, Zhang T, Qi SG, Wang ZP, Yang XG.",
+    "journal": "Clinical case reports",
+    "date": "2026-11-17",
+    "ai_summary": "A 52-year-old woman with situs inversus totalis underwent laparoscopic cholecystectomy with common bile duct exploration and T-tube drainage using the American mirror technique for cholelithiasis and choledocholithiasis. The procedure was safe and feasible, offering an alternative to staged ERCP.",
+    "source_link": "https://doi.org/10.1002/ccr3.73956",
+    "genes": [],
+    "diseases": [
+      "Situs inversus"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43146262",
+    "title": "Posterior reversible encephalopathy complicated by spinal cord involvement in nephronophthisis type 1 caused by homozygous deletion of NPHP1: a case description.",
+    "authors": "Yang L, Liao Z, Wei X, Wei H, Qin X, Cheng G, Qin H, Wei J, Liu S, Qin W, Yu B, Wu M.",
+    "journal": "Quantitative imaging in medicine and surgery",
+    "date": "2026-11-17",
+    "ai_summary": null,
+    "source_link": "https://doi.org/10.21037/qims-2026-1867",
+    "genes": [
+      "NPHP1"
+    ],
+    "diseases": [
+      "Nephronophthisis"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43123901",
+    "title": "Variation in tolvaptan prescribing for autosomal dominant polycystic kidney disease in the United Kingdom and its impact on quality of life and costs.",
+    "authors": "Gittus M, Pitcher D, O'Cathain A, Ong ACM, Simms R, Fotheringham JB.",
+    "journal": "PloS one",
+    "date": "2026-12-02",
+    "ai_summary": "Using UK registry data on 3,609 ADPKD patients across 72 kidney centres (2016–2023), the study found that 65% of patients meeting recorded eligibility criteria were not started on tolvaptan, while 26% of those initiated did not meet recorded eligibility criteria. Centre-level variation was modest for under-treatment and not detected for over-treatment. Economic modelling estimated that treating all eligible patients could yield net savings of £53.7 million (at a 60% medication discount) and 1,245 QALYs, while restricting treatment to eligible patients could save £15.9 million, pointing to inconsistent prescribing decisions and inequitable access.",
+    "source_link": "https://doi.org/10.1371/journal.pone.0347439",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43134567",
+    "title": "Dynamics of primary ciliated cells in human lung development, adult homeostasis, and COPD.",
+    "authors": "Hatoum S, Belgacemi R, El Alam I, Lalun N, Glass IA, Polette M, Danopoulos S, Al Alam D, Dormoy V.",
+    "journal": "Frontiers in cell and developmental biology",
+    "date": "2026-11-19",
+    "ai_summary": "Primary cilia are gradually lost from airway smooth muscle and other mesenchymal cells as lung development progresses, and primary ciliogenesis is altered in airway smooth muscle cells and fibroblasts of COPD patients—in both bronchi and bronchioles—compared with non-COPD patients. These findings link developmental ciliary dynamics to adult lung homeostasis and COPD-associated epithelial/mesenchymal remodeling.",
+    "source_link": "https://doi.org/10.3389/fcell.2026.1987291",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43120210",
+    "title": "The primary cilium dynamics in cancer progression: a central regulator of chemoresistance and metastatic behavior.",
+    "authors": "Lin RC, Shen C, Wang CA, Shan YS, Wang CY.",
+    "journal": "Cellular oncology (Dordrecht, Netherlands)",
+    "date": "2026-09-11",
+    "ai_summary": "This review synthesizes evidence that primary cilia act as context-dependent regulators of cancer progression: early oncogenic events such as KRAS activation and EZH2-mediated repression silence ciliogenesis, yet under therapeutic, metabolic, or genotoxic stress cancer cells can reassemble cilia via the DNA damage response and autophagy to engage survival pathways, acquire chemoresistance, and remodel metastatic behavior. Restored cilia can promote epithelial-mesenchymal transition and dissemination in some settings, while persistent deciliation sustains nuclear β-catenin signaling and metastatic outgrowth in others. The authors propose ciliary status as a dynamic biomarker and therapeutic vulnerability, and survey emerging pharmacological strategies to modulate ciliary structure and signaling for cilia-directed precision oncology.",
+    "source_link": "https://doi.org/10.1007/s13402-026-01295-2",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43143276",
+    "title": "Beyond GFR: Tubular Secretion in Kidney Health and Disease.",
+    "authors": "Karel IZ, Mondal M, Bajwa A, Sparreboom A, Sirich TL, Pabla NS.",
+    "journal": "Kidney international",
+    "date": "2026-12-05",
+    "ai_summary": "This review argues that tubular secretion—a filtration-independent process mediated by basolateral SLC22 transporters that move protein-bound solutes, uremic toxins, and drugs from peritubular capillaries into the proximal tubule lumen—is a distinct and underappreciated axis of kidney function. Because secretion is selectively impaired in AKI, CKD, and PKD, often before GFR declines, and lacks the compensatory plasticity that preserves GFR after nephron loss, secretory measurements (using markers such as p-cresyl sulfate, indoxyl sulfate, furosemide, and resazurin) may offer a more sensitive readout of nephron mass and renal reserve than GFR. The authors propose that quantifying secretion could improve prognostication in early or subclinical disease, refine estimates of functional nephron number, guide drug dosing, and enable endophenotyping of renal disorders.",
+    "source_link": "https://doi.org/10.1016/j.kint.2026.07.043",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43119852",
+    "title": "Long-Term Kidney Graft Survival in the Northern Great Plains: Clinical Determinants and Structural Access Disparities.",
+    "authors": "Rabern J, Nayak K, Limburg B, Sakpal SV.",
+    "journal": "Transplantation proceedings",
+    "date": "2026-12-01",
+    "ai_summary": "This single-center retrospective study of 302 adult kidney transplant recipients with at least 10 years of graft survival examined pre-transplant clinical and access-to-care factors across three survival strata (10–15, >15–20, and >20 years). Longer survival (>20 years) was associated with younger age at transplant, polycystic kidney disease as the primary diagnosis, and lower rates of pre-transplant diabetes, whereas shorter survival (10–15 years) was linked to older age, diabetic nephropathy, longer waitlist time, and insurance status. Most access-to-care metrics were not associated with survival group, although rural, Native American, and reservation-dwelling recipients faced greater travel distances and higher area deprivation. The authors conclude that long-term graft survival was driven more by pre-transplant clinical factors than by access-to-care measures, despite substantial structural disparities in this cohort.",
+    "source_link": "https://doi.org/10.1016/j.transproceed.2026.11.017",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43107916",
+    "title": "Investigating the role of rare missense variants in RAB11B in autism spectrum disorder.",
+    "authors": "Viggiano M, Sandoni L, Ceroni F, Visconti P, Posar A, Scaduto MC, Salgado JR, Vaisfeld A, Maestrini E, Bacchelli E.",
+    "journal": "Journal of neurodevelopmental disorders",
+    "date": "2026-09-08",
+    "ai_summary": "Gene: RAB11B\nFinding: The de novo missense variant p.Arg33His, found in an autistic individual, was predicted damaging in silico and confirmed by immunofluorescence to cause loss of function, with incorrect protein localization and disrupted primary cilium outgrowth, whereas two other predicted-pathogenic variants (p.Arg72Cys, p.Asp157Asn) showed inconclusive modeling and no such functional effect.\nDisease: Autism spectrum disorder (expanding the neurodevelopmental spectrum of RAB11B-related disorders)",
+    "source_link": "https://doi.org/10.1186/s11689-026-09729-6",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43071886",
+    "title": "Wnts are endothelial cell-derived PKD1/PKD2-dependent autocrine/paracrine vasodilators.",
+    "authors": "Mbiakop UC, MacKay CE, Mata-Daboin A, Garrud TAC, Pontes RB, Leo MD, Jaggar JH.",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "date": "2026-11-23",
+    "ai_summary": "Gene: PKD1\nFinding: Endothelial cell-derived Wnt9b and Wnt5a act as autocrine/paracrine vasodilators through endothelial PKD1/PKD2 (and Frizzled receptors for Wnt5a), stimulating eNOS and small-conductance Ca2+-activated K+ channels; flow-induced Wnt secretion via AT1 receptor/Gq/11/Porcupine signaling contributes to flow-mediated vasodilation, and intravenous Wnt9b lowers systemic blood pressure in an endothelial PKD1-dependent manner.\nDisease: Vascular tone / blood pressure regulation (flow-mediated vasodilation)",
+    "source_link": "https://doi.org/10.1073/pnas.2617034123",
+    "genes": [
+      "PKD1",
+      "PKD2"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43109058",
+    "title": "Biopsy-Proven Renal AA Amyloidosis Revealing Underlying Pulmonary Tuberculosis With the Kidney as an Innocent Bystander: A Case Report and Literature Review.",
+    "authors": "Stanley AM, Solomon L, Abraham J.",
+    "journal": "Cureus",
+    "date": "2026-10-30",
+    "ai_summary": "A 32-year-old woman with nephrotic syndrome was found on renal biopsy to have AA amyloidosis (Congo red-positive deposits with apple-green birefringence and serum amyloid A immunostaining), with preserved renal function and normal-sized kidneys. Detailed history revealed prior pulmonary tuberculosis with poor adherence to anti-tubercular therapy, and thoracic imaging showed extensive fibrocavitary disease with near-complete left lung collapse. After restarting anti-tubercular therapy, her edema resolved completely and symptoms improved by four-week follow-up. The case argues that non-adherence to tuberculosis treatment is a preventable cause of secondary AA amyloidosis, and that renal biopsy with amyloid subtyping can redirect diagnosis and management when the kidney is the first organ to signal an inadequately treated chronic infection.",
+    "source_link": "https://doi.org/10.7759/cureus.118815",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43129571",
+    "title": "Comparative Analysis of the Role of Reactive Oxygen Species in Endometriosis and Endometrial Cancer.",
+    "authors": "Lee J, Yeo SG, Lee JM, Kim HO, Singh MK, Kim SS, Oh TI, Yun J, Park DC.",
+    "journal": "International journal of medical sciences",
+    "date": "2026-11-06",
+    "ai_summary": "This narrative review compared how reactive oxygen species (ROS) contribute to endometriosis versus endometrial cancer, both of which arise from the endometrium. Of 76 reviewed articles, 8 implicated ROS in endometriosis and 18 in endometrial cancer; shared mediators included H₂O₂, superoxide anion, lipid peroxides, MDA, catalase, and glutathione, while SOD3, PKD2, HO-1, p53, PTEN, GSDMD, and the NLRP3 inflammasome were studied only in endometrial cancer. The authors conclude that ROS play opposing roles: driving chronic inflammation and lesion survival in endometriosis, but potentially triggering programmed cell death (ferroptosis, pyroptosis) in endometrial cancer, suggesting disease-specific antioxidant versus pro-oxidant therapeutic strategies.",
+    "source_link": "https://doi.org/10.7150/ijms.132471",
+    "genes": [
+      "PKD2"
+    ],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43123473",
+    "title": "Diagnostic microscopy of body fluids: insights from urine and saliva.",
+    "authors": "Jee MJ, Chultemsuren M, Han JM, Tae CH, Han KH.",
+    "journal": "Applied microscopy",
+    "date": "2026-12-02",
+    "ai_summary": "This mini-review summarizes microscopy-based approaches for diagnosing disease from non-invasively collected urine and saliva, covering conventional light and electron microscopy and correlative light and electron microscopy (CLEM). It discusses microscopic analysis of urinary cells, cellular fragments, and extracellular vesicles (including molecular profiling and methodological standardization), tubular cell changes in renal injury such as alterations in primary cilia, and the use of CLEM to visualize Helicobacter pylori-associated structures in saliva, while noting the limitations of saliva-based detection for diagnosing gastric infection.",
+    "source_link": "https://doi.org/10.1186/s42649-026-00149-3",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "42480819",
+    "title": "Management of Adult Bronchiectasis: An American College of Chest Physicians Clinical Practice Guideline.",
+    "authors": "Thomson R, Thornton C, Aksamit T, Barker A, Basavaraj A, Burr L, Hill AT, Jarand J, Lee AL, Metersky M, Moores L, Morimoto K, O'Donnell A, Smith M, Somayaji R, Tino G, Frazer-Green L.",
+    "journal": "Chest",
+    "date": "2026-07-21",
+    "ai_summary": "This American College of Chest Physicians guideline panel addressed eight PICO questions on adult bronchiectasis management through a systematic review of 47 studies, producing 13 evidence-based recommendations covering antibiotics for acute exacerbations (including duration and route), long-term suppressive antibiotic and anti-inflammatory therapy, airway clearance strategies, and management of hemoptysis with consideration of surgical resection in selected patients. All recommendations are conditional and rest primarily on low-certainty evidence, so the authors emphasize research priorities to resolve remaining uncertainties, accurate phenotyping and endotyping to guide therapy and risk stratification, attention to treatment burden (including cost and quality of life), and shared decision-making within a multidisciplinary approach.",
+    "source_link": "https://doi.org/10.1016/j.chest.2026.06.057",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43113150",
+    "title": "5'-methylthioadenosine Identified in Heat-Killed <i>Enterococcus faecalis</i> EF-2001 Protects Skin Damage Induced by PM2.5 via Enhancing Primary Ciliogenesis.",
+    "authors": "Bae JE, Kim SH, Kim NH, Kim JB, Park JS, Kim WJ, Han KI, Jo DS, Shin HD, Cho DH.",
+    "journal": "Journal of microbiology and biotechnology",
+    "date": "2026-11-11",
+    "ai_summary": "Heat-killed *Enterococcus faecalis* EF-2001 increased primary cilia formation in dermal fibroblasts and counteracted PM2.5-induced skin stress, restoring ciliogenesis, suppressing MMP-1 upregulation, and preserving claudin-1 expression in keratinocytes. The metabolite 5'-methylthioadenosine, identified by mass spectrometry as a candidate bioactive component of EF-2001, produced similar protective effects. The findings suggest EF-2001 and this metabolite protect against PM2.5-induced skin barrier damage, at least in part through enhanced primary ciliogenesis.",
+    "source_link": "https://doi.org/10.4014/jmb.2607.07036",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43121649",
+    "title": "The role of GABAergic inhibitory neurons in psychiatric disorders: insights from cellular and genomic studies.",
+    "authors": "de Luca Refundini JV, Rosa JS, Duque VJ, Almodobar L, Gomes Bugiga AV, Nani JV, Torres-Loureiro S, Carvalho CM, Ota VK, Mecawi AS, Belangero SI, Kajitani GS.",
+    "journal": "Frontiers in cell and developmental biology",
+    "date": "2026-11-17",
+    "ai_summary": "This review synthesizes genetic, epigenetic, transcriptomic, and cellular evidence that disrupted excitation/inhibition balance, driven by dysfunction of GABAergic inhibitory neurons, is a convergent mechanism across autism spectrum disorder, major depressive disorder, schizophrenia, and bipolar disorder. It describes the main interneuron subtypes (PVALB, SST, VIP, LAMP5/PAX6+) and critical developmental windows of vulnerability, and highlights how single-cell and spatial transcriptomics reveal localized, cell-type-specific dysregulation of distinct interneuron subpopulations rather than a uniform global deficit, varying by brain region and disorder. Although clinical trials targeting GABAergic signaling have shown mixed results, integrating genomic risk with cell-type-specific multi-omic profiles may refine psychiatric nosology, biomarkers, and subtype-specific therapeutics.",
+    "source_link": "https://doi.org/10.3389/fcell.2026.1952784",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43115519",
+    "title": "Modeling and Therapeutic Strategies for <i>USH2A</i>: Lessons for Large-Gene Retinopathies.",
+    "authors": "Palao Andrés A, García-García G, Ellederova Z, Motlik J, Fernandez-Caballero L, Mayordomo-Febrer A, Martin-Merida I, Blanco-Kelly F, Erceg S, Ayuso C, Millán JM, Lukovic D.",
+    "journal": "Human mutation",
+    "date": "2026-11-29",
+    "ai_summary": "This review synthesizes advances in disease modeling and treatment development for USH2A-associated retinopathy, a leading cause of inherited retinal degeneration presenting as nonsyndromic retinitis pigmentosa or Usher syndrome type 2. Refined animal and patient-derived cell models have revealed species-specific differences and improved understanding of disease pathobiology. Because the gene's large size limits classical gene augmentation, the field is shifting toward mutation- and RNA-focused strategies, including antisense oligonucleotide-mediated splice correction, domain architecture-guided exon skipping, CRISPR-based DNA and RNA editing, translational readthrough, and nonviral gene delivery. These approaches may be translatable to other large-gene-encoded modular proteins and structural ciliopathies.",
+    "source_link": "https://doi.org/10.1155/humu/1592444",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy",
+      "Retinitis pigmentosa",
+      "Usher syndrome"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43043350",
+    "title": "Distinct Retinal Curvature Phenotypes in Inherited Retinal Dystrophies: Linking Genotype, Choroidal Hemodynamics, and Biomechanics.",
+    "authors": "Liu KY, Deng WL, Li ZY, Chen YL, Liu SL.",
+    "journal": "Translational vision science & technology",
+    "date": "2026-11-01",
+    "ai_summary": "Gene: CYP4V2, CRX\nFinding: Distinct retinal curvature phenotypes on ultra-widefield OCT stratify inherited retinal dystrophies into divergent pathways, with optic disc depression showing the most severe choroidal vascular depletion and enrichment of CYP4V2 and CRX variants, while macular depression shows the thinnest choroid and thickened inner retina consistent with a biomechanical-tractional mechanism.\nDisease: Inherited retinal dystrophies",
+    "source_link": "https://doi.org/10.1167/tvst.15.11.16",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43114153",
+    "title": "Genome-wide assessment of genetic diversity and population structure in Gayal (Bos frontalis) using whole-genome resequencing.",
+    "authors": "Li R, Wang X, Zhang Y, Cao M, Guo W, Ji Q, Ju Y, Luo J, Wang Q, Wang Y, Chen X.",
+    "journal": "BMC genomics",
+    "date": "2026-09-10",
+    "ai_summary": "A whole-genome resequencing study of 30 Gayal individuals, compared with 69 genomes from 18 other bovine populations, found markedly reduced genetic diversity and evidence of historical inbreeding in Gayal, which forms a distinct genetic cluster more closely related to wild bovines than to local Yunnan cattle. Selection scans identified candidate genes related to immunity, meat quality (including DZIP1L), and reproduction, supporting an independent evolutionary origin and the need for conservation strategies.",
+    "source_link": "https://doi.org/10.1186/s12864-026-13340-3",
+    "genes": [
+      "DZIP1L"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43126450",
+    "title": "CaMKIIδ/PURG-driven TRIM3 promotes K48-linked ubiquitination of GPX4 and delayed hippocampal ferroptosis after cardiac arrest.",
+    "authors": "Zhuang W, Pei T, Zhu S, Zhai H, Zhao N, Hu S, Yan X, Su C.",
+    "journal": "Free radical biology & medicine",
+    "date": "2026-12-02",
+    "ai_summary": "Gene: GPX4\nFinding: After cardiac arrest, CaMKIIδ/PURG-driven upregulation of the E3 ligase TRIM3 promotes K48-linked ubiquitination and destabilization of GPX4, causing lipid peroxidation and delayed ferroptotic death of hippocampal CA1 neurons that is reversed by Trim3 knockdown.\nDisease: Post-cardiac arrest brain injury (delayed hippocampal ferroptosis)",
+    "source_link": "https://doi.org/10.1016/j.freeradbiomed.2026.11.054",
+    "genes": [
+      "GPX4"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "41990178",
+    "title": "HNF1B integrates signals in a feed-forward loop driving kidney disease progression.",
+    "authors": "Isnard P, Makinistoglu MP, Leibovici M, Levinsohn J, Zimmermann N, Cohen C, Garbay S, Nguyen C, Gaglioti D, Chiral M, Grevellec-Christophorou A, Fiorentino A, Peters DJM, Fischer E, Bienaimé F, Susztak K, Terzi F, Pontoglio M.",
+    "journal": "Science (New York, N.Y.)",
+    "date": "2026-04-16",
+    "ai_summary": "Gene: HNF1B\nFinding: HNF1B loss in adult kidneys disrupts epithelial differentiation and quiescence and induces replication stress, while CKD epigenetically suppresses HNF1B activity, forming a self-sustaining feed-forward cycle; lower HNF1B activity correlated with greater CKD severity in a 900-patient cohort.\nDisease: Chronic kidney disease",
+    "source_link": "https://doi.org/10.1126/science.aea3219",
+    "genes": [
+      "HNF1B"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43119749",
+    "title": "Multiple parallel expansions of bilaterian-like phototransduction gene families in the eyeless Anthozoa.",
+    "authors": "Hansen S, Hernandez A, Muscala M, McCulloch K.",
+    "journal": "Open biology",
+    "date": "2026-12-01",
+    "ai_summary": "Phylogenetic analysis of 63 genes across 12 protein families in Nematostella vectensis shows that this eyeless anthozoan possesses the core protein suite for at least two canonical bilaterian-like phototransduction pathways, including several newly identified, largely anthozoan-specific gene subfamilies and a novel G protein α subunit family (GαVI) whose expression was characterized during development and regeneration. This expansion of phototransduction genes coincides with a large anthozoan-specific opsin radiation, suggesting coevolution of receptor and signalling diversity, and supports the hypothesis that the common ancestor of Eumetazoa already had core components of bilaterian phototransduction cascades.",
+    "source_link": "https://doi.org/10.1098/rsob.260049",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43115363",
+    "title": "Signal transduction networks and pathological mechanisms of Piezo1 in eye diseases.",
+    "authors": "Wang Z, Wu D, Sun Y.",
+    "journal": "Frontiers in molecular biosciences",
+    "date": "2026-11-16",
+    "ai_summary": "Piezo1 is a mechanosensitive cation channel expressed across ocular tissues (trabecular meshwork, retina, cornea, lens, optic nerve) that converts mechanical forces into Ca2+ influx and downstream signaling through YAP/TAZ, MAPK, NF-κB, and NLRP3 pathways, influencing intraocular pressure, aqueous humour dynamics, retinal function, inflammation, and tissue remodeling. This review discusses Piezo1's structure and mechanogating and argues that dysregulated Piezo1 signaling contributes to glaucoma, diabetic retinopathy, cataracts, dry eye disease, myopia, and corneal disorders, highlighting Piezo1-directed therapy as a potential precision-medicine approach for vision-threatening disease.",
+    "source_link": "https://doi.org/10.3389/fmolb.2026.1948576",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "41675271",
+    "title": "Insights into the Molecular Pathogenesis of Short Stature: the Role of the <i>IHH</i> c.331_333del Mutation and Implications for Treatment.",
+    "authors": "Ke Y, Zhao J.",
+    "journal": "Phenomics (Cham, Switzerland)",
+    "date": "2025-12-01",
+    "ai_summary": null,
+    "source_link": "https://doi.org/10.1007/s43657-025-00278-x",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43066112",
+    "title": "Organelle distribution and protein translation defects in radial glia cells with mutations in Eml1.",
+    "authors": "Viola V, Chinnappa K, Thompson R, Brault JB, Delaunay-Piednoir B, Cifuentes-Diaz C, Chakraborty S, Belvindrah R, Savariradjane M, Janke C, Magiera MM, Rinaldi D, Shayan R, Soldan V, Baffet A, Plisson-Chastang C, Lebaron S, Cohen-Salmon M, Francis F.",
+    "journal": "iScience",
+    "date": "2026-11-14",
+    "ai_summary": "Gene: Eml1\nFinding: Eml1 regulates mitochondrial trafficking and polysome distribution in apical radial glia in vivo, associates with the translational machinery, and its loss produces an overall downregulation of translation in the mutant aRG translatome alongside a paradoxical upregulation of translation-related mRNAs.\nDisease: Subcortical heterotopia (cortical malformation)",
+    "source_link": "https://doi.org/10.1016/j.isci.2026.118200",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43127520",
+    "title": "Methyltransferase-like 3: structure, biological function and role in tumor immune escape and treatment.",
+    "authors": "Liu G, Zhu Y, Zhang J, Wu J, Liao M, Zhao J, Guo M, Xu L.",
+    "journal": "Journal of translational medicine",
+    "date": "2026-09-12",
+    "ai_summary": "This review summarizes the structure, biological functions, expression regulation, and molecular networks of METTL3, the core catalytic subunit of the m6A methyltransferase complex, with a focus on its role in tumor immune escape. METTL3 acts through dual pathways—driving metabolic reprogramming within tumor cells and remodeling the function and phenotype of tumor-infiltrating immune cells—thereby reshaping anti-tumor immune responses and influencing immunotherapy efficacy in malignancies such as acute myelogenous leukemia, pancreatic cancer, and colorectal cancer. The authors conclude that METTL3 is a promising anti-tumor therapeutic target, though clinical translation will require fuller mapping of its regulatory network in immune escape and development of highly specific inhibitors.",
+    "source_link": "https://doi.org/10.1186/s12967-026-08960-y",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43119953",
+    "title": "Helicobacter pylori: pathogenesis, antimicrobial resistance and precision eradication strategies.",
+    "authors": "Feng T, Tu Y, Lin Z, Xie F, Wu J, Chen B, Chan MWY, Yu J, To KF, Dai W, Kang W.",
+    "journal": "Signal transduction and targeted therapy",
+    "date": "2026-12-02",
+    "ai_summary": "This review synthesizes the molecular pathogenesis of H. pylori (including CagA, VacA, and type IV secretion system-driven oncogenic mechanisms), its gastric and extra-gastric disease associations, and the global epidemiology and molecular basis of resistance to clarithromycin, levofloxacin, and metronidazole. It evaluates resistance-informed therapeutic strategies—optimized bismuth quadruple therapy, high-dose dual therapy, and susceptibility-guided regimens—alongside emerging preclinical approaches such as small-molecule inhibitors, phage therapy, antimicrobial peptides, and nanotechnology delivery. The authors propose a tiered priority framework stratifying innovations by clinical maturity, from immediately implementable to exploratory, as a roadmap for improving eradication, containing resistance, and reducing H. pylori-associated gastric cancer burden.",
+    "source_link": "https://doi.org/10.1038/s41392-026-03112-6",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43115374",
+    "title": "Shao-Di-pa-Ning decoction ameliorates Parkinson's disease-like pathology and modulates SIRT3 and mitophagy-associated pathways.",
+    "authors": "Dong W, Xi H, Wang H, Dong T, Liu D, Hao W, Jiang H, Yang W.",
+    "journal": "Frontiers in neuroscience",
+    "date": "2026-11-16",
+    "ai_summary": "Shao-Di-Pa-Ning Decoction (SDPND) was tested in 10-month-old A53T Parkinson's disease model mice given low, medium, or high doses orally for four weeks. Treated mice showed improved motor performance, higher tyrosine hydroxylase expression, reduced α-synuclein accumulation, and less DNA fragmentation in the substantia nigra. Transcriptomic profiling of the medium-dose group pointed to mitochondrial function and mitophagy pathways, with SIRT3 as a key candidate; validation showed improved mitochondrial morphology, membrane potential and ATP, lower oxidative stress, and increased SIRT3, PINK1, Parkin and LC3-II/LC3-I with reduced p62. The authors conclude that SDPND's neuroprotective effects are functionally associated with modulation of SIRT3/PINK1/Parkin-related signaling and mitophagy markers, though targeted mechanistic validation is still needed.",
+    "source_link": "https://doi.org/10.3389/fnins.2026.1893994",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43115094",
+    "title": "<i>Tmem59</i> deficiency alters the aging-related transcriptional landscape and neuronal differentiation trajectory in globose basal cells and olfactory sensory neurons.",
+    "authors": "Zhou P, Li W, Yu Y.",
+    "journal": "Journal of Zhejiang University. Science. B",
+    "date": "2026-11-14",
+    "ai_summary": "Tmem59 deficiency in the olfactory epithelium drives a senescent transcriptional state, alters aging- and nasal disease-related gene expression in basal cells and sensory neurons, and enhances intercellular communication between globose basal cells and sensory neurons. Along the differentiation trajectory, mature olfactory sensory neurons from Tmem59-knockout mice upregulate macroautophagy-related genes such as Ambra1 and Prkn, and the deficiency impairs proliferation and neuronal generation while increasing apoptosis. Immune-cell transcriptional hubs in knockout cells target chemokine and Rap1 signaling pathways, and knockout organoids show altered expression of nasal disease-related genes.",
+    "source_link": "https://doi.org/10.1631/jzus.b2600335",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43117336",
+    "title": "Genetic and epigenetic modifiers of metastasis: Context matters.",
+    "authors": "Welch DR, Swancutt KL, Walsh RM, Fisette GL.",
+    "journal": "Quarterly reviews of biophysics",
+    "date": "2026-07-29",
+    "ai_summary": "This review critically evaluates the evidence linking metastasis-associated genes to their functions, covering their discovery, the rigor of evidence for their involvement in cancer metastasis, correlations and anticorrelations with metastatic propensity, biochemical activities, and clinical associations. Its central conclusion is that gene function is context-dependent—shaped by tumor type, the in vivo or in vitro assays used, whether RNA or protein is measured, molecular redundancy, cellular location, and protein stability—because of differential regulation and interactions. Many metastasis genes affect individual steps of the metastatic cascade while others influence multiple steps, and many regulatory molecules participate in several signaling pathways through interactions with other macromolecules, complicating definitive mechanistic attribution. The review briefly considers how this genetic and epigenetic complexity bears on prognosis and treatment.",
+    "source_link": "https://doi.org/10.1017/s0033583526100201",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43108415",
+    "title": "Transient Receptor Potential (TRP) Channels in RAAS-Mediated Cardiovascular and Renal Diseases.",
+    "authors": "Li CX, Ernst C, Yue L.",
+    "journal": "Acta physiologica (Oxford, England)",
+    "date": "2026-11-30",
+    "ai_summary": "This review examines how transient receptor potential (TRP) channels contribute to renin-angiotensin-aldosterone system (RAAS)-mediated cardiovascular and renal disease. TRP channels are non-selective cation channels that convert mechanical, hormonal, oxidative, inflammatory, and metabolic stimuli into cellular responses via calcium signaling, thereby influencing vascular tone, cardiac and endothelial function, fibroblast activation, and renal tubular transport. The authors emphasize that TRP channel function varies with cell type, tissue environment, and hemodynamic load, and discuss these channels as potential therapeutic targets for RAAS-driven disease.",
+    "source_link": "https://doi.org/10.1111/apha.70357",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "42744617",
+    "title": "The hnRNPA1 D262V amyotrophic lateral sclerosis (ALS) mutation is linked to mitochondrial dysfunction.",
+    "authors": "Lee YJ, Shen K, Dillin A, Rio DC.",
+    "journal": "Genes & development",
+    "date": "2026-09-16",
+    "ai_summary": "Gene: HNRNPA1\nFinding: The D262V ALS mutation causes global translational stalling with suppressed mTOR/AKT signaling, altered splicing of cilia/cell projection, GTPase and glutamate signaling transcripts, and major mitochondrial dysfunction and fragmentation.\nDisease: Amyotrophic lateral sclerosis (ALS)",
+    "source_link": "https://doi.org/10.1101/gad.353720.126",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43142527",
+    "title": "Homozygosity for a loss of function variant in CNTFR causes a reduction in motor neuron functions and cold-induced sweating syndrome.",
+    "authors": "van Bon BW, Stegmann APA, Hahn AF, Knappskog PM.",
+    "journal": "Neurogenetics",
+    "date": "2026-12-05",
+    "ai_summary": "Gene: CNTFR\nFinding: A homozygous frameshift variant (c.392dup; p.Pro132Alafs*24) predicted to cause nonsense-mediated decay or loss of ligand-binding and STAT3-activating domains was identified in a 28-year-old woman with a full CISS/Crisponi-like phenotype, with no other variants in CNTFR-complex genes.\nDisease: Cold-induced sweating syndrome (CISS)/Crisponi syndrome",
+    "source_link": "https://doi.org/10.1007/s10048-026-00962-8",
+    "genes": [
+      "STAT3"
+    ],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43048237",
+    "title": "The Oral-Gut Axis in Inflammatory Bowel Disease: Mechanistic Links Between Oral Dysbiosis and IL-17A-Mediated Intestinal Immunity.",
+    "authors": "Li Q, Wang J, Yan X, Yuan Y, Liu T, Su J.",
+    "journal": "Journal of inflammation research",
+    "date": "2026-11-13",
+    "ai_summary": "This narrative review proposes that translocated oral pathobionts (notably Fusobacterium nucleatum and oral Klebsiella) activate epithelial and innate immune sensors, driving NLRP3-dependent IL-1β and IL-23 production. These signals sequentially expand two IL-17A sources: type 3 innate lymphoid cells early, then T helper 17 cells during sustained inflammation. Low IL-17A output supports epithelial integrity and antimicrobial defense, whereas sustained high output promotes neutrophil recruitment, tissue injury, and barrier failure—so the key variable is the shift in cellular source and production level, not merely IL-17A presence. The authors argue this framework explains why systemic IL-17A blockade has failed in IBD and why oral infection should be treated as a modifiable upstream factor, while noting that the source-switching and dose-dependent pathogenicity claims still require direct testing in models and patients.",
+    "source_link": "https://doi.org/10.2147/jir.s633274",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43106821",
+    "title": "From energy substrate to guardian: The dual roles of short-chain fatty acids in gut health of animals.",
+    "authors": "Jiang Y, Wang K, Feng H, You Y, Dai P, Wang Z, Hu R, Peng Q, Zou H, Xiao J, Liu X.",
+    "journal": "Animal nutrition (Zhongguo xu mu shou yi xue hui)",
+    "date": "2026-09-04",
+    "ai_summary": "This review summarizes how short-chain fatty acids (acetate, propionate, butyrate) produced by gut microbial fermentation act as both energy substrates and regulators of gastrointestinal health in animals. It covers differences in production substrates and sites between monogastric and ruminant animals, absorption via passive diffusion and transporters (MCT, SMCT, anion exchangers), and molecular mechanisms involving GPCRs, AMPK, HDAC inhibition, and downstream MAPK, mTOR-STAT3, and NF-κB signaling. Through these pathways, SCFAs strengthen tight junctions, stimulate mucin and defensin secretion, suppress pathogens, promote beneficial microbiota, and support Treg differentiation and anti-inflammatory cytokine production, thereby maintaining mucosal immune balance.",
+    "source_link": "https://doi.org/10.1016/j.aninu.2026.03.016",
+    "genes": [
+      "STAT3"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43094274",
+    "title": "Microbiome-based therapeutic strategies for hepatocellular carcinoma via the gut-liver axis.",
+    "authors": "Dadwal T, Bhuker S, Wahid M, Mathkor DM, Haque S, Surya Kala A, Saini RV, Saini AK, Srivastava V.",
+    "journal": "Gut microbes",
+    "date": "2026-11-25",
+    "ai_summary": "This review examines how the gut-liver axis contributes to hepatocellular carcinoma (HCC) and how the microbiome can be exploited therapeutically. Gut dysbiosis and harmful metabolites drive HCC through disrupted intestinal barrier integrity, translocation of microbial products such as LPS to the liver, and remodeling of the hepatic microenvironment via specific signaling pathways. Preclinical and clinical evidence indicates that microbial therapeutics—probiotics, fecal microbiota transplantation, and engineered bacteria—can restore microbial homeostasis, reinforce gut barrier function, and enhance antitumor immunity, while programmable nano-enabled microbial systems are being explored as vehicles for targeted delivery of therapeutic payloads into the tumor microenvironment. The authors conclude that leveraging the gut-microbiota-liver axis is a promising strategy for both treatment and prevention in high-risk populations.",
+    "source_link": "https://doi.org/10.1080/19490976.2026.2765063",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43065745",
+    "title": "Pathogen persistence, inflammation resolution, and bone repair in <i>Staphylococcus aureus</i> osteomyelitis.",
+    "authors": "Chen S, Tong J, He F, Lin T.",
+    "journal": "Frontiers in immunology",
+    "date": "2026-11-06",
+    "ai_summary": "This review examines how inflammation resolution connects pathogen persistence, innate immunity, and bone repair in S. aureus osteomyelitis. It highlights neutrophil clearance, macrophage efferocytosis, pro-resolving lipid mediators, and metabolic adaptation as central processes, noting that biofilms, intracellular persistence, and canalicular colonization drive chronic infection while resolution programs limit leukocyte recruitment and restore tissue homeostasis. Vascular recovery, progenitor responses, and bone remodeling shape the structural quality of repaired bone, whereas abnormal stromal responses and hypoperfusion can sustain infection and impair healing. Most evidence comes from animal models and cell experiments, and the disease-specific roles of pro-resolving receptors and vascular-osteogenic mechanisms need further validation. The authors propose enhancing efferocytosis, modulating immune checkpoints, and targeting pathological stromal responses as adjuncts to antimicrobial therapy.",
+    "source_link": "https://doi.org/10.3389/fimmu.2026.1986708",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43127626",
+    "title": "HLA-B*27-associated arthritis across the ages - bridging the gap.",
+    "authors": "Fisher C, Lotfi-Emran S, Colbert RA.",
+    "journal": "Arthritis research & therapy",
+    "date": "2026-09-14",
+    "ai_summary": "HLA-B*27-associated arthritis encompasses several forms of inflammatory arthritis sharing a spondyloarthritis phenotype, but clinical features and outcomes differ across the age spectrum, leading to separate classification systems for paediatric and adult disease. Despite these differences, the pathogenesis related to HLA-B*27 appears similar across ages, and recent advances in understanding its role may influence future treatment options.",
+    "source_link": "https://doi.org/10.1186/s13075-026-03870-2",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43131144",
+    "title": "Rapid development of high-penetrance gastric intestinal metaplasia in H. pylori-infected Myd88-deficient mice: A novel precancerous animal model.",
+    "authors": "Zhang Q, Zhang T, Wu D, Wang Z, Guo F, Bao L, Zhang R, Wang P.",
+    "journal": "Animal models and experimental medicine",
+    "date": "2026-12-03",
+    "ai_summary": "Myd88-deficient mice infected with H. pylori SS1 developed gastric intestinal metaplasia far faster and more reliably than wild-type mice: by 16 weeks, 83.33% of knockout mice had GIM versus 33.33% of wild-type, with 60% of affected knockout mice showing diffuse lesions. Early on (4 weeks) the knockout mice carried higher bacterial loads with low inflammation, and later showed elevated GIM scores, marked CDX2 upregulation, a positive correlation between IL-11 and CDX2, and roughly 4.8-fold higher FoxP3+ regulatory T cell density than infected wild-type mice. This establishes a rapid, high-penetrance model that recapitulates key molecular and immune features of human GIM.",
+    "source_link": "https://doi.org/10.1002/ame2.70316",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43048000",
+    "title": "The Microbiome in Cancer: Composition, Mechanisms, and Therapeutic Implications.",
+    "authors": "Zhang X, Lou N, Dong J, Li H, Wang N, Li Y, Han X.",
+    "journal": "MedComm",
+    "date": "2026-11-17",
+    "ai_summary": "This review proposes the \"oncobiome\" as an integrative framework connecting commensal, pathobiont, and tumor-associated microbial activity to cancer development, progression, and treatment response. It describes how diet, antibiotics, therapy, and environmental exposures may shift the microbiome from homeostasis toward a malignancy-associated state, provides an organ-specific overview of microbial interactions with immune and metabolic networks, and examines mechanistic links to cancer hallmarks such as genomic instability, altered tumor metabolism, immune evasion, barrier disruption, metastasis, and therapeutic resistance. The authors also assess candidate microbial biomarkers for detection, prognosis, and treatment monitoring, along with fecal microbiota transplantation, defined microbial consortia, and selected probiotics, distinguishing preliminary anticancer findings from microbiota-restoration and supportive-care uses and emphasizing the need for prospective validation and contamination control.",
+    "source_link": "https://doi.org/10.1002/mco2.71133",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43108050",
+    "title": "TRPV4 antagonism attenuates TLR4-NLRP3-mediated neuroinflammation and oxidative stress in cingulate cortex neurons in a genetic rat model of hydrocephalus.",
+    "authors": "Audu D, Reed M, Blazer-Yost BL.",
+    "journal": "Journal of neuroinflammation",
+    "date": "2026-09-09",
+    "ai_summary": "Gene: TRPV4\nFinding: In Tmem67-/- hydrocephalic rats, ventricular distension activated neuronal TLR4/NLRP3 inflammasome signaling and oxidative stress in cingulate cortex, and the TRPV4 antagonist RN1734 reduced inflammasome expression and lipid peroxidation (though it did not fully rescue neuronal hypertrophy).\nDisease: Congenital hydrocephalus (Tmem67-/- rat model)",
+    "source_link": "https://doi.org/10.1186/s12974-026-04031-7",
+    "genes": [
+      "TMEM67",
+      "TRPV4"
+    ],
+    "diseases": [
+      "Hydrocephalus"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43135353",
+    "title": "Piezo1 and Piezo2 in the intervertebral disc: a dual-sensor framework, an evidence map, and translational opportunities.",
+    "authors": "Ma X, Gong Y, Dong W, Chen S, Li Y.",
+    "journal": "Frontiers in cell and developmental biology",
+    "date": "2026-11-19",
+    "ai_summary": "This review synthesizes PMID-mapped evidence on Piezo channel mechanosensing in the intervertebral disc and proposes a dual-sensor framework: Piezo1 functions as a context-dependent hub in nucleus pulposus, annulus fibrosus, and endplate cells governing matrix biology, while Piezo2 evidence is confined to the sensory nerve-endplate interface, where it drives a mechanical-inflammation cycle underlying discogenic pain. Direct evidence for Piezo2 in resident disc cells is absent and its expression in single-cell atlases remains unresolved. The authors prioritize loss-of-function genetics, human tissue validation, and tissue-specific localized modulation over systemic blockade as translational next steps.",
+    "source_link": "https://doi.org/10.3389/fcell.2026.2019301",
+    "genes": [
+      "TRPV4"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43104981",
+    "title": "Engineering <i>Lactococcus lactis</i> for nisin-inducible keratinocyte growth factor delivery: <i>in vitro</i> evaluation of a candidate strategy for vaginal epithelial repair.",
+    "authors": "Traversa A, Benelli D, Gerini G, Mari E, Gagliarde C, Catalanotto C, Romano E, Ranieri D, Megiorni F, Angeloni A, Marchese C, Ceccarelli S.",
+    "journal": "Frontiers in bioengineering and biotechnology",
+    "date": "2026-11-13",
+    "ai_summary": "Gene: USP45\nFinding: A Usp45-KGF fusion construct in Lactococcus lactis enabled nisin-inducible KGF secretion whose cell-free supernatant promoted keratinocyte proliferation, migration, differentiation, and barrier-associated marker expression in vitro.\nDisease: Vaginal atrophy",
+    "source_link": "https://doi.org/10.3389/fbioe.2026.1961380",
+    "genes": [
+      "USP45"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43120315",
+    "title": "Trio exome sequencing in patients with global developmental delay and intellectual disability in Rwanda.",
+    "authors": "Dukuze N, Hitayezu J, Uyisenga JP, Hakizimana O, Akimana MV, Mizero L, Caberg JH, Dideberg V, Bours V, Alagbonsi AI, Uwineza A.",
+    "journal": "BMC medical genomics",
+    "date": "2026-09-05",
+    "ai_summary": "Trio exome sequencing in 25 Rwandan families with syndromic global developmental delay/intellectual disability yielded a diagnosis in 60% (15/25), identifying 13 pathogenic and 3 likely pathogenic variants split evenly between copy number variants and single-nucleotide variants, most arising de novo in neurodevelopmental disorder genes. The authors conclude that combining thorough clinical evaluation with trio ES is highly diagnostic in this clinically selected hospital cohort and supports integrating genomic testing into routine care, while noting the need for validation in larger population-based studies.",
+    "source_link": "https://doi.org/10.1186/s12920-026-02453-z",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43121284",
+    "title": "Extracellular matrix mechanical remodeling as a pathological switch: mechanosensing, disease progression, and therapeutic reprogramming.",
+    "authors": "Qian XY, Wang YW, Tan PC, Zhou SB.",
+    "journal": "Frontiers in molecular biosciences",
+    "date": "2026-11-17",
+    "ai_summary": "This review compares how the mechanical properties of the extracellular matrix are remodeled across chronic lung disease, cancer, arthritis, cardiovascular disease, and neurodegenerative disease, finding that while stiffening is common in fibrosis and cancer, other conditions involve regional softening or altered time-dependent behavior reflecting tissue-specific changes in matrix composition and organization. Cells detect these changes through adhesion complexes, mechanosensitive ion channels, and YAP/TAZ-related signaling, with effects varying by cell type and disease stage, and measurement comparability is limited by differences in method and spatial scale. Therapies aimed at modifying the matrix or disrupting abnormal mechanotransduction currently lack strong evidence that they restore tissue mechanics, so better mapping of spatial and temporal mechanical changes is needed for more precise ECM-targeted treatments.",
+    "source_link": "https://doi.org/10.3389/fmolb.2026.1969013",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "43134811",
+    "title": "Host-autonomous regeneration as a goal of cell and gene therapy for intervertebral disc degeneration.",
+    "authors": "Wang W, Liu J, Zhu M, Lu H, Guo Q, Sheng W, Qi C, Qiao Y, Zhao X.",
+    "journal": "Frontiers in bioengineering and biotechnology",
+    "date": "2026-11-19",
+    "ai_summary": "This review argues that cell and gene therapies for intervertebral disc degeneration should be judged by whether they achieve host-autonomous regeneration—sustained tissue renewal by host-derived cells and their microenvironment rather than dependence on an external therapeutic activity. It links senescence-associated defects in genome maintenance, protein turnover and metabolism to impaired inflammatory clearance, progenitor depletion and regional mechanical constraints, explaining why correcting a single molecular response may fail to restore matrix synthesis, retention or damage disposal. The authors compare endogenous gene regulation, donor-derived signalling and cell transplantation by the functions they restore, and propose a deficit-directed approach in which added components address demonstrated residual limitations. They recommend validation that attributes new matrix to its cellular source, measures effective treatment activity, and assesses tissue function under load, supported by human-relevant models and product-specific potency assays.",
+    "source_link": "https://doi.org/10.3389/fbioe.2026.2047254",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
+  },
+  {
+    "pmid": "40546983",
+    "title": "Mechanical stimulation in 2D: A potent accelerator of matrix mineralization in ATDC5 chondrogenic cells.",
+    "authors": "Quexada-Rodríguez D, Messelmani T, Jellali R, Le Goff A, Ho Ba Tho MC, Garzón-Alvarado D, Trabelsi O.",
+    "journal": "Journal of orthopaedics",
+    "date": "2025-05-31",
+    "ai_summary": "Cyclic tensile strain (12% at 0.05 Hz, 1 h/day for 5 days) applied to ATDC5 chondrogenic cells grown on collagen-coated PDMS membranes increased Alizarin Red staining by 32% versus controls, with SEM/EDX confirming calcium-phosphate deposition. The authors attribute the accelerated mineralization to enhanced chondrocyte hypertrophy and alignment of ECM components, and propose that combining mechanical with biochemical cues improves in vitro models of endochondral ossification and tissue-engineering approaches.",
+    "source_link": "https://doi.org/10.1016/j.jor.2025.05.058",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-07"
   }
 ]
