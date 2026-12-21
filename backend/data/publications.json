@@ -99892,5 +99892,791 @@
       "Cilia"
     ],
     "first_seen": "2026-12-15"
+  },
+  {
+    "pmid": "43206906",
+    "title": "The cilia-endosome axis in health and disease.",
+    "authors": "Otsu W, Saito M, Sung CH.",
+    "journal": "Journal of biomedical science",
+    "date": "2026-12-17",
+    "abstract": "<h4>Background</h4>Primary cilia are specialized sensory and signaling organelles present in most vertebrate cell types. Intraciliary trafficking, particularly intraflagellar transport and the passage of ciliary cargoes through the transition zone barrier, has been extensively reviewed. Less well understood are the mechanisms that select nascent membrane cargoes for ciliary targeting, retrieve activated cargoes from the ciliary membrane for recycling or degradation, and remodel ciliary membranes during assembly and disassembly. These processes involve endosome-regulated vesicular trafficking. Main body Here, we review how endosome-mediated trafficking contributes to ciliary cargo delivery and sorting, periciliary endocytosis, and membrane remodeling during ciliogenesis and ciliary resorption. We further highlight the photoreceptor outer segment, a highly specialized sensory cilium whose extraordinary membrane expansion, continuous renewal, and polarized protein composition impose unique demands on selective ciliary trafficking. Disruption of these trafficking processes in photoreceptors contributes to retinal degenerative disorders, including retinitis pigmentosa, a prominent manifestation of many ciliopathies. We also discuss the role of endosomal sorting in ciliary delivery of the polycystin complex in polycystic kidney disease and briefly review evidence that endosome-cilium trafficking may contribute to other disorders.<h4>Conclusion</h4>Together, these studies support an endosome-cilium axis in which endosomal compartments may function not only as trafficking intermediates but also as regulatory hubs that help establish and maintain ciliary composition, membrane dynamics, and functional homeostasis. Defining how ciliary cargoes are selected and delivered through endosome-associated pathways, and how these processes are altered in disease, will be important for advancing our understanding of ciliary biology and cilia-associated disorders.",
+    "ai_summary": "This review examines how endosome-mediated vesicular trafficking contributes to primary cilia biology, covering ciliary cargo delivery and sorting, periciliary endocytosis, and membrane remodeling during ciliogenesis and resorption. It highlights the photoreceptor outer segment, where disrupted selective trafficking contributes to retinal degeneration including retinitis pigmentosa, and discusses endosomal sorting of the polycystin complex in polycystic kidney disease. The authors conclude that endosomal compartments act not only as trafficking intermediates but as regulatory hubs maintaining ciliary composition, membrane dynamics, and homeostasis, and that understanding these pathways is key to understanding cilia-associated disorders.",
+    "source_link": "https://doi.org/10.1186/s12929-026-01306-2",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Ciliopathy",
+      "Flagella",
+      "Polycystic kidney disease",
+      "Retinitis pigmentosa"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43212716",
+    "title": "Selective enrichment of tryptophan-blade β-propellers in cilia.",
+    "authors": "Feng X, Dabbous T, Alachkar A.",
+    "journal": "FEBS open bio",
+    "date": "2026-12-18",
+    "abstract": "Cilia are sensory and signaling organelles assembled by multiprotein complexes, many containing β-propeller scaffolds, radial scaffolds of repeated blade-like units. However, whether this recurring presence reflects a broader structural organization of cilia has not been established. Analyzing reviewed human β-propellers, we found that β-propellers are enriched among ciliary proteins and that this enrichment arises overwhelmingly from families with tryptophan (Trp)-containing blades, particularly WD40-propellers. However, none of the 73 Kelch-type β-propellers, which carry tyrosine (Tyr) at the equivalent blade position, were ciliary. Light- and vision-related biology was also enriched among ciliary β-propellers, and within these proteins, all tryptophan residues are more strongly evolutionarily conserved than tyrosine residues. These findings reveal a selectively enriched and conserved Trp-blade organization of the ciliary proteome, whose members are prominent in light- and vision-related ciliary biology.",
+    "ai_summary": "Analysis of reviewed human β-propellers shows that ciliary proteins are enriched for β-propellers, and this enrichment comes almost entirely from families with tryptophan-containing blades, especially WD40-propellers; none of the 73 Kelch-type β-propellers (which carry tyrosine at the equivalent position) were ciliary. Light- and vision-related biology was also enriched among ciliary β-propellers, and within these proteins tryptophan residues are more evolutionarily conserved than tyrosine residues, pointing to a selectively enriched and conserved Trp-blade organization of the ciliary proteome.",
+    "source_link": "https://doi.org/10.1002/2211-5463.70384",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43216924",
+    "title": "Nuclear roles of ciliopathy proteins BBS4 and BBS6 in the cellular stress response.",
+    "authors": "Kieckhöfer E, Reece E, Patnaik SR, Günzler J, Huß I, Maissl V, Ebert LK, Cetiner M, Steiner JD, Wollscheid HP, Slaats GG, Schermer B, May-Simera HL.",
+    "journal": "Cell death discovery",
+    "date": "2026-12-19",
+    "abstract": "Bardet-Biedl syndrome (BBS) is a pleiotropic ciliopathy caused by dysfunction of proteins that regulate primary cilium dynamics and signaling. It is caused by genetic variants in genes encoding more than 26 BBS proteins. BBS proteins are best known for their roles in ciliary trafficking; however, increasing evidence points to functions outside the cilium. Here, we uncover a nuclear function of the ciliopathy-associated proteins BBS4 and BBS6, linking them to PARP-dependent stress signaling and regulated cell death signaling. Under basal conditions, BBS4 was predominantly cytoplasmic, whereas BBS6 displayed a detectable nuclear pool. Acute stress and induction of DNA damage promoted nuclear enrichment and recruitment to DNA damage sites. Interaction proteomics and stress-challenge assays further supported functional divergence between BBS4 and BBS6 and implicated BBS4 in modulation of parthanatos-associated signaling. Collectively, our findings expand the functional landscape of BBS proteins in the kidney and suggest that dysregulated nuclear stress responses, including parthanatos, may contribute to BBS pathogenesis.",
+    "ai_summary": "Gene: BBS4\nFinding: Under acute stress and DNA damage, BBS4 enriches in the nucleus and is recruited to DNA damage sites, and interaction proteomics and stress-challenge assays implicate it in modulating PARP-dependent parthanatos signaling, with functional divergence from BBS6.\nDisease: Bardet-Biedl syndrome (BBS)",
+    "source_link": "https://doi.org/10.1038/s41420-026-03521-0",
+    "genes": [
+      "BBS4"
+    ],
+    "diseases": [
+      "Bardet-Biedl syndrome",
+      "Cilia",
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43188350",
+    "title": "Clinical utility of carrier screening using whole genome sequencing (WGS) for reproductive risk assessment.",
+    "authors": "Ciria-Abad S, Razquin-Sola S, Matalonga L, García-Solaesa V, Alvira-Iraizoz F, Miranda-Pérez M, Zabaleta-Jurío J, Alonso-Sánchez Á.",
+    "journal": "Human genomics",
+    "date": "2026-09-24",
+    "abstract": "<h4>Background</h4>Genetic carrier screening has considerable potential to prevent the transmission of hereditary diseases. Assessing reproductive risk enables the identification of asymptomatic individuals carrying pathogenic variants that can be transmitted to their offspring. In this study, whole-genome sequencing (WGS) was performed on 1567 individuals (398 couples) enrolled in the NAGEN program. Participants underwent opportunistic screening using a 'Tier 1' reproductive risk panel comprising cystic fibrosis, fragile X syndrome, and spinal muscular atrophy. A subcohort of 149 individuals (74 couples) undergoing assisted reproduction was then analysed using a 'Tier 3' expanded panel including 113 genes associated with autosomal recessive and X-linked disorders, as recommended by the American College of Medical Genetics and Genomics (ACMG).<h4>Results</h4>The 'Tier 1' analysis identified pathogenic variants in 6% of individuals, including two couples in which both partners carried variants in the CFTR gene, placing them at risk of having affected offspring. Expanding the panel from 3 to 113 genes introduced analytical challenges but increased the carrier detection rate from 6% to 40%. This broader analysis identified a couple carrying pathogenic variants in the ARSA gene, associated with metachromatic leukodystrophy, and a woman carrying a pathogenic variant in the X-linked RS1 gene, associated with retinoschisis 1. All carriers were offered reproductive options, including preimplantation testing for monogenic diseases (PGT-M).<h4>Conclusions</h4>The increase in carrier detection highlights the value of integrating preconception genetic screening into healthcare systems. This approach could reduce the medical, social, and economic burden of Mendelian disorders by raising awareness of carrier status and enabling reproductive options.",
+    "ai_summary": "Whole-genome sequencing carrier screening in 1,567 individuals (398 couples) using a 3-gene Tier 1 panel (cystic fibrosis, fragile X syndrome, spinal muscular atrophy) detected pathogenic variants in 6% of participants, including two couples where both partners carried CFTR variants and were therefore at risk of affected offspring. Expanding to a 113-gene ACMG-recommended Tier 3 panel in a subcohort of 149 individuals (74 couples) undergoing assisted reproduction raised the carrier detection rate from 6% to 40%, identifying a couple with ARSA variants (metachromatic leukodystrophy) and a woman with an X-linked RS1 variant (retinoschisis 1). All carriers were offered reproductive options including PGT-M, supporting integration of preconception genetic screening into healthcare systems.",
+    "source_link": "https://doi.org/10.1186/s40246-026-01047-1",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43189864",
+    "title": "Recurrent Perinatally Lethal Ciliopathy in Japanese Siblings Carrying Compound Heterozygous <i>TMEM67</i> Variants: A Case Report.",
+    "authors": "Tsuchiya N, Tanoshima M, Anzai F, Sueyoshi S, Ijuin A, Imanishi K, Nagase H, Ishikawa H, Kuroda Y, Takahashi Y, Hiiragi K, Shindo R, Obata S, Kohara M, Kemmotsu T, Hayama T, Echigoya T, Aoki S, Murase M, Miyagi E.",
+    "journal": "Case reports in genetics",
+    "date": "2026-12-14",
+    "abstract": "Pathogenic variants in <i>TMEM67</i> are associated with overlapping ciliopathies, including Joubert syndrome and Meckel-Gruber syndrome, which can be challenging to distinguish based on prenatal findings. Herein, we describe two siblings born to healthy, nonconsanguineous Japanese parents in separate pregnancies. Both pregnancies were complicated by oligohydramnios, bilateral cystic kidneys, and cerebellar abnormalities, and both infants died shortly after birth. In the first child, fetal magnetic resonance imaging (MRI) demonstrated findings suggestive of the molar tooth sign (MTS) and consistent with Joubert syndrome. The infant was delivered at 35 weeks and 1 day and died of respiratory failure 11 h after birth; autopsy confirmed pulmonary hypoplasia and bilateral cystic kidneys. The second child had hydrocephalus and cerebellar hypoplasia without a definitive MTS; pulmonary hypoplasia was observed on fetal MRI at 29 weeks and 6 days. Emergency cesarean delivery was performed at 30 weeks and 6 days because of bleeding associated with complete placenta previa. The infant received palliative care and died approximately 2 h after birth. Exome sequencing in the first child identified NM_153704.6:c.1243G > A (p.Val415Met) and c.2100 + 3A > G in <i>TMEM67</i>. Parental Sanger sequencing established maternal and paternal inheritance, respectively, and targeted testing confirmed the same genotype in the second child. Both variants have been reported previously and remain classified as variants of uncertain significance following our conservative ACMG/AMP reassessment. The recurrent phenotype and shared genotype support consideration of a possible <i>TMEM67</i>-related etiology, without establishing molecular causality. This family provides clinical and segregation evidence across separate pregnancies and illustrates the value and limitations of integrating prenatal imaging with genomic testing and family analysis.",
+    "ai_summary": "Gene: TMEM67\nFinding: Two siblings with a recurrent perinatally lethal phenotype (oligohydramnios, bilateral cystic kidneys, cerebellar abnormalities, pulmonary hypoplasia) shared compound heterozygous TMEM67 variants, c.1243G>A (p.Val415Met) and c.2100+3A>G, inherited maternally and paternally, though both remain classified as variants of uncertain significance.\nDisease: Perinatally lethal ciliopathy with features overlapping Joubert syndrome and Meckel-Gruber syndrome",
+    "source_link": "https://doi.org/10.1155/crig/3930068",
+    "genes": [
+      "TMEM67"
+    ],
+    "diseases": [
+      "Ciliopathy",
+      "Hydrocephalus",
+      "Joubert syndrome",
+      "Meckel syndrome"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43200187",
+    "title": "Consensus statements for infection prevention and control in primary ciliary dyskinesia foundation clinical and research centers network sites: a modified Delphi study.",
+    "authors": "Carr KA, Shapiro AJ, Olivier KN, Saba TG, Das S, Ferkol TW, Leigh MW, Manion M, Chalmers SJ, Keating CL, O'Connor MG.",
+    "journal": "Infection control and hospital epidemiology",
+    "date": "2026-12-17",
+    "abstract": "<h4>Introduction</h4>Primary ciliary dyskinesia (PCD) is characterized by chronic and recurrent pulmonary infections, which ultimately contribute to disease progression and morbidity. There is currently no consensus on infection prevention and control (IPC) procedures across PCD Foundation Clinical and Research Centers Network (PCDF-CRCN) sites in North America. In this study, we developed IPC statements based on expert consensus for the care of children and adults with PCD in North America.<h4>Methods</h4>Experts from all PCDF-CRCN sites were invited to participate. A modified Delphi process consisting of three iterative survey rounds was conducted using REDCap. Each survey consisted of 35 statements regarding IPC practices. IPC statements were constructed by a committee of expert stakeholders based on a literature review and clinical experience. The RAND appropriateness criteria were used to identify IPC statements that reached expert consensus.<h4>Results</h4>Of 61 invited PCDF-CRCN sites, 40 (66%) completed all three survey rounds, including 20 (50%) pediatric centers, 11 (28%) adult centers, and 9 (23%) combined adult and pediatric centers. Of the 35 proposed IPC statements, 29 (83%) achieved consensus.<h4>Conclusions</h4>Developed through a modified Delphi process with robust adult and pediatric expert clinician representation, this study provides the first set of consensus statements regarding IPC practices for people with PCD in North America. In the context of limited high-quality evidence, these statements provide practical guidance for clinicians to employ IPC practices in PCD care. Further research is needed to inform evidence-based IPC strategies and to assess their impact on clinical outcomes in PCD.",
+    "ai_summary": "This modified Delphi study developed the first expert-consensus infection prevention and control (IPC) statements for North American PCD Foundation Clinical and Research Centers Network sites, addressing the lack of standardized IPC procedures for children and adults with primary ciliary dyskinesia. Across three survey rounds, 40 of 61 invited sites (66%) completed all rounds, and 29 of 35 proposed IPC statements (83%) reached consensus using RAND appropriateness criteria. The authors note that high-quality evidence is limited, so these statements offer practical guidance while further research is needed to establish evidence-based IPC strategies and their impact on clinical outcomes.",
+    "source_link": "https://doi.org/10.1017/ice.2026.10627",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Primary ciliary dyskinesia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43211149",
+    "title": "Deletion of the small GTPase Rab7 in the Nephron causes cystic kidney disease in mice.",
+    "authors": "Krausel V, Vöing K, Rogg M, Meng L, Yan L, Gilhaus K, Wallbrück H, Goretzko J, Poór JM, Adiprasito JB, Guter M, Vollenbroeker B, Michgehl U, Bayraktar S, Edinger AL, Ciarimboli G, Helmstädter M, Rescher U, George B, Xia Y, Schell C, Weide T, Pavenstaedt H, Braun DA.",
+    "journal": "American journal of physiology. Cell physiology",
+    "date": "2026-12-18",
+    "abstract": "Polycystic kidney disease (PKD) is a heterogenous group of inherited disorders characterized by the development of fluid-filled cysts that gradually replace normal kidney tissue, causing progressive chronic kidney disease. While most forms of PKD are associated with dysfunction of primary cilia or related proteins, other cellular processes may also be involved. To investigate the role of cellular pathways that control homeostasis, recycling, and degradation of proteins in kidney epithelial cells and in cyst formation, we here studied deficiency of Rab7, a key regulator of late endosomal maturation, autophagy, and lysosomal degradation by combining <i>in vivo</i> and <i>in vitro</i> models. Nephron-specific knockout of Rab7 in mice led to congenital kidney cyst formation and kidney fibrosis that was accompanied by an accumulation of lysosomal vesicles and defects in catabolic and recycling pathways as shown by proteomic profiling of isolated tubules using LC-MS/MS. Histological analyses revealed that cyst formation was accompanied by progressive dedifferentiation and atrophy of tubular epithelial cells. CRISPR/Cas9-engineered Rab7 MDCK-II knockout cells showed lysosomal accumulation, defects in lumen formation, and misorientation of mitotic spindles in 3D culture. The multiluminal phenotype in MDCK-II cells could be recapitulated by pharmacological inhibition of lysosomal processing using Bafilomycin A1. In kidney organoids derived from PKD patients, ML-098, a pharmacological Rab7 activator attenuated cyst formation. Using complementary <i>in vivo</i> and <i>in vitro</i> models, our data indicate an important role of the small GTPase Rab7 in tubular epithelial cell function and link endolysosomal pathways to the formation of kidney cysts and defects in mitotic spindle orientation.",
+    "ai_summary": "Gene: Rab7\nFinding: Nephron-specific Rab7 knockout in mice caused congenital kidney cysts and fibrosis with lysosomal vesicle accumulation and catabolic/recycling defects, while Rab7-deficient MDCK-II cells showed lysosomal accumulation, lumen formation defects, and mitotic spindle misorientation; pharmacological Rab7 activation (ML-098) attenuated cyst formation in patient-derived kidney organoids.\nDisease: Cystic kidney disease (polycystic kidney disease)",
+    "source_link": "https://doi.org/10.1152/ajpcell.90205.2026",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43189809",
+    "title": "Role of impulse oscillometry in multimodal testing in muco-obstructive lung disease.",
+    "authors": "Kogias C, Busack LM, von Bernuth H, Gasparis N, Hatziagorou E, Szmala A, Zahl R, Mall MA, Thee S, Stahl M.",
+    "journal": "ERJ open research",
+    "date": "2026-11-01",
+    "abstract": "<h4>Background</h4>Evidence of the clinical utility of impulse oscillometry (IOS) in muco-obstructive lung disease is limited. We compared IOS with nitrogen multiple-breath washout (N<sub>2</sub>MBW), spirometry, and body plethysmography in cystic fibrosis, primary ciliary dyskinesia, and humoral immunodeficiencies.<h4>Method</h4>At routine follow-up, 111 patients (median age 19.7 years; 42.3% male) underwent same-day IOS, N<sub>2</sub>MBW, spirometry and body plethysmography. We evaluated feasibility, abnormality detection, cross-test associations in the total cohort and by disease group, and modelled predictors of elevated lung clearance index (LCI).<h4>Results</h4>IOS showed excellent feasibility (100.0%), followed by N<sub>2</sub>MBW (99.1%); body plethysmography and spirometry were less feasible, mainly due to poor cooperation in children and effort limits in advanced disease. IOS indices indicated air trapping and ventilation inhomogeneity. Respiratory reactance at 5 Hz and resonance frequency (<i>f</i> <sub>res</sub>) achieved area under the curve ≥0.70 for predicting elevated LCI, with <i>f</i> <sub>res</sub> demonstrating the highest specificity and negative predictive value, while reactance area showed the greatest sensitivity. IOS correlated with both LCI and the body plethysmographic air-trapping marker residual volume (RV)/total lung capacity (TLC). In primary ciliary dyskinesia and humoral immunodeficiencies, IOS-LCI correlations exceeded IOS-spirometry correlations and IOS related closely to RV and RV/TLC, indicating sensitivity to small-airways dysfunction when spirometry may be normal; cystic fibrosis showed similar but weaker patterns.<h4>Conclusion</h4>Across ages and diagnoses, IOS aligns with N<sub>2</sub>MBW and body plethysmography and complements spirometry. Given its low effort and minimal need for cooperation, IOS can complement existing methods for detecting and monitoring small airways disease in muco-obstructive lung disease, where evidence and child-friendly tools remain limited.",
+    "ai_summary": "Impulse oscillometry was feasible in all 111 patients and detected air trapping and ventilation inhomogeneity, correlating with lung clearance index and plethysmographic residual volume measures across cystic fibrosis, primary ciliary dyskinesia, and humoral immunodeficiencies. Reactance indices predicted elevated lung clearance index (AUC ≥0.70), and IOS–LCI correlations exceeded IOS–spirometry correlations in PCD and humoral immunodeficiency, suggesting sensitivity to small-airways dysfunction when spirometry is normal. IOS is a low-effort, child-friendly complement to existing methods for detecting and monitoring small airways disease in muco-obstructive lung disease.",
+    "source_link": "https://doi.org/10.1183/23120541.01675-2025",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Primary ciliary dyskinesia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43184729",
+    "title": "Renal water handling at early stages of autosomal dominant polycystic kidney disease.",
+    "authors": "García-Nieto VM, González-Rodríguez JD, Gil-Villena M, Luis-Yanes MI.",
+    "journal": "Pediatric nephrology (Berlin, Germany)",
+    "date": "2026-12-14",
+    "abstract": "<h4>Background</h4>Previous publications in children with autosomal dominant polycystic kidney disease (ADPKD) have described that there is an alteration of renal water handling in a large percentage of cases, with a striking reduction in maximum urinary osmolality (UOsm). The aim of the present work is to analyze this kidney function in children and adolescents with ADPKD and describe the evolution at two points of their disease.<h4>Patients and methods</h4>We included 31 patients (15 male, 16 female) with bilateral renal cysts and a family history of ADPKD, who had, at least, their urinary volume (V/GFR) quantified and a kidney ultrasound performed both in the first period (P1; age 8.8 ± 4.2 years) and in the second (P2; age 15.4 ± 3.3 years). UOsm was determined after desmopressin stimulation and GFR was estimated (eGFR) using creatinine-based equations.<h4>Results</h4>Significant differences were observed in the length of both kidneys at P2 compared to P1. No differences were observed in UOsm, eGFR, V/GFR and albuminuria between both periods. UOsm was reduced in 8/28 cases at P1 and in 5/23 cases at P2. Furthermore, V/GFR values were slightly lower than the mean values normal for age.<h4>Conclusions</h4>In this pilot cohort, urinary concentrating defects were less frequent than previously reported and showed no clear association with kidney growth or other clinical parameters.",
+    "ai_summary": "In this cohort of 31 children and adolescents with ADPKD followed at two time points (mean ages 8.8 and 15.4 years), kidney length increased significantly over time, but maximum urinary osmolality after desmopressin, eGFR, V/GFR, and albuminuria did not change. Reduced urinary concentrating capacity was less frequent than previously reported (8/28 at the first evaluation and 5/23 at the second) and showed no clear association with kidney growth or other clinical parameters.",
+    "source_link": "https://doi.org/10.1007/s00467-026-07662-3",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43190528",
+    "title": "Fasting-mimicking diet retards cyst progression by reprogramming metabolism in autosomal dominant polycystic kidney disease.",
+    "authors": "Qing B, Li Y, Geng M, Qu S, Dou X, Wang M, Chen Y, Zhang JY, Zhang L, Zhou XJ, Liu Z.",
+    "journal": "American journal of physiology. Renal physiology",
+    "date": "2026-12-15",
+    "abstract": "Autosomal dominant polycystic kidney disease (ADPKD) is a leading genetic cause of end-stage renal disease with limited therapeutic options. Metabolic reprogramming drives cyst growth, suggesting that dietary interventions targeting metabolism may be beneficial. The fasting-mimicking diet (FMD), a periodic low-calorie regimen that induces fasting-like metabolism, has not been evaluated in ADPKD. We investigated cyclic FMD in the slowly progressive <i>Pkd1<sup>RC/RC</sup></i> mouse model (6 cycles, 6-9 months of age) and in an exploratory, single-center, open-label, non-randomized controlled pilot study (18 patients with ADPKD: 12 who opted for FMD and 6 controls; 3 monthly FMD cycles). In mice, renal pathology, and cellular and metabolic changes were assessed using histology, single-nucleus RNA sequencing, and metabolomics, while safety, feasibility, and metabolic and renal parameters were monitored in patients. FMD significantly reduced kidney-to-body weight ratio, cyst index, and blood urea nitrogen levels in <i>Pkd1<sup>RC/RC</sup></i> mice, accompanied by decreased cyst cell proliferation, inflammation, and fibrosis. Single-nucleus transcriptomics revealed marked reductions in disease-specific cyst cell populations and restoration of tubular functional gene programs, while metabolomics showed reversal of ADPKD-associated metabolic alterations. In patients, FMD was well tolerated and feasible, with favorable adherence and alterations in circulating energy metabolites. Together, these findings demonstrate that cyclic FMD delays ADPKD progression in a mouse model and provide preliminary clinical evidence supporting further investigation of FMD as a dietary intervention for ADPKD.",
+    "ai_summary": "Gene: PKD1\nFinding: Cyclic fasting-mimicking diet reduced kidney-to-body weight ratio, cyst index, and blood urea nitrogen in Pkd1RC/RC mice, with decreased cyst cell proliferation, inflammation, and fibrosis, reduced disease-specific cyst cell populations, restored tubular gene programs, and reversal of ADPKD-associated metabolic alterations; in an exploratory pilot study of 18 ADPKD patients, FMD was feasible and well tolerated with favorable adherence and changes in circulating energy metabolites.\nDisease: Autosomal dominant polycystic kidney disease (ADPKD)",
+    "source_link": "https://doi.org/10.1152/ajprenal.90131.2026",
+    "genes": [
+      "PKD1"
+    ],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43213942",
+    "title": "Prenatal genetic diagnosis and pregnancy outcome analysis of congenital anomalies of the kidney and urinary tract.",
+    "authors": "Li W, Li Q, Shen X, Fan L, Zhang J, Pan X, Shen G.",
+    "journal": "Frontiers in genetics",
+    "date": "2026-12-04",
+    "abstract": "<h4>Objective</h4>To investigate the prenatal ultrasound phenotypic features, genetic variant detection rates, and pregnancy outcomes of fetuses with congenital anomalies of the kidney and urinary tract (CAKUT), with the aim of informing prenatal genetic counseling and clinical decision-making.<h4>Methods</h4>This retrospective study included 73 pregnant women whose fetuses were prenatally identified as having CAKUT by ultrasound and who underwent invasive prenatal diagnosis at Huzhou Maternity and Child Health Care Hospital between January 2021 and June 2025. G-banded karyotyping was performed in all fetuses; 56 additionally underwent chromosomal microarray analysis (CMA), and 22 underwent whole-exome sequencing (WES). Subgroup analyses were performed according to the presence of additional anomalies, maternal age, and fetal sex, and overall genetic variant detection rates were compared across testing modalities and subgroups.<h4>Results</h4>CAKUT was identified in 73 of 4,743 prenatal diagnostic cases (1.54%) during the study period. The most common prenatal ultrasound phenotypes were multicystic dysplastic kidney (MCDK) (n = 19, 26.03%), unilateral renal agenesis (n = 13, 17.81%), and pelvicalyceal dilatation (n = 10, 13.70%). The overall genetic variant detection rate was 27.40% (20/73), with pathogenic or likely pathogenic (P/LP) variants identified in 14 cases (19.18%) and variants of uncertain significance (VUS) identified in 6 cases (8.22%). The genetic variant detection rates were 4.11% (3/73) for karyotyping, 25.00% (14/56) for CMA, and 31.82% (7/22) for WES. CMA and WES were associated with higher detection rates than karyotyping (CMA: χ<sup>2</sup> = 10.08, <i>P</i> = 0.002; WES: χ<sup>2</sup> = 4.17, <i>P</i> = 0.041); CMA and WES were not directly compared because of the small number of cases undergoing both modalities. The most common P/LP copy number variant (CNV) was the 17q12 microdeletion (n = 3), while single-nucleotide variants involved <i>PKD1</i>, <i>SLC34A1</i>, <i>RPS6KA3</i>, and <i>PKHD1</i>. The genetic variant detection rate was significantly higher in CAKUT with additional anomalies (55.56%, 10/18) than in isolated CAKUT (18.18%, 10/55) (χ<sup>2</sup> = 9.52, <i>P</i> = 0.002). No significant differences were found by maternal age (<35 vs. ≥ 35 years: 27.42% vs. 27.27%) or fetal sex (female vs. male: 22.58% vs. 30.95%) (all <i>P</i> > 0.05). Among 68 fetuses with known pregnancy outcomes, pregnancy termination occurred in 20 (29.41%); the termination rate was higher in CAKUT with additional anomalies (55.56%, 10/18) than in isolated CAKUT (20.00%, 10/50) (χ<sup>2</sup> = 8.06, <i>P</i> = 0.005). Among 48 live-born infants, phenotypic concordance was 64.58% (31/48); 17 had no obvious renal structural abnormalities at last follow-up.<h4>Conclusion</h4>Compared with conventional karyotyping, CMA and WES demonstrated higher genetic variant detection rates in fetuses with CAKUT in this cohort. A definitive molecular diagnosis, together with the complexity of the CAKUT ultrasound phenotype, may inform pregnancy counseling and perinatal management.",
+    "ai_summary": "This retrospective study of 73 fetuses with prenatally ultrasound-detected congenital anomalies of the kidney and urinary tract (CAKUT) found an overall genetic variant detection rate of 27.40%, with pathogenic/likely pathogenic variants in 19.18%. Detection rates were higher with chromosomal microarray (25.00%) and whole-exome sequencing (31.82%) than with karyotyping (4.11%), and were significantly higher when CAKUT was accompanied by additional anomalies (55.56%) than in isolated CAKUT (18.18%). Single-nucleotide variants involved PKD1, SLC34A1, RPS6KA3, and PKHD1, and the most common pathogenic copy number variant was the 17q12 microdeletion. Pregnancy termination was more frequent in cases with additional anomalies, and among live-born infants phenotypic concordance was 64.58%.",
+    "source_link": "https://doi.org/10.3389/fgene.2026.2006690",
+    "genes": [
+      "PKD1",
+      "PKHD1"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43193463",
+    "title": "Prenatal Diagnosis of Echogenic Kidneys With Biallelic PKD1 Variants: Sonographic Phenotype and Outcome.",
+    "authors": "Bachi MA, Cabet S, Bacchetta J, Michel L, Xu E, Guibaud L.",
+    "journal": "Prenatal diagnosis",
+    "date": "2026-12-15",
+    "abstract": "<h4>Objective</h4>To characterise the prenatal ultrasound features of fetuses with biallelic PKD1 variants and to assess prognostic factors relevant for prenatal counseling.<h4>Methods</h4>This retrospective study included 13 fetuses from 10 families with confirmed biallelic PKD1 variants identified through a dedicated molecular panel for hyperechogenic fetal kidneys.<h4>Results</h4>All fetuses showed bilateral hyperechogenic nephromegaly (> +2 SD), exceeding 8 SD in 10 of them, with cysts in 62% and oligohydramnios or anhydramnios in 46%. Adverse early outcome was 46% (four terminations, one intrauterine death, one perinatal death). Kidney size was significantly greater in fetuses with adverse outcomes (p = 0.015). Pathology in three cases (Cases 1, 2 and 7) demonstrated features overlapping with ciliopathies, including Meckel-like and ARPKD-like patterns. Seven children are alive without renal failure (follow-up up to 60 months, median: 18 months), although three developed hypertension. Genetic analysis revealed substantial heterogeneity, including hypomorphic homozygous variants (n = 4) and compound heterozygous combinations (n = 9).<h4>Conclusion</h4>Biallelic PKD1 variants can produce a severe prenatal phenotype mimicking ARPKD. Kidney size and amniotic fluid volume are key prognostic indicators. Targeted testing for PKD1 should be considered in all severe early presentations of hyperechogenic kidneys to detect biallelic variants, even without a family history.",
+    "ai_summary": "Gene: PKD1\nFinding: Biallelic PKD1 variants caused bilateral hyperechogenic nephromegaly (>+2 SD, exceeding 8 SD in 10/13 fetuses) with cysts in 62% and oligohydramnios/anhydramnios in 46%; adverse early outcome occurred in 46% and was associated with significantly greater kidney size (p = 0.015), while 7 children survived without renal failure (3 with hypertension) and pathology showed ciliopathy-overlapping Meckel-like and ARPKD-like patterns.\nDisease: Severe prenatal hyperechogenic kidney phenotype mimicking ARPKD (including Meckel-like and ARPKD-like pathology)",
+    "source_link": "https://doi.org/10.1002/pd.70338",
+    "genes": [
+      "PKD1"
+    ],
+    "diseases": [
+      "Ciliopathy",
+      "Meckel syndrome",
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43210240",
+    "title": "Genes, Networks, and Karma in Retinal Development and Disease: The 2024 Friedenwald Award Lecture.",
+    "authors": "Swaroop A.",
+    "journal": "Investigative ophthalmology & visual science",
+    "date": "2026-12-01",
+    "abstract": null,
+    "ai_summary": null,
+    "source_link": "https://doi.org/10.1167/iovs.67.14.7",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43199817",
+    "title": "Computed Tomography, Magnetic Resonance Imaging, and Ultrasound Radiomics for Renal Cell Carcinoma and Chronic Kidney Disease: A Systematic Review of Current Evidence.",
+    "authors": "Chen Y, Xi Z, Gao X, Wang D.",
+    "journal": "Current medical imaging",
+    "date": "2026-12-09",
+    "abstract": "<h4>Introduction/objective</h4>Radiomics is an advanced quantitative imaging approach that extracts high-dimensional features from medical images to improve disease characterization and clinical decision-making. In renal diseases, particularly Renal Cell Carcinoma (RCC) and Chronic Kidney Disease (CKD), radiomics combined with Computed Tomography (CT), Magnetic Resonance Imaging (MRI), and Ultrasound (US) has shown potential for improving diagnostic accuracy. This systematic review aimed to evaluate the current evidence on CT-, MRI-, and US-based radiomics in adult renal diseases.<h4>Methods</h4>This systematic review followed PRISMA guidelines. PubMed, Web of Science, Scopus, and Embase were searched up to July 2026. Original studies evaluating CT-, MRI-, or US-based radiomics in adult renal diseases were included. Study selection, data extraction, and risk-of-bias assessment were performed independently by two reviewers.<h4>Results</h4>A total of 327 records were identified, and 66 studies were included. The reported area under the receiver operating characteristic curve (AUC) values for CT-based radiomics varied widely, ranging from approximately 0.79 to 0.95 across studies classifying RCC subtypes and differentiating benign from malignant lesions. The highest AUC values were generally reported in studies using internal validation sets, which were often small, without independent external validation. MRI-based radiomics generally showed slightly lower performance, although multimodal imaging approaches demonstrated improved results in some studies. US-based radiomics, although less extensively investigated, showed promising but more variable performance, particularly when combined with contrast-enhanced imaging and clinical data. Most reported results were based on internal validation or cross-validation rather than independent external test sets.<h4>Discussion</h4>The findings suggest that the diagnostic performance of renal radiomics varies across imaging modalities, clinical tasks, and validation strategies. Although CT- and MRI-based radiomics show potential for renal tumor characterization and subtype classification, the frequent reliance on internal validation, small validation cohorts, and methodological heterogeneity limits the generalizability of reported performance. Evidence for US- and contrast-enhanced US-based radiomics remains less extensive, while applications in CKD and other chronic or acute renal diseases are insufficiently investigated. The current evidence also does not establish whether radiomics-guided assessment improves clinical decision-making or patient outcomes.<h4>Conclusion</h4>The evidence is moderate for CT- and MRI-based radiomics in renal tumor characterization and subtyping, weak for US- and contrast-enhanced US-based radiomics, and insufficient for CKD, Acute Kidney Injury (AKI), and Autosomal Dominant Polycystic Kidney Disease (ADPKD), as well as for the clinical impact of radiomics across modalities. Larger, standardized studies with independent external validation are needed before routine clinical implementation.",
+    "ai_summary": "This systematic review of 66 studies found that CT-based radiomics for renal cell carcinoma characterization and subtype classification reports AUCs of roughly 0.79–0.95, with MRI-based approaches performing slightly lower and ultrasound-based radiomics showing promising but more variable results. However, most studies relied on small internal validation sets without independent external testing, and evidence is weak for ultrasound and insufficient for chronic kidney disease, acute kidney injury, and autosomal dominant polycystic kidney disease, as well as for any impact on clinical decision-making or patient outcomes. Larger standardized studies with external validation are needed before routine clinical use.",
+    "source_link": "https://doi.org/10.2174/0115734056515022261028050141",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43209164",
+    "title": "Structural and functional diversity of motile cilia.",
+    "authors": "Park H, He M.",
+    "journal": "Development (Cambridge, England)",
+    "date": "2026-12-18",
+    "abstract": "Cilia are conserved microtubule organelles with essential functions in locomotion and signaling in diverse species. In metazoans, this ancestral machinery evolved divergently: it was co-opted into specialized non-motile sensory cilia in some cell types, and amplified into hundreds of motile cilia per multiciliated cell (MCC) in others to drive epithelial fluid flow. The core architecture and the transcriptional networks driving motile cilia biogenesis are highly conserved in vertebrates. However, the morphologies and physiological functions of MCCs have diversified extensively across distinct tissue and lineages. Recognizing the tissue-specific plasticity in structure and function of MCCs is crucial for understanding the complex clinical spectrum of human motile ciliopathies. This Review summarizes the mechanisms underlying MCC formation and maturation, tissue-specific MCC heterogeneity, and technical advances as well as challenges in understanding how motile cilia heterogeneity may be regulated and coupled to tissue-specific physiology.",
+    "ai_summary": "This review discusses how multiciliated cells (MCCs) generate hundreds of motile cilia to drive epithelial fluid flow, noting that while the core architecture and transcriptional networks of motile cilia biogenesis are conserved in vertebrates, MCC morphology and physiological function vary widely across tissues and lineages. It covers mechanisms of MCC formation and maturation, tissue-specific MCC heterogeneity, and technical advances and challenges in understanding how this heterogeneity is regulated and coupled to tissue-specific physiology. The authors emphasize that recognizing this tissue-specific plasticity is important for understanding the complex clinical spectrum of human motile ciliopathies.",
+    "source_link": "https://doi.org/10.1242/dev.205804",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43202246",
+    "title": "Hypophosphatemic Osteomalacia Associated With Long-Term Intravenous Iron Sucrose in an Anuric Hemodialysis Patient: A Case Report.",
+    "authors": "Tolbix S, El Morjani M, Baba Z, Mougui A, Belkhou A.",
+    "journal": "Cureus",
+    "date": "2026-11-16",
+    "abstract": "Hypophosphatemic osteomalacia is a recognized complication of repeated intravenous iron infusions in patients with preserved kidney function. It results from an iron-induced rise in intact fibroblast growth factor 23 (FGF23), which causes renal phosphate wasting. It is rarely considered in hemodialysis patients, in whom hyperphosphatemia is the rule. We report the case of a 62-year-old anuric woman on hemodialysis for 22 years for polycystic kidney disease who had received 40 infusions of 200 mg iron sucrose (8 g in total) as maintenance therapy over 10 years, the last one two months before admission. She received no phosphate binder, vitamin D, or calcimimetic. She was referred for diffuse bone pain and proximal muscle weakness of 11 months' duration. Predialysis serum phosphate was low (0.40 and 0.52 mmol/L), alkaline phosphatase was elevated (2.35 times the upper limit of normal), and parathyroid hormone was 335 pg/mL, within the recommended dialysis target; 25-hydroxyvitamin D and serum calcium were normal. Review of her medical records revealed unexplored hypophosphatemia for at least five years. Intact FGF23 was low to low-normal (10.4 and 27.2 pg/mL), which is markedly inappropriate for a hemodialysis patient. Radiographs showed pseudofractures (Looser zones) and biconcave vertebrae. After iron withdrawal and oral phosphate supplementation, serum phosphate and alkaline phosphatase normalized, and pain decreased from 7/10 to 2/10 at eight months. The association with iron sucrose was rated as possible (Naranjo score of 3), and its mechanism remains unexplained, as the FGF23-mediated renal pathway cannot operate in anuria. Hypophosphatemia in a hemodialysis patient is never trivial and should prompt a search for osteomalacia.",
+    "ai_summary": "A 62-year-old anuric hemodialysis patient with polycystic kidney disease developed hypophosphatemic osteomalacia (bone pain, proximal weakness, Looser zones, biconcave vertebrae) after 10 years of maintenance intravenous iron sucrose (8 g total). Predialysis phosphate was persistently low with elevated alkaline phosphatase, while intact FGF23 was low to low-normal—inappropriate for dialysis—so the usual FGF23-mediated renal phosphate-wasting mechanism cannot explain the finding in anuria. Iron withdrawal plus oral phosphate normalized phosphate and alkaline phosphatase and reduced pain, with a possible causal link to iron sucrose (Naranjo score 3); the authors stress that hypophosphatemia in hemodialysis patients warrants evaluation for osteomalacia.",
+    "source_link": "https://doi.org/10.7759/cureus.119762",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43172248",
+    "title": "Extremely elevated CA 19-9 in a ruptured and presumed infected hepatic cyst in a patient with presumed ADPKD: A case report.",
+    "authors": "Seo YE, Bae CJ, Yoon JH, Lim CJ, Kim JS, Oh HH, Im CM, Kim KH, Lee WS, Joo YE, Cho SB.",
+    "journal": "Medicine",
+    "date": "2026-12-01",
+    "abstract": "<h4>Rationale</h4>Carbohydrate antigen 19-9 (CA 19-9) is a serum marker associated with pancreaticobiliary malignancy, but it is also secreted by biliary and cyst epithelium and is frequently elevated in benign polycystic liver disease. Values in the tens of thousands of U/mL are usually associated with malignancy, while benign causes of such marked elevation have rarely been reported.<h4>Patient concerns</h4>An 80-year-old woman with polycystic liver and kidney disease presented with a 10-day history of intermittent fever and right upper quadrant pain that had worsened despite 8 days of antibiotic therapy at an outside hospital, along with presyncope.<h4>Diagnoses</h4>Computed tomography showed numerous hepatic and renal cysts with a perihepatic fluid collection consistent with rupture of a right hepatic cyst; the largest hepatic dome cyst measured approximately 11 cm. Serum CA 19-9 was elevated at 29,600 U/mL (reference range, <37 U/mL), with preserved renal function. Indium-111-labeled leukocyte single-photon emission computed tomography/computed tomography (WBC SPECT/CT), performed after 12 days of continuous antibiotic therapy, showed no significant focal uptake in the suspected infected cysts. 18F-fluorodeoxyglucose positron emission tomography/computed tomography (FDG PET/CT) showed intense hypermetabolism along the hepatic cyst wall (maximum standardized uptake value, 18.8) with reactive lymphadenopathy. Based on the clinical course and imaging findings, a ruptured hepatic cyst with clinically presumed infection was diagnosed, although microbiological confirmation was unavailable.<h4>Interventions</h4>Percutaneous drainage was considered technically infeasible because the suspected infected cysts were located at the hepatic dome, and surgery was not pursued because of the patient's advanced age and comorbidities. She was treated conservatively with prolonged antibiotic therapy.<h4>Outcomes</h4>Fever and pain resolved by hospital day 3, with more gradual improvement in inflammatory markers. CA 19-9 decreased from 29,600 to 166.87 U/mL at 4 months. Follow-up FDG PET/CT at 8 months showed marked improvement, and no evidence of malignancy or recurrence was identified during 11 months of follow-up, although occult malignancy could not be excluded with certainty.<h4>Lessons</h4>Hepatic cyst infection can mimic malignancy with marked CA 19-9 elevation. Benign causes should therefore be considered even when CA 19-9 levels are extremely high, and careful clinical and imaging follow-up is essential.",
+    "ai_summary": "An 80-year-old woman with polycystic liver and kidney disease presented with fever and right upper quadrant pain; CT showed a ruptured, presumed infected hepatic cyst and serum CA 19-9 was markedly elevated at 29,600 U/mL. Managed conservatively with prolonged antibiotics, she improved clinically, CA 19-9 fell to 166.87 U/mL by 4 months, and 11 months of follow-up showed no malignancy or recurrence, illustrating that infected hepatic cysts can mimic malignancy with extreme CA 19-9 elevation and warrant careful clinical and imaging follow-up.",
+    "source_link": "https://doi.org/10.1097/md.0000000000051905",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "42888305",
+    "title": "Insulin-mediated ciliary remodeling in the choroid plexus epithelium.",
+    "authors": "Trapp M, Ritter LA, Döking G, Cleland J, Hill AD, Patrizi A.",
+    "journal": "Cellular and molecular life sciences : CMLS",
+    "date": "2026-10-15",
+    "abstract": "The choroid plexus (ChP) epithelium plays a crucial role in cerebrospinal fluid production and brain homeostasis. ChP is mainly composed of multiciliated epithelial cells that exhibit a noncanonical ciliary organization whose function is still debated. Insulin signaling is known to be important for central nervous system function, but its role in ChP function and ciliary organization has not been elucidated yet. To investigate how prolonged insulin exposure modulates ChP cells, we treated primary murine choroid plexus epithelial cells (pCPECs) with insulin for up to six days and used a combination of immunohistochemistry, RT-qPCR, RNA fluorescence in situ hybridization, single cell analysis and Western Blot to explore underlying molecular mechanisms. We demonstrated that prolonged insulin treatment significantly increased the percentage of multiciliated clustered pCPECs and their axoneme length. Prolonged insulin treatment selectively induced translocation of IFT20, a key component of the intraflagellar transport system, to the ciliary axoneme by increasing the cytoplasmatic surface area covered by IFT20. To note, the expression of insulin receptors (IRs) in ex vivo ChP epithelial cells started during late embryogenesis and localized predominantly to the apical membrane, but not in the cilium. Our study suggests that insulin signaling may promote ciliary remodeling in choroid plexus epithelial cells, most likely by modulating intraflagellar transport dynamics involving IFT20. These findings reveal a novel role of insulin signaling in ChP cilia organization and function, with potential implications for cerebrospinal fluid (CSF) regulation and neurodevelopmental processes.",
+    "ai_summary": "Prolonged insulin exposure in primary murine choroid plexus epithelial cells increased the proportion of multiciliated clustered cells and axoneme length, and selectively drove IFT20 translocation to the ciliary axoneme by expanding the cytoplasmic area it covers. Insulin receptors appeared in ex vivo choroid plexus epithelium during late embryogenesis and localized mainly to the apical membrane rather than the cilium. The authors conclude that insulin signaling may remodel choroid plexus cilia, likely via intraflagellar transport dynamics involving IFT20, with possible implications for CSF regulation and neurodevelopment.",
+    "source_link": "https://doi.org/10.1007/s00018-026-06486-6",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Flagella"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43051591",
+    "title": "Kinocilium regression in auditory hair cells is modulated by mechanoelectrical transduction.",
+    "authors": "Qu C, Huang X, Liu L, Xu Z.",
+    "journal": "The Journal of biological chemistry",
+    "date": "2026-11-18",
+    "abstract": "Hair cells are characterized by their apical hair bundle comprising dozens of F-actin-filled stereocilia and a single microtubule-based kinocilium. The kinocilium, a specialized primary cilium, plays pivotal roles in hair bundle development. Unlike vestibular hair cells that retain their kinocilia into adulthood, mammalian auditory hair cells undergo kinocilium regression during postnatal maturation. The mechanism underlying kinocilium regression in auditory hair cells remains poorly understood. Here, we systematically examined the spatiotemporal pattern of kinocilium regression in the mouse cochlea. Our data showed that kinocilium regression followed a basal-to-apical and lateral-to-medial gradient, starting in basal outer hair cells (OHCs) at postnatal day 7 (P7) and concluding in apical inner hair cells (IHCs) at around P15. Moreover, we demonstrated that kinocilium regression was modulated by mechanoelectrical transduction (MET), as kinocilium regression was significantly delayed in MET-deficient IHCs. HDAC6 has been established as both sufficient and necessary for cilia disassembly in the mouse photoreceptors. However, our data indicated that HDAC6 was dispensable for kinocilium regression in auditory hair cells. Together, our work defines the spatiotemporal dynamics of auditory kinocilium regression and identifies MET as a key regulator of this process, providing a foundation for future investigation.",
+    "ai_summary": "Kinocilium regression in mouse cochlear hair cells follows a basal-to-apical and lateral-to-medial gradient, beginning in basal outer hair cells at P7 and ending in apical inner hair cells around P15. Regression is modulated by mechanoelectrical transduction, since it is significantly delayed in MET-deficient inner hair cells, whereas HDAC6 is dispensable for the process.",
+    "source_link": "https://doi.org/10.1016/j.jbc.2026.113773",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43121029",
+    "title": "Single-cell RNA sequencing of D. pseudoobscura testes reveals transcriptional signatures of heteromorphic spermatogenesis.",
+    "authors": "Messer F, Talbot A, Williams S, Harmston N, White-Cooper H.",
+    "journal": "Molecular biology and evolution",
+    "date": "2026-12-01",
+    "abstract": "Sperm heteromorphy, the production of multiple sperm morphs with distinct functions, has evolved repeatedly in animals, but its developmental and molecular basis remains poorly understood. In the Drosophila obscura group, males produce longer, fertilizing eusperm and shorter, non-fertilizing parasperm. To identify how these lineages diverge, we used single-cell RNA sequencing of D. pseudoobscura testes. The germline trajectory bifurcates at early spermatocytes; the eusperm and parasperm lineages then remain distinct through spermiogenesis. Euspermatocytes, destined to generate eusperm, exhibited higher transcription than paraspermatocytes. Differentially expressed genes included structural sperm tail components, chromatin condensation proteins, and postmeiotically transcribed genes. Gene duplications have generated paralogues with reciprocal expression patterns. Differential expression of critical transcriptional regulators may underpin the morph-specific transcriptomes. Specifically, the activator TGIF was enriched in euspermatocytes, while the repressor kmg was upregulated in paraspermatocytes. GFP-tagged Kmg showed higher abundance and greater chromatin localization in paraspermatocytes. We conclude that sperm morph identity is first apparent in early primary spermatocytes and is largely germline intrinsic. We propose that differential RNA provisioning and developmental timing correlate with sperm length, providing a framework for understanding the evolution and regulation of sperm heteromorphy.",
+    "ai_summary": "Single-cell RNA sequencing of D. pseudoobscura testes shows that the eusperm and parasperm lineages diverge at early spermatocytes and remain distinct through spermiogenesis, with euspermatocytes more transcriptionally active than paraspermatocytes. Differentially expressed genes include sperm tail components, chromatin condensation proteins, and postmeiotic genes, with duplicated paralogues showing reciprocal expression. The activator TGIF is enriched in euspermatocytes while the repressor kmg is upregulated in paraspermatocytes, where GFP-tagged Kmg shows greater abundance and chromatin localization. The authors conclude that sperm morph identity is established early and is largely germline intrinsic, proposing that differential RNA provisioning and developmental timing correlate with sperm length.",
+    "source_link": "https://doi.org/10.1093/molbev/msag297",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43194688",
+    "title": "KRAS-dependent mechanisms of primary cilium loss and re-formation during muscle cell proliferation and differentiation.",
+    "authors": "Chippalkatti R, Parisi B, Schaffner-Reckinger E, Laurini C, Gómez-Mulas A, Geimer Z, Abankwa DK.",
+    "journal": "Journal of cell science",
+    "date": "2026-12-16",
+    "abstract": "The primary cilium has been implicated in multiple developmental processes, such as cell migration and asymmetric cell division of stem- and progenitor cells. While most in vitro model systems examine ciliogenesis induced by serum starvation, it is not fully understood how this is regulated in proliferating stem- and progenitor cells. Here we employ the hierarchically organized C2C12 skeletal muscle cell line to examine how K-Ras4B participates in loss and re-formation of the primary cilium in stem- and progenitor cells. We show that MAPK-pathway activation supports ciliogenesis through phosphorylation of centrosomal protein CEP55, which can then no longer stabilize the master regulator of cilia disassembly Aurora kinase A. Conversely, activation of PKG2 increases Ser181-phosphorylation of K-Ras4B, which negatively regulates its binding to the ciliary trafficking chaperone PDE6D. This decreases the ciliary abundance of K-Ras4B and can promote terminal differentiation. Given that AMPK-activators also promote differentiation, we tentatively suggest that the ciliary AMPK-PKG2-pathway regulates ciliary K-Ras4B. Our work integrates a major mediator of mitogenic signaling into the regulation of ciliogenesis of proliferating muscle stem- and progenitor cells.",
+    "ai_summary": "The study uses C2C12 skeletal muscle cells to show how K-Ras4B regulates primary cilium loss and re-formation during proliferation and differentiation. MAPK activation promotes ciliogenesis by phosphorylating CEP55, preventing it from stabilizing the cilia disassembly regulator Aurora kinase A, while PKG2-mediated Ser181 phosphorylation of K-Ras4B reduces its binding to the ciliary trafficking chaperone PDE6D, lowering ciliary K-Ras4B and promoting terminal differentiation. The authors tentatively propose that a ciliary AMPK-PKG2 pathway regulates ciliary K-Ras4B.",
+    "source_link": "https://doi.org/10.1242/jcs.265190",
+    "genes": [
+      "CEP55",
+      "PDE6D"
+    ],
+    "diseases": [
+      "Cilia",
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43217332",
+    "title": "Concurrent Prenatal Diagnosis of Jeune, Sotos, and Malan Syndromes in a Singleton Pregnancy.",
+    "authors": "Wang K, Yuk Y, Berton J, Wong B, Wu Y, Shillington AL, Hopkin RJ, Sperry ED.",
+    "journal": "Case reports in genetics",
+    "date": "2026-12-19",
+    "abstract": "We present a rare case of a Guatemalan male born with concurrent prenatal diagnoses of Jeune, Malan, and Sotos syndromes. Prenatal ultrasound showed echogenic bowel and kidneys, shortened long bones, and bilateral talipes equinovarus. Follow-up fetal MRI revealed a bell-shaped thorax with mildly reduced total lung volume. Prenatal genetic testing revealed heterozygous pathogenic variants in <i>NSD1</i> and <i>NFIX</i>, and two pathogenic variants in <i>DYNC2H1</i>. Birth was at term (39w0d), and he exhibited clinical features of Jeune syndrome (narrow thoracic cage, respiratory insufficiency), Malan syndrome (macrocephaly, frontal bossing), and Sotos syndrome (macrocephaly). Care was redirected on the third day of life after he developed worsening cardiac dysfunction and respiratory failure. The physical features and clinical course were consistent with Jeune syndrome modified by Sotos and Malan syndromes. This unique case highlights the interaction between opposing growth syndromes. Notably, the estimated total lung volume (TLV) on fetal MRI was 63.2 mL at 33w4d, which was within one standard deviation for TLV at 33w (mean of 75.2 mL and standard deviation of 24.1 mL). Jeune syndrome phenotypically presents with pulmonary insufficiency; however, due to the potential interaction between the thoracic undergrowth of Jeune syndrome and overgrowth phenotypes of Sotos and Malan syndromes, the patient's TLV remained within the normal range. Furthermore, we discuss the importance of thorough prenatal counseling, including discussion of the low chances of survival and complex neurodevelopmental symptoms that could arise in the future given these multiple diagnoses.",
+    "ai_summary": "Gene: DYNC2H1\nFinding: Two pathogenic DYNC2H1 variants, together with heterozygous pathogenic variants in NSD1 and NFIX, were identified prenatally in a fetus with echogenic bowel and kidneys, shortened long bones, bilateral talipes equinovarus, and a bell-shaped thorax; the infant showed features of Jeune, Sotos, and Malan syndromes and died on day 3 of life from cardiac dysfunction and respiratory failure, with fetal MRI total lung volume remaining within normal range at 33w4d.\nDisease: Jeune syndrome (asphyxiating thoracic dystrophy), concurrent with Sotos and Malan syndromes",
+    "source_link": "https://doi.org/10.1155/crig/6958882",
+    "genes": [
+      "DYNC2H1"
+    ],
+    "diseases": [
+      "Jeune syndrome"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43166125",
+    "title": "Four-week hypoxic exposure induces renal transcriptomic changes associated with mitochondrial metabolic suppression and inflammatory activation, with distal convoluted tubule-associated alterations in the absence of overt histopathological changes in the mouse kidney.",
+    "authors": "Izumizaki K, Watanabe H, Uchida Y, Kawanishi K, Baba M, Kang D, Miyo K, Nakano R, Hosonuma M, Onimaru H, Yamazaki Y, Kamijo S, Yoshikawa A, Oguchi T, Izumizaki M.",
+    "journal": "The journal of physiological sciences : JPS",
+    "date": "2026-12-04",
+    "abstract": "Chronic hypoxia contributes to kidney injury, but renal transcriptomic changes preceding overt histopathological damage remain unclear. We examined renal transcriptomic and histopathological responses to 4-week hypoxia in mice. Male C57BL/6J mice were exposed to normoxia (21% O<sub>2</sub>) or hypoxia (10% O<sub>2</sub>) in transcriptomic (n = 5/group) and histopathological (n = 8/group) cohorts. Bulk RNA-seq was analyzed using Gene Ontology enrichment, Ingenuity Pathway Analysis (IPA), and CIBERSORTx deconvolution. Kidney sections underwent periodic acid-Schiff and Masson's trichrome staining and immunostaining for the thiazide-sensitive Na<sup>+</sup>-Cl<sup>-</sup> cotransporter and kidney injury molecule-1 (KIM-1). Hypoxia altered 399 genes (183 upregulated and 216 downregulated); enrichment and IPA showed extracellular matrix remodeling, mitochondrial metabolic suppression, inflammatory activation, and reduced cell cycle-related activity. Deconvolution estimated altered distal convoluted tubule (DCT)-associated transcriptomic signatures. Histopathological alterations were minimal; KIM-1 staining increased slightly. Results suggest that 4-week hypoxia induces metabolic and inflammatory responses with DCT-associated transcriptomic alterations, without overt histopathological changes.",
+    "ai_summary": "Four weeks of hypoxia (10% O2) in male C57BL/6J mice altered 399 renal genes, with enrichment analyses indicating extracellular matrix remodeling, suppressed mitochondrial metabolism, inflammatory activation, and reduced cell cycle activity. Deconvolution suggested altered distal convoluted tubule-associated transcriptomic signatures, while histopathology showed minimal changes and only slightly increased KIM-1 staining. The findings indicate that metabolic and inflammatory transcriptomic responses, including DCT-associated alterations, precede overt hypoxic kidney damage.",
+    "source_link": "https://doi.org/10.1016/j.jphyss.2026.100123",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43203006",
+    "title": "Potential role of nuclear pore proteins in intercellular transport via plasmodesmata.",
+    "authors": "Schladt TM, Miras M, Ejike JO, Pottier M, Xi L, Restrepo-Escobar A, Nakamura M, Pütz N, Haensch S, Gao C, Engelhorn J, Dickmanns M, Davis GV, Dalal A, Gombos S, Lange R, Simon R, Schulze WX, Frommer WB.",
+    "journal": "eLife",
+    "date": "2026-12-17",
+    "abstract": "Plasmodesmata (PD) mediate intercellular exchange of small molecules, RNAs, and proteins between plant cells with an apparent exclusion limit for passive non-specific transport and transport of specific cargo mediated by mediators. PD and nuclear pore complexes (NPCs) are nanometer-sized micropores with strikingly similar properties. Cargo translocation through NPC is mediated by phase-separating FG-nucleoporins (FG-NUPs). Here, bioinformatics, proteomics, and fluorescence imaging identified FG-NUPs at PD. Transient expression of GFP fusions at low and intermediate expression levels supported dual localization of 12 NUPs to NPC and PD. Structured illumination microscopy detected the transmembrane anchor NUP CPR5 close to orifices of PD. <i>cpr5</i> mutants showed reduced intercellular short-root (SHR) transport. However, transport defects cannot be excluded due to indirect effects in the mutants. Identification of FG-NUPs at PD is consistent with the recruitment of NUPs to form a PD pore gating complex, consistent with phase separation domains as diffusion barriers at PD. Further analyses will be required to determine whether NUPs in the periphery are <i>bona fide</i> PD components, accumulate at PD under certain conditions, or may serve as intermediate NPC storage.",
+    "ai_summary": "Bioinformatics, proteomics, and fluorescence imaging identified FG-nucleoporins at plasmodesmata, with 12 NUPs showing dual localization to nuclear pore complexes and plasmodesmata, and the transmembrane anchor CPR5 detected near plasmodesmal orifices. cpr5 mutants showed reduced intercellular SHR transport, though indirect effects cannot be excluded. The findings are consistent with NUPs forming a plasmodesmal pore gating complex with phase-separation domains acting as diffusion barriers, but further work is needed to confirm whether peripheral NUPs are bona fide plasmodesmal components, accumulate there under certain conditions, or serve as intermediate NPC storage.",
+    "source_link": "https://doi.org/10.7554/elife.108676",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43182358",
+    "title": "Neurogenin-3 drives glutamatergic differentiation through a distinct molecular trajectory in human iPSC-derived neurons.",
+    "authors": "Awasthi K, Strege PR, Beyder A, Howe CL.",
+    "journal": "iScience",
+    "date": "2026-12-04",
+    "abstract": "Proneural transcription factors can induce neurons from pluripotent stem cells, with NEUROG2 as a widely used benchmark for glutamatergic induction. We compared NEUROG3 and NEUROG2 induction in human iPSC-derived neural stem cells and found that NEUROG3 supported efficient differentiation to predominantly glutamatergic neurons with extensive neurite arborization. Whole-cell electrophysiology showed that both programs generated electrically excitable neurons with overlapping intrinsic properties, whereas chromatin accessibility, transcriptomics, and regulon analyses revealed divergent molecular trajectories. NEUROG3 induction produced broader homeodomain regulatory activity, reduced progenitor and gliogenic regulatory activity to below undifferentiated levels, and sustained neuronal and synaptic gene expression. By day 28, NEUROG3-induced cells formed spontaneously active neuronal networks that depended on ionotropic glutamatergic transmission and voltage-gated sodium-channel activity and exhibited a distinct burst-timing regime relative to NEUROG2-induced networks. These findings identify NEUROG3 as an alternative proneural route that yields functionally excitable neurons through a molecular trajectory distinct from that induced by NEUROG2.",
+    "ai_summary": "Comparing NEUROG3 and NEUROG2 induction in human iPSC-derived neural stem cells, NEUROG3 efficiently generated predominantly glutamatergic neurons with extensive neurite arborization. Both programs produced electrically excitable neurons with overlapping intrinsic properties, but chromatin accessibility, transcriptomic, and regulon analyses revealed divergent molecular trajectories: NEUROG3 induction drove broader homeodomain regulatory activity, suppressed progenitor and gliogenic programs below undifferentiated levels, and sustained neuronal and synaptic gene expression. By day 28, NEUROG3-induced cells formed spontaneously active networks dependent on ionotropic glutamatergic transmission and voltage-gated sodium channels, with a distinct burst-timing regime compared to NEUROG2-induced networks, identifying NEUROG3 as an alternative proneural route to functionally excitable neurons.",
+    "source_link": "https://doi.org/10.1016/j.isci.2026.118380",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43200069",
+    "title": "The complexity of multiple rare dental anomalies in a single mouth: microcephalic osteodysplastic primordial dwarfism type II.",
+    "authors": "Bugueno IM, Jimenez-Armijo A, Hernandez M, Lamprou A, Martin C, Kawczynski M, Caravello G, Schaefer E, Huber C, Kharouf N, Manière MC, Cormier-Daire V, Bloch-Zupan A.",
+    "journal": "Orphanet journal of rare diseases",
+    "date": "2026-09-28",
+    "abstract": "<h4>Background</h4>Microcephalic osteodysplastic primordial dwarfism type II (MOPD-II) is a rare autosomal recessive disorder caused by variants in PCNT. It is characterised by severe prenatal and postnatal growth restriction, microcephaly, skeletal anomalies, and distinctive orodental features. Fewer than 150 cases have been reported worldwide and the associated oral and dental anomalies remain poorly defined.<h4>Results</h4>We present a case of MOPD-II with a novel homozygous PCNT variant (NM_006031.6:c.4522 C > T; p.Gln1508*) inherited from heterozygous parents. The patient displayed extreme growth retardation, microcephaly, skeletal dysplasia, and marked dental abnormalities, including oligodontia, microdontia, enamel hypoplasia, dentin dysplasia, and early root resorption. Dental follow-up began at 17 months of age and included clinical, radiographic, and scanning electron microscopy (SEM) analyses of prematurely exfoliated teeth. SEM revealed aprismatic enamel, dentin mineralisation defects, and abnormal odontoclastic activity. Expression studies in odontoblast-like cells derived from human dental pulp stem cells (hDPSCs), osteoblasts-like cells derived from human bone marrow stem cells (hBMSCs), and murine teeth confirmed PCNT protein localization in ameloblasts, odontoblasts, and osteoblasts during differentiation, supporting its role in tooth and bone development.<h4>Conclusion</h4>This case underscores the critical role of PCNT in craniofacial and dental development and highlights the value of early dental evaluation in MOPD-II patients. The orodental phenotype is complex and distinctive, supporting the inclusion of dental features in diagnostic criteria. This study contributes to genotype-phenotype correlation efforts and emphasizes the need for multidisciplinary management of rare skeletal dysplasias.<h4>Trial registration</h4>clinicaltrials.gov , NCT02397824; registered 25 March 2015.",
+    "ai_summary": "Gene: PCNT\nFinding: A novel homozygous PCNT nonsense variant (c.4522C>T; p.Gln1508*) was identified in a patient with complex dental anomalies (oligodontia, microdontia, enamel hypoplasia, dentin dysplasia, early root resorption), and PCNT protein was localized to ameloblasts, odontoblasts, and osteoblasts during differentiation.\nDisease: Microcephalic osteodysplastic primordial dwarfism type II (MOPD-II)",
+    "source_link": "https://doi.org/10.1186/s13023-026-04612-y",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43197865",
+    "title": "HucMSC-derived sEV-associated miR-375-3p drives potential endocrine precursor differentiation to islets via Hippo/YAP1 in diabetic mice.",
+    "authors": "Mei F, Tang G, Shi S, Xu X, Huang F, Zhang X, Qian L, Han D, Hong W, Qi Z, Li LC.",
+    "journal": "Science advances",
+    "date": "2026-12-16",
+    "abstract": "Cell-based therapies for β cell restoration face significant translational hurdles regarding safety, immune rejection, and scalability. Although mesenchymal stem cell (MSC)-derived small extracellular vesicles (sEVs) represent a promising cell-free alternative, their capacity and underlying mechanisms in stimulating endogenous islet repair remain poorly defined. Here, we demonstrate that human umbilical cord MSC (Huc-MSC)-derived sEVs effectively ameliorate hyperglycemia and preserve islet structural integrity in diabetic mice, fostering an environment permissive for β cell recovery. Single-nucleus transcriptomic profiling reveals a transitional continuum from <i>Foxj1<sup>+</sup></i> ductal cells toward endocrine progenitors, a regenerative program markedly augmented by sEV administration. Mechanistically, this prodifferentiation effect is driven by sEV-associated miR-375-3p, which directly targets and represses <i>YAP1</i>, thereby alleviating Hippo-mediated suppression of the pro-endocrine factor <i>NGN3</i>. Our findings demonstrate that MSC (Huc-MSC)-derived sEVs containing miR-375-3p engage the Hippo/YAP1 axis to activate dormant endocrine differentiation programs, establishing a scalable, cell-free paradigm for targeted β cell regeneration in diabetes.",
+    "ai_summary": "Human umbilical cord MSC-derived small extracellular vesicles lower hyperglycemia and preserve islet structure in diabetic mice, and single-nucleus transcriptomics shows they expand a regenerative transition from Foxj1+ ductal cells to endocrine progenitors. The vesicle-associated miR-375-3p drives this effect by repressing YAP1, relieving Hippo-mediated suppression of the pro-endocrine factor NGN3.",
+    "source_link": "https://doi.org/10.1126/sciadv.aei7580",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43149271",
+    "title": "Hedgehog signalling pathway: a novel therapeutic target in idiopathic pulmonary fibrosis.",
+    "authors": "Selman M, Distler J, Hood J, Pitman J, de Los Rios M.",
+    "journal": "BMJ open respiratory research",
+    "date": "2026-12-07",
+    "abstract": null,
+    "ai_summary": null,
+    "source_link": "https://doi.org/10.1136/bmjresp-2026-004483",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43080864",
+    "title": "Hedgehog signaling in selected ocular and adnexal tumors: biological roles and therapeutic advances.",
+    "authors": "Yang CH.",
+    "journal": "International journal of ophthalmology",
+    "date": "2026-11-26",
+    "abstract": "The Hedgehog signaling pathway is a key regulator of embryonic development, cell proliferation, differentiation, stemness, and tissue homeostasis, and its aberrant activation has been implicated in the development and progression of multiple ocular tumors. This review summarizes the molecular alterations, biological functions, and therapeutic relevance of Hedgehog signaling in eyelid and periocular basal cell carcinoma, sebaceous carcinoma, retinoblastoma, and ocular melanoma. Overall, the biological and clinical significance of Hedgehog signaling varies across ocular tumor types. Further studies integrating multi-omics analyses, functional validation, predictive biomarkers, and prospective clinical investigation are needed to clarify pathway dependence, mechanisms of resistance, and the therapeutic value of Hedgehog pathway targeting in ocular tumors.",
+    "ai_summary": "This review examines how aberrant Hedgehog signaling contributes to several ocular and adnexal tumors, including eyelid and periocular basal cell carcinoma, sebaceous carcinoma, retinoblastoma, and ocular melanoma. It concludes that the biological and clinical significance of the pathway differs across tumor types, and that multi-omics, functional validation, predictive biomarkers, and prospective clinical studies are still needed to clarify pathway dependence, resistance mechanisms, and the therapeutic value of targeting Hedgehog signaling in these tumors.",
+    "source_link": "https://doi.org/10.18240/ijo.2026.12.21",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43206103",
+    "title": "Loss of HNF1B drives pancreatic intraductal papillary and mucinous neoplasms (IPMN) initiation.",
+    "authors": "Lorenzo D, Marstrand-Daucé L, Chassac A, Aguilera Munoz L, Nicole P, Auwercx J, Meng L, Heidet L, Knebelmann B, Pignolet C, Doblas S, Couvineau A, Esposito I, Rebours V, Nicolle R, Cros J, Couvelard A, Haumaitre C.",
+    "journal": "Gut",
+    "date": "2026-12-17",
+    "abstract": "<h4>Background</h4>Intraductal papillary mucinous neoplasms (IPMNs) are detectable precursors of pancreatic adenocarcinoma, yet the mechanisms initiating their development remain poorly defined. Although KRAS mutations are pervasive in human IPMNs, KRAS activation in pancreatic ductal cells alone fails to recapitulate IPMN development in murine models, indicating that additional tumour-suppressive mechanisms must be overcome.<h4>Objective</h4>The objective was to determine whether loss of the transcription factor HNF1B predisposes to IPMN.<h4>Design</h4>We assessed HNF1B expression and <i>HNF1B</i>-locus methylation in resected human IPMN specimens. To model IPMN initiation, we generated mice with ductal-specific (Sox9-CreER) inactivation of <i>Hnf1b</i>, alone (HC mice) or combined with KRAS<sup>G12D</sup> (KHC mice). Ductal organoids and RNA-sequencing were used to investigate molecular mechanisms. Transcriptomic analyses were also performed on human IPMN surgical specimens. MRI from germline <i>HNF1B</i> mutation/deletion carriers was re-evaluated for IPMN prevalence.<h4>Results</h4>Human IPMNs showed loss of HNF1B by immunochemistry, with enrichment to <i>HNF1B</i>-locus methylation that increased with dysplasia grade. The KHC model recapitulated features of IPMN-like lesions development including ductal dilatation, high proliferation, papillary architecture and mucin production similar to human IPMNs. Loss of Hnf1b together with Kras activation induced functional rewiring of the pancreatic duct epithelium, loss of primary cilia, cellular reprogramming and engaged oncogenic YAP and Wnt/β-catenin signalling. Moreover, germline <i>HNF1B</i> carriers showed an increased prevalence of radiologically diagnosed branch-duct IPMNs.<h4>Conclusion</h4>HNF1B functions as a tumour-suppressive gatekeeper of pancreatic ductal cells. These findings highlight <i>HNF1B</i> inactivation as a potential biomarker and therapeutic entry point for early interception of IPMN-driven pancreatic cancer. They may also inform surveillance in HNF1B syndrome.",
+    "ai_summary": "Gene: HNF1B\nFinding: HNF1B loss (via locus methylation or ductal-specific inactivation) combined with KRASG12D drives IPMN-like lesion initiation through loss of primary cilia, cellular reprogramming, and activation of YAP and Wnt/β-catenin signalling, and germline HNF1B carriers show increased prevalence of branch-duct IPMNs.\nDisease: Intraductal papillary mucinous neoplasm (IPMN) / pancreatic adenocarcinoma precursor",
+    "source_link": "https://doi.org/10.1136/gutjnl-2025-337589",
+    "genes": [
+      "HNF1B"
+    ],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43206464",
+    "title": "Dynamic regulation of a domesticated DNA transposon-derived gene, in human germline and early embryonic development.",
+    "authors": "Bhardwaj T, Majumdar S.",
+    "journal": "NPJ systems biology and applications",
+    "date": "2026-09-08",
+    "abstract": "Embryonic development requires precise transcriptional regulation to guide transitions from totipotency to pluripotency and lineage specification. Transposable element (TE) derived genes are increasingly recognised as regulators of these processes, but the role of DNA transposon-derived factors remains poorly understood. Here, we investigate the role of THAP9, a domesticated DNA transposable element-derived gene, in human embryogenesis, primordial germ cell (PGC) development, and gametogenesis, using bulk and single-cell transcriptomic and epigenomic datasets. Epigenomic profiling at the THAP9 locus during early embryogenesis revealed progressive chromatin remodelling, consistent with roles in transcriptional reprogramming. THAP9 is selectively enriched in PGCs but transiently silenced in somatic lineages. Moreover, THAP9 transcript levels are significantly higher in germinal vesicle (GV) oocytes than in metaphase II (MII) oocytes, and expression is markedly enriched in post-meiotic spermatids, a pattern conserved across five primate species. This post-meiotic enrichment is clinically supported; THAP9 expression is reduced in testes from men with spermatocyte-arrested non-obstructive azoospermia but preserved where mature spermatids are present. These findings identify THAP9 as a germline-enriched, developmentally regulated gene with sex-specific functions in gametogenesis, advancing our understanding of how domesticated transposon-derived genes may contribute to human reproduction and embryogenesis.",
+    "ai_summary": "THAP9, a domesticated DNA transposon-derived gene, shows progressive chromatin remodelling at its locus during early embryogenesis and is selectively enriched in primordial germ cells while transiently silenced in somatic lineages. Its expression is higher in germinal vesicle than metaphase II oocytes and markedly enriched in post-meiotic spermatids across five primate species; this enrichment is reduced in testes from men with spermatocyte-arrested non-obstructive azoospermia but preserved where mature spermatids are present, indicating sex-specific roles in gametogenesis.",
+    "source_link": "https://doi.org/10.1038/s41540-026-00815-y",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "42955084",
+    "title": "Mutant ASXL1 exacerbates CALR-mutant myeloproliferative neoplasms by enhancing a distinct megakaryocyte differentiation program.",
+    "authors": "Kramer F, Riedemann M, Abera TA, Hem J, Herce A, Marneth AE, Rolles B, Englert M, Hackenbroch C, Faiz M, Papanastasiou M, Reiter AH, Carr SA, Li R, Qiu X, Hobbs GS, Fouda R, Pozdnyakova O, Miyauchi M, Nam AS, Mullally A.",
+    "journal": "The Journal of clinical investigation",
+    "date": "2026-10-29",
+    "abstract": "Additional sex combs like 1 transcriptional regulator (ASXL1), mutations confer a poor prognosis in myeloid neoplasms, including in calreticulin (CALR)-mutated myeloproliferative neoplasms (MPNs). We generated Calr-Asxl1 co-mutant mice and found more severe thrombocytosis and increased splenomegaly compared with Calr single-mutant animals. Calr-Asxl1 co-mutant megakaryocytes displayed more pronounced morphological abnormalities and enhanced emperipolesis characteristic of inflammation. Concordant with this, we observed that a differentiation trajectory directly into megakaryocytes from hematopoietic stem cells (HSCs) was more prominent in Calr-Asxl1 co-mutant mice. In this noncanonical trajectory, in which megakaryocyte-biased HSCs directly differentiated into megakaryocyte progenitors, we found upregulation of Mef2c, a key transcriptional regulator of megakaryocyte lineage commitment. Mature Calr-Asxl1 co-mutant megakaryocytes displayed an enhanced proinflammatory transcriptional state, whereas the transcriptional signature of Calr-Asxl1 co-mutant HSCs was indicative of inflammation resistance. Genotyping of transcriptomes (GoT) confirmed an activated megakaryocytic differentiation program in CALR-ASXL1 co-mutant HSCs in primary MPN human bone marrow. These findings link the enhanced severity of CALR-ASXL1 co-mutant MPNs to altered megakaryocyte differentiation and help explain some of the biological basis for the more severe MPN phenotype observed in patients.",
+    "ai_summary": "Gene: ASXL1\nFinding: In Calr-Asxl1 co-mutant mice, ASXL1 mutation worsened thrombocytosis and splenomegaly, with megakaryocytes showing greater morphological abnormalities and emperipolesis, driven by a noncanonical HSC-to-megakaryocyte differentiation trajectory with Mef2c upregulation and an enhanced proinflammatory megakaryocyte state; GoT confirmed an activated megakaryocytic program in CALR-ASXL1 co-mutant human MPN HSCs.\nDisease: CALR-mutated myeloproliferative neoplasms",
+    "source_link": "https://doi.org/10.1172/jci201732",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "42813287",
+    "title": "Genomic Yield of Long-Read Sequencing in Congenital Heart Disease.",
+    "authors": "Lesurf R, Jain A, Hanafi N, Mitina A, Yin Y, Kolla VA, Wilson J, Papaz T, Oechslin E, Yuen RKC, Mital S.",
+    "journal": "Circulation. Genomic and precision medicine",
+    "date": "2026-09-30",
+    "abstract": "<h4>Background</h4>Congenital heart disease (CHD) is the most common birth defect. Ninety percent of isolated cases remain genotype-elusive despite short-read genome sequencing (GS). Our goal was to assess genomic yield with long-read GS compared with short-read GS in CHD.<h4>Methods</h4>We performed Illumina short-read GS on 1101 CHD probands. In a subset of 46 genotype-elusive probands, we performed additional PacBio long-read GS as well as parental sequencing of 7 complete trios. We compared variant calls genome-wide, including across dark and CHD genes in samples with paired short-read and long-read GS.<h4>Results</h4>Paired analysis of the 46 probands revealed that genome-wide, long-read GS had 1.01- to 7.93-fold higher call rates of single nucleotide variants, deletions, duplications, and insertions but fewer indels and inversions compared with short-read GS. With a genome-wide sequencing depth of 18.3×, long-read GS had higher coverage for 10 Tier 1 CHD genes and dark genes, but nonuniform and low sequencing depth (<10×) in intragenic regions of 4 of these genes. Long-read GS was better able to resolve complex structural variants and the size of large repeat expansions in 59 known disease-causing regions. For example, long-read GS accurately characterized a complex de novo structural variant upstream of <i>ZEB2</i> in a CHD proband who had an extracardiac phenotype overlapping with Mowat-Wilson syndrome.<h4>Conclusions</h4>Long-read GS demonstrated higher genome-wide variant call yield compared with short-read GS, better coverage of several cardiac-relevant genes, and better resolution of complex structural variants, including tandem repeat expansions. Long-read GS may provide an option for a subset of patients with CHD who remain genotype-elusive on short-read GS.",
+    "ai_summary": "Long-read genome sequencing of 46 genotype-elusive congenital heart disease probands yielded higher genome-wide call rates for SNVs, deletions, duplications, and insertions than paired short-read sequencing, though fewer indels and inversions, and provided better coverage of 10 Tier 1 CHD genes and dark genes despite nonuniform depth. Long-read data also improved resolution of complex structural variants, including tandem repeat expansions, and identified a ZEB2 variant in a proband with an extracardiac phenotype overlapping Mowat-Wilson syndrome. Long-read GS may therefore be an option for CHD patients who remain genotype-elusive after short-read sequencing.",
+    "source_link": "https://doi.org/10.1161/circgen.125.005305",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43188213",
+    "title": "Stage-specific nanotherapeutics for glaucoma target elevated IOP, impaired aqueous-humor outflow, RGC degeneration, and fibrotic inflammation during postoperative wound healing.",
+    "authors": "Li L, Qin K, Deng X, Teng Y, Wang B, Sun H, Wang X, Zhang Z, Chen L.",
+    "journal": "Journal of nanobiotechnology",
+    "date": "2026-09-25",
+    "abstract": "Glaucoma is a chronic neurodegenerative disease in which elevated intraocular pressure (IOP), impaired aqueous-humor outflow, retinal ganglion cell (RGC) degeneration, and postoperative fibrosis may coexist or predominate at different stages. Conventional therapies are effective in many patients, but important limitations remain: topical eye drops have short ocular residence times and depend on long-term adherence, IOP reduction does not fully prevent neurodegeneration, and postoperative wound healing can compromise the success of filtration surgery. Nanomedicine provides an opportunity to align therapeutic cargo, administration route, tissue target, and duration of exposure with these distinct clinical needs. To provide a clinically oriented framework for this broad field, we organize the review by therapeutic compartment and clinical decision point rather than by nanomaterial class. We first examine nanoenabled topical, injectable, and implantable systems for durable IOP control, followed by strategies targeting the trabecular meshwork (TM) and Schlemm's canal (SC) to restore conventional aqueous-humor outflow. We next evaluate antioxidant, neurotrophic, extracellular-vesicle, nucleic-acid, and stimulus-responsive strategies for RGC protection and regeneration, followed by local nanomaterial approaches designed to modulate postoperative inflammation and fibrosis. Across these applications, the most compelling advances are those in which the material addresses a clearly defined therapeutic or delivery limitation without introducing unnecessary complexity. Major translational barriers nevertheless remain, including cumulative ocular exposure, material degradation and clearance, corneal endothelial and retinal safety, immunogenicity, batch-to-batch reproducibility, aseptic manufacturing, sterilization compatibility, storage stability, scale-dependent release kinetics, and regulatory requirements for drug-device combination products. Future development should prioritize degradable or retrievable systems, clinically relevant chronic disease models, prespecified critical quality attributes, scalable manufacturing processes, and outcome measures that integrate IOP control with structural preservation, functional benefit, and patient experience. A stage- and compartment-specific framework may therefore help shift glaucoma nanomedicine from a broad catalogue of materials toward focused, testable, and clinically translatable therapeutic strategies.",
+    "ai_summary": "This review organizes glaucoma nanomedicine by therapeutic compartment and clinical decision point rather than by nanomaterial class, covering nanoenabled topical, injectable, and implantable systems for durable IOP control; trabecular meshwork and Schlemm's canal strategies to restore aqueous-humor outflow; antioxidant, neurotrophic, extracellular-vesicle, nucleic-acid, and stimulus-responsive approaches for RGC protection and regeneration; and local nanomaterials to modulate postoperative inflammation and fibrosis. The authors argue that the strongest advances are those addressing a clearly defined therapeutic or delivery limitation without unnecessary complexity, while major translational barriers persist, including cumulative ocular exposure, material degradation and clearance, corneal endothelial and retinal safety, immunogenicity, batch reproducibility, aseptic manufacturing, sterilization compatibility, storage stability, scale-dependent release kinetics, and regulatory requirements for drug-device combination products. They recommend prioritizing degradable or retrievable systems, clinically relevant chronic disease models, prespecified critical quality attributes, scalable manufacturing, and outcome measures integrating IOP control with structural preservation, functional benefit, and patient experience.",
+    "source_link": "https://doi.org/10.1186/s12951-026-05096-5",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43206626",
+    "title": "The impact of hypoxia on cancer biology and emerging nanotherapeutic strategies for cancer treatment.",
+    "authors": "Devi N, Kaur T, Katiyar U, Sharma D.",
+    "journal": "Discover nano",
+    "date": "2026-12-18",
+    "abstract": "Tumor hypoxia is a hallmark of cancer progression that drives malignant transformation, therapeutic resistance and poor prognosis. In rapidly growing tumors, oxygen deficiency stabilises hypoxia inducible factor (HIF-1α), which orchestrates key adaptive mechanisms including metabolic reprogramming, angiogenesis, apoptotic resistance, invasion and metastasis. Under hypoxic conditions, HIF-1α is stabilized, translocates to the nucleus, dimerizes with HIF-1β, and activates the expression of hypoxia-responsive genes, including angiogenic mediators such as VEGF, thereby promoting tumour progression and angiogenesis. All these factors reinforce tumor aggressiveness and resistance to radiotherapy, chemotherapy and immunotherapy. To overcome these barriers, nanotechnology-based interventions are emerging as a promising strategy, including hypoxia activated prodrugs, metallic and carbon nanomaterials, polymeric nanocarriers and bacteria assisted nanoplatforms designed to selectively target oxygen deprived tumor niches. This review integrates molecular insights into hypoxia-HIF signalling with advances in nanotherapeutics, emphasizing their potential to reprogram the hypoxic TME, sensitize tumors to therapy and to improve clinical outcomes.Clinical trial number: Not applicable.",
+    "ai_summary": "This review describes how tumor hypoxia stabilizes HIF-1α, which dimerizes with HIF-1β and activates hypoxia-responsive genes such as VEGF, driving metabolic reprogramming, angiogenesis, apoptotic resistance, invasion, metastasis, and resistance to radiotherapy, chemotherapy, and immunotherapy. It then surveys emerging nanotherapeutic strategies—hypoxia-activated prodrugs, metallic and carbon nanomaterials, polymeric nanocarriers, and bacteria-assisted nanoplatforms—designed to target oxygen-deprived tumor niches, reprogram the hypoxic tumor microenvironment, and sensitize tumors to therapy.",
+    "source_link": "https://doi.org/10.1186/s11671-026-05221-1",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43181668",
+    "title": "The tumor perivascular microenvironment in immune regulation: mechanisms, spatial heterogeneity, and therapeutic opportunities.",
+    "authors": "Li X, Wei H, Cao D, Hou W.",
+    "journal": "Cellular oncology (Dordrecht, Netherlands)",
+    "date": "2026-09-23",
+    "abstract": "The tumor vasculature is increasingly recognized as more than a passive conduit for oxygen and nutrient delivery; it constitutes a dynamic vascular niche that actively shapes antitumor immunity and therapeutic response. Recent advances in single-cell, spatial, and functional multi-omics have revealed that vascular abnormalities regulate immune states through coordinated changes in endothelial signaling, metabolism, and architecture. Here, we propose a unified framework in which the tumor vascular niche regulates immunity through three interconnected dimensions: angiocrine education, whereby vascular- and stromal-derived signals reprogram myeloid and lymphoid cell states; metabolic exclusion, whereby endothelial metabolic rewiring, lactate accumulation, acidosis, and nutrient competition impair immune-cell fitness and function; and structural barricading, whereby pericyte loss, abnormal vascular branching, and vasculogenic mimicry restrict immune-cell trafficking and infiltration. Rather than acting independently, these mechanisms form a self-reinforcing vascular-immune circuit in which structural abnormalities intensify hypoxic and metabolic stress, metabolic perturbations reshape endothelial and stromal signaling, and angiocrine programs further reinforce immunosuppressive immune states and vascular dysfunction. We further discuss how this framework manifests across spatially specialized perivascular, hypoxic, venular, stem cell-associated, and pre-metastatic niches, generating substantial heterogeneity within and across tumor types. From a translational perspective, this integrated framework provides a basis for defining tumor vascular niche states that may inform biomarker development, patient stratification, and the rational selection of vascular normalization, metabolic intervention, and vascular-immune combination therapies. By conceptualizing the tumor vascular niche as a spatially organized and mechanistically integrated immune-regulatory system, this review provides a framework for linking vascular pathology to immune dysfunction and for guiding mechanism-informed precision oncology.",
+    "ai_summary": "This review proposes a unified framework in which the tumor vascular niche regulates antitumor immunity through three interconnected mechanisms: angiocrine education (vascular- and stromal-derived signals reprogramming myeloid and lymphoid cells), metabolic exclusion (endothelial metabolic rewiring, lactate, acidosis, and nutrient competition impairing immune-cell fitness), and structural barricading (pericyte loss, abnormal branching, and vasculogenic mimicry restricting immune-cell trafficking). These mechanisms form a self-reinforcing vascular-immune circuit that manifests heterogeneously across perivascular, hypoxic, venular, stem cell-associated, and pre-metastatic niches. The authors argue this framework can inform biomarker development, patient stratification, and rational selection of vascular normalization, metabolic, and vascular-immune combination therapies.",
+    "source_link": "https://doi.org/10.1007/s13402-026-01298-z",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "42933447",
+    "title": "Development of the Children's Oncology Group long-term follow-up guideline for cancer genetics evaluation in childhood cancer survivors.",
+    "authors": "Janardan SK, Devine A, Grieve LM, Seibel E, Villani A, Porter CC, Diller LR, Gramatges MM, Constine LS, Landier W, Bhatia S, Hudson MM, Ehrhardt MJ, Friedman DN, Turcotte LM, Nichols KE.",
+    "journal": "The Lancet. Oncology",
+    "date": "2026-10-27",
+    "abstract": "Up to 12% of childhood cancer survivors have an underlying cancer predisposition syndrome (CPS). As a result, these childhood cancer survivors are at increased risk for developing and succumbing to subsequent malignant neoplasms. Identifying childhood cancer survivors with CPS is essential to improving overall outcomes by informing tailored approaches to cancer screening, treatment, and, for some, risk-reducing interventions. Despite these potential benefits, it is often unclear which childhood cancer survivors warrant referral for genetic counselling and germline genetic testing. Using an evidence-based approach, a standardised guideline for referral for cancer genetics evaluation of childhood cancer survivors at high risk of having a CPS was developed and incorporated into the Children's Oncology Group Long-Term Follow-Up Guidelines for Survivors of Childhood, Adolescent, and Young Adult Cancers. This Policy Review details the importance, development, and anticipated impact of this new guideline. Raising awareness of this guideline is crucial to enhancing the integration of genetics into survivorship care and improving health outcomes for childhood cancer survivors with CPS.",
+    "ai_summary": "This Policy Review describes the development of an evidence-based, standardised Children's Oncology Group guideline for referring childhood cancer survivors at high risk of an underlying cancer predisposition syndrome for genetic counselling and germline testing, now incorporated into the Long-Term Follow-Up Guidelines. The authors note that up to 12% of survivors have such a syndrome and face increased risk of subsequent malignant neoplasms, and that referral criteria were previously unclear. They emphasise that raising awareness of the guideline is needed to integrate genetics into survivorship care and improve outcomes.",
+    "source_link": "https://doi.org/10.1016/s1470-2045(26)00340-2",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43189719",
+    "title": "Gut Microbiota and Dysbiosis in Neurodegenerative Diseases: Molecular Mechanisms and Therapeutic Interventions.",
+    "authors": "Wu W, Jin F, Qi P, Meng T, Li Q, Zhou Y.",
+    "journal": "MedComm",
+    "date": "2026-12-13",
+    "abstract": "Neurodegenerative diseases involve interactions among the brain, gut, immune system, and host metabolism. Growing evidence suggests that gut microbiota dysbiosis is involved in Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, and Huntington's disease, although no universal taxonomic signature has emerged. Instead, these disorders show partial functional convergence, including loss of short-chain fatty acid-associated taxa and barrier-supporting functions, together with increased inflammation, mucosal stress, and aberrant metabolic activity. Here, we synthesize disease-specific and shared microbial alterations and examine six interconnected mechanisms linking dysbiosis to neurodegeneration: altered microbial metabolites; intestinal and blood-brain barrier dysfunction; immune and neuroinflammatory dysregulation; protein misfolding and prion-like propagation; impaired autophagy-lysosomal function and programmed cell death; and oxidative stress with mitochondrial dysfunction. We further assess microbiome-derived biomarkers for early detection, stratification, and treatment monitoring and critically evaluate emerging interventions, including probiotics, postbiotics, metabolite-based therapies, fecal microbiota transplantation, dietary modulation, vagus nerve stimulation, natural products, bacteriophages, and in situ microbiome editing. Although current approaches may improve gastrointestinal symptoms, inflammation, and drug bioavailability, evidence for durable disease modification remains insufficient. Progress will require standardized longitudinal cohorts, integrated multiomics analyses, causal validation, and biomarker-guided trials to determine which microbial functions can be modified to benefit patients.",
+    "ai_summary": "This review synthesizes evidence that gut microbiota dysbiosis contributes to Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, and Huntington's disease, noting no universal taxonomic signature but partial functional convergence (loss of short-chain fatty acid-associated taxa and barrier-supporting functions, increased inflammation and mucosal stress). It examines six mechanisms linking dysbiosis to neurodegeneration—microbial metabolites, barrier dysfunction, immune/neuroinflammatory dysregulation, protein misfolding and prion-like propagation, impaired autophagy-lysosomal function and programmed cell death, and oxidative stress with mitochondrial dysfunction—and evaluates microbiome-derived biomarkers and interventions such as probiotics, postbiotics, metabolite therapies, fecal microbiota transplantation, dietary modulation, vagus nerve stimulation, natural products, bacteriophages, and in situ microbiome editing. Current interventions may improve gastrointestinal symptoms, inflammation, and drug bioavailability, but evidence for durable disease modification remains insufficient; progress requires standardized longitudinal cohorts, multiomics, causal validation, and biomarker-guided trials.",
+    "source_link": "https://doi.org/10.1002/mco2.71223",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43175978",
+    "title": "Bone Metabolism in Type 1 Diabetes Mellitus: Cumulative Damage or Discrete Windows of Vulnerability?",
+    "authors": "Gizatullina R, Akhiiarova K, Minniakhmetov I, Khusainova R, Li J, Mokrysheva N, Tyurin A.",
+    "journal": "International journal of molecular sciences",
+    "date": "2026-11-22",
+    "abstract": "Type 1 diabetes mellitus (T1DM) is traditionally considered a factor in linear, cumulative damage to bone tissue, proportional to disease duration and glycemic control. This review challenges this model, drawing on data that demonstrate an inconsistent or non-linear association between bone deficiency and glycated hemoglobin (HbA1c) and disease duration, while revealing a clear dependence on age and individual modifiers. The preclinical period, childhood and adolescence as a window for peak bone mass formation, adulthood, and therapeutic perspectives are systematically examined. The pathogenesis is based on partially independent mechanisms: hyperglycemia and glycation products as a necessary but insufficient background; dysfunction of the bone marrow mesenchymal niche with a shift in differentiation toward adipogenesis; vascular-osteogenic uncoupling via Type H vessels; and two independent endocrine pathways-direct insulin signaling in the osteoblast and resistance of the growth hormone/insulin-like growth factor-1 axis. Current evidence is compatible with puberty and the menopausal transition representing periods of increased skeletal vulnerability in type 1 diabetes, consistent with a proposed life-course model. Three testable predictions arising from the proposed model are formulated. The review proposes a reorientation of the research agenda from mechanistic, advanced glycation end-products (AGEs)-centric models to longitudinal, age-specific clinical studies.",
+    "ai_summary": "This review challenges the traditional view that type 1 diabetes causes linear, cumulative bone damage proportional to disease duration and glycemic control, noting instead an inconsistent or non-linear relationship with HbA1c and duration and a clearer dependence on age and individual modifiers. It describes partially independent pathogenic mechanisms—hyperglycemia and glycation products as a necessary but insufficient background, bone marrow mesenchymal niche dysfunction favoring adipogenesis, vascular-osteogenic uncoupling via Type H vessels, and two independent endocrine pathways (direct osteoblast insulin signaling and growth hormone/IGF-1 axis resistance). The authors propose a life-course model in which puberty and the menopausal transition are windows of increased skeletal vulnerability, formulate three testable predictions, and call for a shift from AGE-centric mechanistic research toward longitudinal, age-specific clinical studies.",
+    "source_link": "https://doi.org/10.3390/ijms272310536",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43020185",
+    "title": "There and back again: cellular uptake and bidirectional transport of nanoplastics.",
+    "authors": "Verma A, Hanna MG, Hancock WO.",
+    "journal": "NanoImpact",
+    "date": "2026-10-01",
+    "abstract": "Nanoplastics (NPs) are an emerging class of environmental contaminants that are found in our food, water and air, and have been detected at the cellular and organ levels in humans and animals. Cell culture experiments suggest that nanoplastics enter cells primarily through endocytosis, and progress through the endo-lysosomal pathway to accumulate in lysosomes. This uptake is influenced by nanoplastic surface chemistry, size, shape and presence of a protein corona. Due to their resistance to enzymatic degradation, nanoplastics may either persist in lysosomes, potentially leading to lysosomal damage, or escape into the cytosol. Long-range intracellular transport is carried out by the motor proteins kinesin and dynein moving along microtubule tracks. In vitro and cellular studies have shown that both kinesin and dynein motors can bind and transport polystyrene nanoparticles, which raises the possibility that other nanoplastics could also hijack the intracellular transport system. This long-range transport is particularly important in the context of the brain where nanoplastics could move long distances along axons and dendrites and spread to distant regions of the nervous system. This review examines current research on nanoplastic uptake and transport in cells to synthesize our current understanding of the journey nanoplastics take through the endo-lysosomal pathway and along neuronal axons.",
+    "ai_summary": "This review synthesizes current evidence on how nanoplastics enter cells, primarily via endocytosis, and traffic through the endo-lysosomal pathway, where they may persist in lysosomes (risking lysosomal damage) or escape into the cytosol. Uptake depends on particle surface chemistry, size, shape, and protein corona, and in vitro studies show polystyrene nanoparticles can bind and be transported by the motor proteins kinesin and dynein along microtubules, suggesting other nanoplastics may hijack this system. This long-range transport is especially relevant in the brain, where nanoplastics could travel along axons and dendrites to spread to distant regions of the nervous system.",
+    "source_link": "https://doi.org/10.1016/j.impact.2026.100654",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43126891",
+    "title": "TH-positive pulmonary nerve fiber-epithelial interaction promotes adipose thermogenesis in male mice.",
+    "authors": "Jiang J, Zhang A, Zhang C, Yuan L, Liang C, Yu W, Lu Z, Zhou Y, Wu W, Dong A, Wang X, Zhou D, Xu H, Du L, Han J, Zhang ZN, Luan B.",
+    "journal": "Nature communications",
+    "date": "2026-11-02",
+    "abstract": "Cold exposure activates sympathetic neurons in adipose tissue to maintain thermal homeostasis. However, whether sympathetic activation in non-adipose tissues contributes to cross-organ regulation of adipose thermogenesis remains unclear. Here, we demonstrate the activation of TH-positive pulmonary nerve fibers (TPNFs) by cold exposure, which further promotes adipose thermogenesis. Specifically, cold exposure activates TPNFs that innervate bronchial Club cells in the lung and leads to a reduction in Secretoglobin family 3A member 1 (SCGB3A1) expression via Adrenergic Receptor β2 (ADRB2). SCGB3A1, a Club cell-specific secretory factor, binds the choline transporter SLC44A2 on adipocytes to restrict choline uptake and impair thermogenic activation. Meanwhile, TPNFs activation induces NGF secretion from Club cells, which in turn strengthens TPNFs innervation of Club cells in a feedforward loop. Importantly, the stimulation of this mechanism via tracheal infusion of the ADRB2 agonist norepinephrine (NE) enhances thermogenesis in mice.",
+    "ai_summary": "Cold exposure activates TH-positive pulmonary nerve fibers that innervate bronchial Club cells, reducing SCGB3A1 secretion via ADRB2 signaling. Because SCGB3A1 normally binds SLC44A2 on adipocytes to limit choline uptake and thermogenic activation, its suppression promotes adipose thermogenesis; activated Club cells also secrete NGF, reinforcing nerve fiber innervation in a feedforward loop. Tracheal infusion of norepinephrine enhanced thermogenesis in mice, indicating a lung-adipose cross-organ axis.",
+    "source_link": "https://doi.org/10.1038/s41467-026-79317-8",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43191256",
+    "title": "Targeting microtubule dynamics with mebendazole slows disease progression in ADPKD mice.",
+    "authors": "Barron EW, Outeda P, Yao Q, Watnick TJ, Cebotaru V.",
+    "journal": "Scientific reports",
+    "date": "2026-09-11",
+    "abstract": "Autosomal dominant polycystic kidney disease (ADPKD) is the most common inherited kidney disorder and is primarily caused by mutations in <i>PKD1</i> or <i>PKD2.</i> The disease is characterized by the progressive development and enlargement of fluid-filled renal cysts over decades. Microtubules (MTs) are highly dynamic cytoskeletal structures that continuously alternate between growth and shortening to support a wide range of cellular processes, including cell proliferation. Here, we investigated whether dysregulated MT dynamics contribute to cyst formation. We demonstrate that MT dynamics are enhanced in <i>Pkd1</i>-deficient cells through activation of GSK3β, which promotes MT growth by phosphorylating end-binding protein 1 (EB1) at serine 155. Furthermore, treatment with mebendazole, an anthelmintic that disrupts MT polymerization, slowed cyst progression and improved renal function in a <i>Pkd1</i> ADPKD mouse model. These findings identify enhanced MT dynamics as a previously unrecognized mechanism contributing to ADPKD pathogenesis and suggest that mebendazole may represent a potential therapeutic strategy for this disease.",
+    "ai_summary": "Gene: PKD1\nFinding: Microtubule dynamics are enhanced in Pkd1-deficient cells via GSK3β-mediated phosphorylation of EB1 at serine 155, and mebendazole, which disrupts microtubule polymerization, slowed cyst progression and improved renal function in a Pkd1 ADPKD mouse model.\nDisease: Autosomal dominant polycystic kidney disease (ADPKD)",
+    "source_link": "https://doi.org/10.1038/s41598-026-69807-6",
+    "genes": [
+      "PKD1",
+      "PKD2"
+    ],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43172272",
+    "title": "Macrophage mechanosensing and response: Molecular mechanisms to pathophysiological implications.",
+    "authors": "Kuang K, Ni Z, Ye J, Peng D.",
+    "journal": "Medicine",
+    "date": "2026-12-01",
+    "abstract": "<h4>Background</h4>As a core component of the innate immune system, macrophages are known to sense and respond to mechanical cues in their microenvironment. The dysregulation of this mechanical signaling, termed \"mechanoimmunology,\" is closely associated with pathological processes such as fibrosis, tumor progression, and implant rejection. The objective of this review is to summarize the molecular mechanisms by which macrophages perceive mechanical stimuli and how this regulation influences their function in both physiological and pathological contexts.<h4>Methods</h4>This review is based on a synthesis of existing literature, encompassing in vitro cell studies, animal models, and clinical observations related to macrophage mechanobiology. The focus was on studies investigating macrophage responses to key mechanical signals, including matrix stiffness, fluid shear stress, and cyclic tensile force, and their downstream molecular pathways.<h4>Results</h4>Macrophages sense mechanical signals via a multilayered molecular network involving integrin-CD11b complexes, Piezo type mechanosensitive ion channel component 1 ion channels, and actin cytoskeleton remodeling. This mechanotransduction ultimately regulates macrophage polarization and secretory profiles through effectors such as the yes-associated protein/transcriptional co-activator with PDZ-binding motif transcriptional program. Key findings include: high-stiffness matrices promote a pro-fibrotic macrophage phenotype; low fluid shear stress environments induce a pro-inflammatory phenotype; and increased tumor stiffness influences the polarization of tumor-associated macrophages, contributing to an immunosuppressive tumor microenvironment.<h4>Conclusion</h4>The perception and response of macrophages to mechanical signals play a critical role in pathophysiological processes, including fibrotic diseases, atherosclerosis, and cancer. Targeting these mechanoimmunological pathways - for instance, through the development of stiffness-responsive nanocarriers or by combining mechanical signal modulation with existing immunotherapies - provides a promising theoretical basis and novel strategic insights for the clinical intervention and treatment of related diseases.",
+    "ai_summary": "This review synthesizes in vitro, animal, and clinical literature on how macrophages sense mechanical cues such as matrix stiffness, fluid shear stress, and cyclic tensile force. Mechanotransduction occurs through a multilayered network including integrin-CD11b complexes, Piezo1 ion channels, and actin cytoskeleton remodeling, which regulates macrophage polarization and secretion via effectors such as the YAP/TAZ transcriptional program. High-stiffness matrices promote a pro-fibrotic phenotype, low fluid shear stress induces a pro-inflammatory phenotype, and increased tumor stiffness drives tumor-associated macrophage polarization toward an immunosuppressive microenvironment. These mechanoimmunological pathways are implicated in fibrosis, atherosclerosis, and cancer, and targeting them (e.g., with stiffness-responsive nanocarriers or combined mechanical modulation and immunotherapy) is proposed as a therapeutic strategy.",
+    "source_link": "https://doi.org/10.1097/md.0000000000051636",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43200097",
+    "title": "Epigenome-wide association study in Asian cohort identifies novel DNA methylation markers for carotid intima-media thickness.",
+    "authors": "Tan K, Harris SE, Maddock J, Tay D, Jain PR, HELIOS Study Team, Mok SQ, Herbrard M, Schminke U, Xue CC, Goh LL, Mina TH, Teumer A, Lim WK, Leong KP, Yeo KK, Cheng CY, Sim X, Lee ES, Wardlaw JM, Völzke H, Wong A, Cox SR, Dalan R, Dehghan A, Loh M.",
+    "journal": "Clinical epigenetics",
+    "date": "2026-09-28",
+    "abstract": "<h4>Background</h4>Carotid-intima media-thickness (cIMT) predicts cardiovascular events and informs mechanistic research on cardiovascular diseases. However, cardiovascular disease research remains Eurocentric despite etiological differences across ancestries. Incorporating Asian populations, who face substantial cardiovascular disease burden with distinct etiological profiles, can enhance our understanding of cIMT biology and subclinical processes linked to CVD. This study aims to elucidate methylation-based mechanisms of cIMT by integrating DNA methylation profiling integrated with multi-omics data and Asian-tailored cIMT thresholds.<h4>Methods</h4>We conducted an epigenome-wide association study (EWAS) of cIMT using peripheral blood DNA methylation at ~ 850,000 CpG sites in the Asian Health for Life in Singapore (HELIOS) cohort (n = 1357), followed by targeted trans-ancestry meta-analysis with European cohorts (overall n = 2765). Causal inference analyses (Summary data-based Mendelian Randomisation [SMR] and colocalisation) were used to assess evidence for shared genetic signals linking methylation, cIMT, cardiovascular disease and proximal gene expression. We derived an exploratory methylation risk score (MRS) and evaluated its association with cIMT levels indicative of elevated cardiovascular risk (≥ 75th percentile for age, sex and ethnicity).<h4>Results</h4>Three novel CpG-cIMT associations were identified (P < 9.35E-07). Causal inference analyses provided evidence compatible with shared genetic signals linking cg08227773 separately to coronary artery disease risk (P<sub>SMR</sub> = 2.91E-05, coloc PP.H4 = 0.91) and to NBEAL2 (Neurobeachin-like 2) expression (P<sub>SMR</sub> = 9.13E-08, coloc PP.H4 = 0.69), a gene implicated in immune dysregulation. The exploratory MRS aggregating the three sentinel CpGs was associated with elevated cIMT in internal HELIOS evaluation (Odds Ratio = 2.75 for Q4 vs. Q1, 95% CI 1.47-5.13).<h4>Conclusions</h4>Through Asian-led discovery, this study identifies three novel DNA methylation markers for cIMT that collectively track elevated cIMT burden in an exploratory MRS analysis. Causal inference analyses linked cg08227773-NBEAL2 to coronary artery disease risk and NBEAL2 expression through a shared genetic signal, nominating this locus for further mechanistic investigation.",
+    "ai_summary": "An epigenome-wide association study in a Singaporean Asian cohort (n=1357), with trans-ancestry meta-analysis including European cohorts (total n=2765), identified three novel CpG sites associated with carotid intima-media thickness. Causal inference analyses linked the methylation site cg08227773 to NBEAL2 expression and coronary artery disease risk via a shared genetic signal, nominating this locus for mechanistic study. An exploratory methylation risk score combining the three sentinel CpGs was associated with elevated cIMT (OR 2.75 for Q4 vs Q1, 95% CI 1.47–5.13).",
+    "source_link": "https://doi.org/10.1186/s13148-026-02245-3",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43201926",
+    "title": "Microbiota-host interactions along the gut-liver axis: a narrative review of context-dependent responses in liver disease.",
+    "authors": "Li X, Jiao J.",
+    "journal": "Frontiers in microbiology",
+    "date": "2026-12-02",
+    "abstract": "The liver maintains systemic metabolic and immune homeostasis and is continuously exposed to gut-derived signals through the portal circulation. Through this connection, gut microbiota exert context-dependent effects on liver health and disease, shaped by tissue exposure, target cells and disease stage. This review integrates evidence on intestinal barriers, microbial products and metabolites, and hepatic responses, linking these mechanisms to potential therapeutic strategies. Disruption of the gut-liver axis is implicated in several liver diseases. In metabolic dysfunction-associated steatotic liver disease (MASLD), microbial signals interact with nutrient excess and lipotoxicity; in alcohol-associated liver disease (ALD), barrier disruption and impaired hepatic microbial clearance amplify ethanol-associated injury; and in hepatocellular carcinoma (HCC), these signals influence tumor promotion and antitumor immunity in the setting of underlying liver disease. These findings indicate that microbial abundance and metabolite concentrations require interpretation alongside tissue distribution and downstream host responses. By relating microbial functions to disease-specific host responses, this synthesis provides a basis for interpreting divergent findings and evaluating microbiota-directed and metabolite- or receptor-targeted interventions in defined disease settings.",
+    "ai_summary": "This narrative review synthesizes evidence on gut microbiota–host interactions along the gut–liver axis, emphasizing that microbial effects on liver health are context-dependent, shaped by tissue exposure, target cells, and disease stage. It links intestinal barrier function, microbial products and metabolites, and hepatic responses to disease-specific mechanisms: in MASLD, microbial signals interact with nutrient excess and lipotoxicity; in ALD, barrier disruption and impaired hepatic microbial clearance amplify ethanol-related injury; and in HCC, these signals influence tumor promotion and antitumor immunity against a background of underlying liver disease. The authors conclude that microbial abundance and metabolite concentrations must be interpreted alongside tissue distribution and downstream host responses, providing a framework for reconciling divergent findings and evaluating microbiota-directed or metabolite- and receptor-targeted therapies in defined disease settings.",
+    "source_link": "https://doi.org/10.3389/fmicb.2026.2006450",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43155897",
+    "title": "The gut microbiota in immunotherapy for non-small cell lung cancer: The remodeling of the immune microenvironment and microbiota intervention strategies.",
+    "authors": "Li S, Zhang Z, Zheng X, Yang X, Zong C, Han X, Liu J.",
+    "journal": "Virulence",
+    "date": "2026-12-08",
+    "abstract": "Immunotherapy for non-small cell lung cancer (NSCLC) is limited by response differences, drug resistance and immune-related adverse events (irAEs). Emerging evidence indicates that the gut microbiota modulates systemic anti-tumor immunity - particularly in the lung - via the gut-lung axis. Key microbial metabolites exert immunoregulatory effects through multiple host receptors and signaling pathways. These interactions influence the functional states of innate and adaptive immune cells, including macrophages, neutrophils, natural killer (NK) cells, dendritic cells (DCs), and T/B cells. Critically, microbiota-host crosstalk has been associated with both therapeutic efficacy and the incidence and severity of irAEs. Microbiota-targeted interventions-including dietary modulation, probiotics, prebiotics, and fecal microbiota transplantation (FMT)-hold promise for improving immunotherapeutic outcomes and mitigating toxicity; however, robust clinical validation remains pending. A mechanistic and integrative understanding of the microbiota-metabolite-immune axis is therefore essential to advance biomarker discovery and enable rational design of personalized immunotherapies for NSCLC.",
+    "ai_summary": "This review describes how the gut microbiota shapes systemic anti-tumor immunity in non-small cell lung cancer via the gut-lung axis, with microbial metabolites acting through host receptors and signaling pathways to influence innate and adaptive immune cells (macrophages, neutrophils, NK cells, dendritic cells, and T/B cells). Microbiota-host crosstalk is linked to both immunotherapy efficacy and the incidence and severity of immune-related adverse events. Microbiota-targeted strategies such as dietary modulation, probiotics, prebiotics, and fecal microbiota transplantation may improve outcomes and reduce toxicity, but robust clinical validation is still lacking.",
+    "source_link": "https://doi.org/10.1080/21505594.2026.2771697",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "42071201",
+    "title": "Cytokines and cancer-associated fibroblasts.",
+    "authors": "Hu Y, Liang J, Duan L, Zhu J, Shan G, Cheng T, Wu Y, Tan L, Zhan C.",
+    "journal": "Journal of hematology & oncology",
+    "date": "2026-05-03",
+    "abstract": "Cancer-associated fibroblast (CAF) is the dominant stromal component within the tumor microenvironment (TME), driving tumor malignancy through complex cell-to-cell communication, with cytokines serving as the fundamental communication medium. In this review, we systematically categorize cytokines into several major families-including interleukins, chemokines, growth factors, tumor necrosis factors, interferons, colony-stimulating factors, and complement system-to delineate their distinct roles in the reciprocal interactions around CAFs, tumor cells, and immune infiltrates. We explore how cytokines function as upstream signals that guide CAF activation and lineage commitment, as well as downstream effectors secreted by CAFs to promote tumor cell malignancy and reprogram the TME. Furthermore, we evaluate therapeutic strategies that target this network by reprogramming CAF functions through blockade of upstream activators or downstream mediators, and by harnessing CAFs for local cytokine delivery. Finally, we address key challenges impeding clinical translation-arising from the pleiotropy, functional redundancy, compensatory feedback loops and spatiotemporal heterogeneity that characterize cytokine signaling networks, as well as from the inherent limitations of current preclinical models-and we outline a theoretical framework for optimizing cytokine-targeted therapies in precision oncology.",
+    "ai_summary": "This review categorizes cytokines into major families (interleukins, chemokines, growth factors, TNFs, interferons, colony-stimulating factors, complement) and describes their dual roles in the tumor microenvironment: as upstream signals driving cancer-associated fibroblast (CAF) activation and lineage commitment, and as downstream effectors secreted by CAFs that promote tumor malignancy and reprogram the stroma and immune infiltrates. It evaluates therapeutic strategies targeting this network, including blockade of upstream activators or downstream mediators, reprogramming of CAF function, and engineering CAFs for local cytokine delivery. It also discusses barriers to clinical translation—cytokine pleiotropy, functional redundancy, compensatory feedback loops, spatiotemporal heterogeneity, and limitations of preclinical models—and proposes a framework for optimizing cytokine-targeted precision oncology therapies.",
+    "source_link": "https://doi.org/10.1186/s13045-026-01801-x",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "42748133",
+    "title": "From mouth to brain: Linking periodontal and peri-implant dysbiosis to systemic inflammation and neuropathology.",
+    "authors": "Cafferata EA, Schwarz F, Díaz-Zúñiga J, Kantarci A.",
+    "journal": "Periodontology 2000",
+    "date": "2026-02-01",
+    "abstract": "<h4>Background/aim</h4>Growing evidence suggests that imbalances occurring within the human microbiota and deregulation of the host immune response may play a significant role in the development of neurodegenerative diseases.<h4>Materials and methods</h4>A comprehensive narrative review of the latest experimental, clinical, and epidemiological insights was conducted to explore the associations among oral dysbiosis, including periodontitis and peri-implantitis, a low-grade inflammatory phenotype, and biological pathways that may contribute to the onset of neuroinflammation and neuropathologies.<h4>Results</h4>Periodontitis is a chronic inflammatory non-communicable disease driven by subgingival dysbiosis, increasingly linked not only to progressive bone and tooth loss but also to a broad range of systemic chronic non-communicable diseases. Indeed, the persistent burden of deregulated chronic inflammation not only exacerbates periodontal tissue destruction but also promotes a low-grade inflammatory phenotype that may predispose patients to a spectrum of degenerative diseases, such as neurodegenerative disorders. In contrast, evidence regarding peri-implantitis remains comparatively limited and indirect, although emerging data indicate potential systemic inflammatory and cognitive implications.<h4>Conclusion</h4>Elucidating the intricate interactions between oral dysbiosis, periodontal diseases, chronic inflammation, and neurodegeneration is essential for understanding oral health's systemic implications for neurodegenerative and age-related diseases. Current evidence supports an association between oral dysbiosis, chronic oral inflammation, and pathways relevant to neurodegeneration, particularly for periodontitis. However, important knowledge gaps remain, especially concerning peri-implant diseases, where human data are limited.<h4>Clinical relevance</h4>Effective management strategies targeting periodontal and peri-implant dysbiosis and restoring the immune imbalance may offer novel avenues for promoting healthy aging and preventing neuropathic morbidities.",
+    "ai_summary": "This narrative review examines how oral dysbiosis—particularly periodontitis, and to a lesser extent peri-implantitis—may contribute to systemic low-grade inflammation and neuroinflammation. Periodontitis is well established as a chronic inflammatory disease driven by subgingival dysbiosis and is increasingly linked to systemic non-communicable diseases, including neurodegenerative disorders, through persistent deregulated inflammation. Evidence for peri-implantitis is more limited and indirect, though emerging data suggest possible systemic inflammatory and cognitive effects; the authors highlight knowledge gaps, especially the scarcity of human data on peri-implant disease, and suggest that managing oral dysbiosis and immune imbalance could help prevent neuropathic morbidity.",
+    "source_link": "https://doi.org/10.1111/prd.70075",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "42889376",
+    "title": "Trawling the depths of gene regulation: transcription-factor families orchestrating immunity in teleost fish.",
+    "authors": "Rebl A, Collet B, Kyslík J, Korytář T.",
+    "journal": "Frontiers in immunology",
+    "date": "2026-10-01",
+    "abstract": "Transcription factors act as central regulators of immune responses by integrating signals from immunological pathways and translating them into cell type-specific gene-expression programmes. Dynamic networks of transcription factors and co-factors control the activation, polarisation and functional specialisation of immune cells, thereby coordinating the magnitude, timing and specificity of responses to pathogenic stimuli whilst promoting the restoration of homeostasis. Although immune-relevant transcription factors have been extensively studied in mammals, the molecular principles governing transcriptional initiation and regulation by transcription factor networks remain incompletely understood across vertebrates. This knowledge gap is particularly evident in teleost fish, which possess unique anatomical and genomic features, including lineage-specific gene duplications that have shaped immune regulatory networks. Moreover, teleosts have evolved or expanded immune-cell functions that may involve novel combinations of conserved transcription factors, potentially giving rise to regulatory modules distinct from those characterised in mammals. It remains unclear how defined immunological stimuli are translated into stimulus-specific transcriptional programmes through the coordinated action of signalling pathways, transcription factors and chromatin-associated regulatory mechanisms. This review focuses on the transcriptional regulation of immune responses in teleost fish and provides an overview of immune-relevant transcription factors involved in immediate-early and delayed primary responses, as well as secondary and lineage-specific transcriptional programmes in representative model-fish species. By integrating current knowledge from teleost models, this review aims to establish a framework for understanding immune transcriptional regulation in fish, highlight conserved and lineage-specific regulatory mechanisms and identify key challenges for future research in non-mammalian vertebrate immunology.",
+    "ai_summary": "This review examines how transcription-factor families regulate immune responses in teleost fish, a group whose lineage-specific gene duplications and expanded immune-cell functions may produce regulatory modules distinct from those in mammals. It surveys immune-relevant transcription factors involved in immediate-early and delayed primary responses, secondary responses, and lineage-specific programmes across representative model-fish species, aiming to build a framework for fish immune transcriptional regulation, highlight conserved versus lineage-specific mechanisms, and identify open questions in non-mammalian vertebrate immunology.",
+    "source_link": "https://doi.org/10.3389/fimmu.2026.1938274",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43181443",
+    "title": "The interplay between gut microbiota and macrophages.",
+    "authors": "Jiang Z, Zhu M.",
+    "journal": "Gut microbes",
+    "date": "2026-12-13",
+    "abstract": "The gut microbiota and intestinal macrophages engage in reciprocal interactions that sustain mucosal homeostasis. Microbial components and metabolites shape macrophage maturation, metabolism, inflammatory responses, barrier-supporting functions, and antimicrobial activity. In turn, macrophages sense microbial cues and limit the translocation of barrier-breaching microbes through phagocytosis, reactive oxygen species production, and support of immunoglobulin A responses. Perturbation of this interplay is implicated in inflammatory bowel disease, colorectal cancer, and intestinal infection. In these settings, disease-associated bacteria and enteric pathogens can modulate macrophage survival, inflammatory signaling, inflammasome activation, and intracellular trafficking through distinct mechanisms. This review synthesizes current evidence on microbiota-dependent regulation of intestinal macrophages, macrophage-mediated microbial containment, and the mechanisms by which specific pathogens disrupt these interactions in inflammatory bowel disease, colorectal cancer, and intestinal infections. We also discuss emerging approaches to restore mucosal homeostasis by targeting microbial factors, macrophage responses, and microbiota composition.",
+    "ai_summary": "This review examines the reciprocal relationship between gut microbiota and intestinal macrophages that maintains mucosal homeostasis. Microbial components and metabolites influence macrophage maturation, metabolism, inflammatory responses, barrier support, and antimicrobial activity, while macrophages contain barrier-breaching microbes via phagocytosis, reactive oxygen species, and support of IgA responses. Disruption of this interplay is implicated in inflammatory bowel disease, colorectal cancer, and intestinal infection, where disease-associated bacteria and pathogens alter macrophage survival, inflammatory signaling, inflammasome activation, and intracellular trafficking; the review also covers emerging strategies to restore homeostasis by targeting microbial factors, macrophage responses, and microbiota composition.",
+    "source_link": "https://doi.org/10.1080/19490976.2026.2777015",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-21"
   }
 ]
