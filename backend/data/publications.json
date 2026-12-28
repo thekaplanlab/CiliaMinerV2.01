@@ -100678,5 +100678,402 @@
       "Cilia"
     ],
     "first_seen": "2026-12-21"
+  },
+  {
+    "pmid": "43239940",
+    "title": "Clinical and molecular insights into primary ciliary dyskinesia: Genotype-phenotype correlation and protein interaction networks in an Indian retrospective cohort.",
+    "authors": "Balaji J, Barney AM, Kumar M, Christopher DJ, Isaac B, Kamath MS, Gupta R, Danda S.",
+    "journal": "Lung India : official organ of Indian Chest Society",
+    "date": "2026-10-07",
+    "abstract": "<h4>Background and objective</h4>Primary ciliary dyskinesia (PCD) is a rare genetic disorder causing defective ciliary motility, leading to chronic respiratory disease, neonatal distress, subfertility, and laterality defects. This study examines the clinical and genetic spectrum of PCD in a South Asian cohort, focusing on genotype-phenotype correlations, protein interaction effects of pathogenic variants, and the role of bioinformatics in improving molecular diagnosis.<h4>Methods</h4>We conducted a retrospective study of suspected PCD cases at a tertiary referral centre in India from 2017 to 2025, reviewing clinical, laboratory, imaging, and exome sequencing data. Protein-protein interaction (PPI) and Gene Ontology (GO) enrichment analyses were performed to assess functional convergence.<h4>Results</h4>Out of 41 individuals suspected of having PCD, 31 were molecularly confirmed. Most cases presented in childhood, while a subset presented in adulthood, often primarily with infertility. Pathogenic or likely pathogenic variants were identified in 18 genes associated with PCD, with the most common being DNAH11, DNAH9, DNAH5, and CCDC40; homozygous variants were predominant. Structural modelling indicated the preservation of global protein folds, with localised conformational deviations noted particularly in DNAH5 and DNAH11 . PPI network analysis revealed significant interaction enrichment ( P < 1 × 10 -16 ). GO analysis showed strong enrichment of cilia-related biological processes, including microtubule-based processes (-log 10 FDR = 22.96) and microtubule bundle formation (-log 10 FDR = 27.54).<h4>Conclusions</h4>This study enhances understanding of PCD variants in the Indian population and highlights the value of combining clinical evaluations with genomic and structural analyses. PPI and GO analyses reveal disrupted ciliary pathways linked to PCD.",
+    "ai_summary": "In a retrospective Indian cohort of 41 suspected primary ciliary dyskinesia cases, 31 were molecularly confirmed, with pathogenic or likely pathogenic variants in 18 PCD-associated genes—most commonly DNAH11, DNAH9, DNAH5, and CCDC40, predominantly homozygous. Most patients presented in childhood, while some presented in adulthood mainly with infertility. Structural modelling showed preserved global protein folds with localised conformational deviations, particularly in DNAH5 and DNAH11, and protein-protein interaction and Gene Ontology analyses revealed disrupted ciliary pathways, supporting combined clinical, genomic, and bioinformatic approaches to PCD diagnosis.",
+    "source_link": "https://doi.org/10.4103/lungindia.lungindia_346_26",
+    "genes": [],
+    "diseases": [
+      "Cilia",
+      "Ciliopathy",
+      "Primary ciliary dyskinesia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43218664",
+    "title": "Ciliogenesis is regulated by TRIM37 through ubiquitinating p62 and controlling the autophagy pathway.",
+    "authors": "Luo J, Zhang X, Zhao C, Zhang Y, Chen W, Wang Z, Li S, Liu Z.",
+    "journal": "Cellular and molecular life sciences : CMLS",
+    "date": "2026-09-30",
+    "abstract": "Primary cilia are microtubule-based structures that project from the cell surface and play critical roles in signal transduction and the maintenance of cellular homeostasis. Their assembly is precisely regulated by multiple cellular processes. TRIM37 is an E3 ubiquitin ligase of the class VIII subfamily of TRIM proteins, which is involved in multiple cellular processes, including tumorigenesis and centriole homeostasis; however, its biological function in ciliogenesis remains elusive. This study aimed to elucidate how the E3 ubiquitin ligase TRIM37 regulates autophagy to affect primary ciliogenesis in mammalian cells and the underlying molecular mechanism. The data indicated that TRIM37 was localized in the basal body, and its knockdown led to a significant reduction in ciliogenesis rate and cilium length in both RPE1 and HK2 cells, an effect that was independent of cell cycle alterations. Moreover, TRIM37 knockdown resulted in accumulation of LC3-II and p62, downregulation of Beclin1 and WIPI2, and suppression of autophagic initiation. By means of bafilomycin A1-mediated autophagic flux blockade and LC3-LAMP2 immunofluorescence colocalization analysis, we further confirmed that TRIM37-knockdown cells exhibited marked autophagic flux impairment, characterized by decreased autophagosome formation and defective fusion between autophagosomes and lysosomes. Functional complementation experiments showed that TRIM37's E3 ubiquitin ligase activity (required for its function) is essential for maintaining normal ciliogenesis and autophagic homeostasis. TRIM37 mediates the ubiquitination and turnover of SQSTM1/p62, thus regulating autophagic activity and ciliogenesis. Furthermore, simultaneous knockdown of TRIM37 and SQSTM1/p62 alleviated the ciliogenesis defects and autophagic abnormalities induced by TRIM37 deficiency. This study identified a novel TRIM37-SQSTM1/p62-autophagy regulatory axis that modulates mammalian ciliogenesis. This regulatory axis provides novel insights into the molecular regulatory network of ciliogenesis.",
+    "ai_summary": "Gene: TRIM37\nFinding: TRIM37 localizes to the basal body and, via its E3 ubiquitin ligase activity, ubiquitinates SQSTM1/p62 to maintain autophagic flux; TRIM37 knockdown impairs autophagosome formation and autophagosome-lysosome fusion, reducing ciliogenesis rate and cilium length, and co-knockdown of SQSTM1/p62 rescues these defects.\nDisease: Defective primary ciliogenesis and impaired autophagy (cellular phenotype)",
+    "source_link": "https://doi.org/10.1007/s00018-026-06454-0",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43222258",
+    "title": "The PC1-SIRT3 Axis Regulates Oxidative Stress, Mitochondrial Dynamics, and Cyst Growth in Autosomal Dominant Polycystic Kidney Disease.",
+    "authors": "Liu C, Liu J, Zhang Y, Verdin E, Harris PC, Li X, Wang N, Zhou JX.",
+    "journal": "Journal of the American Society of Nephrology : JASN",
+    "date": "2026-12-21",
+    "abstract": "<h4>Background</h4>Mitochondrial dysfunction is a central contributor to the pathogenesis of autosomal dominant polycystic kidney disease (ADPKD), but the mechanisms linking polycystin-1 (PC1) deficiency to impaired mitochondrial homeostasis remain poorly understood. Sirtuin 3 (SIRT3), the major mitochondrial deacetylase, regulates mitochondrial metabolism and antioxidant defense, yet its role in ADPKD was unknown.<h4>Methods</h4>SIRT3 expression was examined in human ADPKD, three ADPKD mouse models, and PKD1-mutant renal epithelial cells. The functional role of SIRT3 was evaluated using kidney-specific Pkd1/Sirt3 double-knockout mice and pharmacological activation with honokiol in ADPKD mouse models. Biochemical, molecular, and transcriptomic approaches were used to define the mechanisms by which SIRT3 regulated mitochondrial function and cyst progression.<h4>Results</h4>SIRT3 expression was consistently reduced in PKD1-mutant cells, multiple ADPKD mouse models, and human ADPKD kidneys. Kidney-specific deletion of Sirt3 accelerated cyst growth, impaired kidney function, and shortened survival, whereas honokiol significantly reduced cyst burden and preserved kidney function without detectable toxicity. Mechanistically, PC1 C-terminal tail (PC1-CTT) promoted SIRT3 transcription through interaction with PGC-1α/ERRα, whereas SIRT3 deacetylated PC1-CTT to enhance nicotinamide nucleotide transhydrogenase (NNT)-dependent NADPH production, establishing a reciprocal PC1-SIRT3 regulatory circuit. SIRT3 also deacetylated superoxide dismutase 2 to enhance antioxidant defense and mitochondrial fission factor to suppress DRP1-dependent mitochondrial fission, thereby reducing oxidative stress and restoring mitochondrial integrity. Consequently, SIRT3 activation inhibited AKT-mTOR and NF-κB signaling, suppressed cystic epithelial cell proliferation, decreased inflammatory and fibrotic responses, and partially reversed ADPKD-associated transcriptional signature.<h4>Conclusions</h4>SIRT3 was identified as a key downstream effector of PC1 and a central regulator of mitochondrial homeostasis in ADPKD. By coordinating mitochondrial redox balance, dynamics, and downstream proliferative and inflammatory signaling, SIRT3 limited cyst progression.",
+    "ai_summary": "Gene: PKD1\nFinding: PC1 deficiency reduces SIRT3 expression, and SIRT3 loss accelerates cyst growth and kidney dysfunction while SIRT3 activation (honokiol) reduces cyst burden; mechanistically PC1-CTT drives SIRT3 transcription via PGC-1α/ERRα and SIRT3 deacetylates PC1-CTT, SOD2, and MFF to restore redox balance and mitochondrial dynamics and suppress AKT-mTOR and NF-κB signaling.\nDisease: Autosomal dominant polycystic kidney disease (ADPKD)",
+    "source_link": "https://doi.org/10.1681/asn.0000001370",
+    "genes": [
+      "PKD1"
+    ],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43242260",
+    "title": "Five-Year Graft Survival of DCD Versus DBD Kidneys in Polycystic Kidney Disease: A Propensity Score-Weighted National Analysis in the KAS era.",
+    "authors": "Asassfeh A, Kimura J, Samhan L, Shaikh FN, Arpali E, Dunn T, Cooper M, Rawashdeh B.",
+    "journal": "Clinical transplantation",
+    "date": "2026-12-01",
+    "abstract": "<h4>Background</h4>Donation after circulatory death (DCD) kidneys are an increasingly used graft source in the Kidney Allocation System era, yet outcomes among recipients with polycystic kidney disease (PCKD) remain incompletely characterized. Given the generally favorable comorbidity and immunologic profiles of PCKD recipients, it is unclear whether long-term outcomes with DCD kidneys are comparable to those from donation after brain death (DBD) donors.<h4>Methods</h4>Using data from the Organ Procurement and Transplantation Network, we identified adult (≥18 years) on dialysis with deceased-donor kidney-only transplants performed for PCKD between January 1, 2015, and March 31, 2020, ensuring complete 5-year follow-up. The primary outcome was five-year death-censored graft survival (DCGS); secondary outcomes included delayed graft function (DGF) and five-year DCGS comparing recipients with PCKD to other etiologies of kidney failure. DCD and DBD recipients were compared using inverse probability of treatment weighting (IPTW) based on a propensity score that included recipient, donor, and transplant characteristics and transplant year, after multiple imputation of missing covariates, with standard errors clustered by transplant center.<h4>Results</h4>Among 3839 PCKD recipients, 2860 (74.5%) rece ived DBD and 979 (25.5%) received DCD kidneys. Unadjusted five-year DCGS was similar between DBD and DCD recipients (92.4% vs 91.4%; p = 0.31). After IPTW, all covariates were balanced (standardized mean difference <0.1), and donor type was not significantly associated with graft failure (HR 1.27; 95% CI 0.92-1.75; p = 0.15); results were consistent after propensity score matching and in models accounting for transplant center. DCD recipients had higher odds of DGF (IPTW OR 3.32; 95% CI 2.69-4.09; p < 0.001). Compared with all other etiologies combined, PCKD recipients had higher five-year death-censored graft survival (92.1% vs 88.0%; p < 0.001).<h4>Conclusions</h4>In the contemporary KAS era, five-year death-censored graft survival did not differ significantly between DCD and DBD kidneys among PCKD recipients on dialysis, although the confidence interval included a clinically meaningful increase in graft failure hazard with DCD kidneys. DCD kidneys carried a substantially higher risk of DGF. These findings support the continued use of DCD kidneys in this recipient population.",
+    "ai_summary": "Among 3,839 adult dialysis-dependent polycystic kidney disease recipients transplanted between 2015 and 2020, 25.5% received DCD kidneys. Unadjusted five-year death-censored graft survival was similar for DBD and DCD kidneys (92.4% vs 91.4%), and after inverse probability of treatment weighting the difference remained non-significant, though the confidence interval included a clinically meaningful increase in graft failure hazard with DCD kidneys. DCD kidneys carried a substantially higher risk of delayed graft function. The authors conclude these findings support continued use of DCD kidneys in this population.",
+    "source_link": "https://doi.org/10.1111/ctr.70823",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43242305",
+    "title": "Gastrointestinal Symptoms in ADPKD: Associations with Kidney-Liver Volume, Psychosocial Factors, and Dietary Patterns[1].",
+    "authors": "Ozcan SG, Ersoy Y, Tekgol NC, Sirolu S, Atli Z, Murt A, Dincer MT, Trabulus S, Seyahi N.",
+    "journal": "Journal of nephrology",
+    "date": "2026-12-26",
+    "abstract": "<h4>Background</h4>Gastrointestinal (GI) symptoms are common in autosomal dominant polycystic kidney disease (ADPKD) and are often attributed to organ enlargement, although the contribution of psychological and dietary factors remains unclear. We examined associations between GI symptoms and organ volumes, anxiety, depression, Mediterranean diet adherence, and tolvaptan use in ADPKD patients.<h4>Methods</h4>We conducted a cross-sectional study of 48 patients with ADPKD. GI symptoms were assessed with the Gastrointestinal Symptom Rating Scale (GSRS), anxiety and depression with the Hospital Anxiety and Depression Scale (HADS), and dietary patterns with the Mediterranean Diet Adherence Screener (MEDAS). Kidney and liver volumes were measured by magnetic resonance imaging and adjusted for height.<h4>Results</h4>Mean age was 44.0 ± 9.0 years, 60.4% were male, and mean estimated glomerular filtration rate was 75.0 ± 31.8 mL/min/1.73 m2. Clinically significant anxiety and depression were present in 39.6% and 41.7% of patients, respectively. Mean MEDAS score was 6.35 ± 1.94, and 50% of patients showed adequate Mediterranean diet adherence. GSRS total score was not associated with height-adjusted kidney, liver, or combined kidney-liver volume, or with MEDAS score. In contrast, GSRS total score correlated with HADS anxiety and depression scores. In multivariable analysis, only anxiety remained independently associated with GSRS total score (β = 0.025, p < 0.001). Patients receiving tolvaptan had larger kidney volumes but similar GSRS scores compared with non-users.<h4>Conclusions</h4>In ADPKD, GI symptoms were associated with anxiety but not with organ volume, highlighting the potential value of psychological assessment in comprehensive patient care.",
+    "ai_summary": "In a cross-sectional study of 48 ADPKD patients, gastrointestinal symptom severity (GSRS total score) was not associated with height-adjusted kidney, liver, or combined kidney-liver volume, nor with Mediterranean diet adherence, but did correlate with anxiety and depression scores; in multivariable analysis only anxiety remained independently associated with GI symptoms. Clinically significant anxiety and depression were present in roughly 40% of patients, suggesting psychological assessment may be valuable in ADPKD care.",
+    "source_link": "https://doi.org/10.1093/joneph/aajag320",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "42624504",
+    "title": "The Need for Clinical Diagnostic Proficiency in the Genomic Era.",
+    "authors": "Vainstein S, Chan J, March ME, Luo M, Conlin L, Glessner J, Li D, Kao C, Harr M, Menello C, Ahrens-Nicklas RC, Rand EB, Zackai EH, Guay Woodford L, Wang K, Gold JI, Gold NB, Strong A.",
+    "journal": "Pediatrics",
+    "date": "2026-08-22",
+    "abstract": null,
+    "ai_summary": null,
+    "source_link": "https://doi.org/10.1542/peds.2026-076450",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "42630042",
+    "title": "Rethinking Global Obesity Guidelines: Integrating Evidence, Equity and Precision (2014-2026).",
+    "authors": "Ricardo RR, Mateo T, Diana H, Polanco JP, David C, Alba JC, Valeria G, Camilo C, Eder H, Ricardo C, Ricardo N, Peminda C, Griebeler ML, Bartolome B.",
+    "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+    "date": "2026-08-21",
+    "abstract": "Obesity remains a global health crisis characterized by substantial heterogeneity in diagnosis, management, and policy implementation. Although numerous national and international clinical practice guidelines have been published over the past decade, their translation into evidence-based and equitable care remains inconsistent. This narrative review critically evaluates 47 obesity guidelines published between 2014 and 2026 across North America, Europe, Latin America, the Asia-Pacific region, and the World Health Organization to identify conceptual, structural, and implementation gaps that continue to fragment obesity care. Despite broad recognition of obesity as a chronic, relapsing disease, most guidelines continue to rely primarily on body mass index (BMI), with limited incorporation of accessible anthropometric measures, body composition assessment, and metabolic phenotyping. Lifestyle recommendations for nutrition, physical activity, and behavioral interventions remain largely descriptive, while access to pharmacotherapy and metabolic surgery is strongly influenced by regulatory and socioeconomic factors. Emerging advances, including GLP-1 receptor agonists, dual incretin therapies, body composition-guided assessment, and anti-stigma approaches, have been only partially incorporated into routine recommendations. Rather than redefining obesity, this review proposes a pragmatic, implementation-oriented framework that integrates scalable strategies including anthropometric risk assessment, healthy dietary patterns, physical activity, behavioral support, non-stigmatizing care, and equitable access to effective therapies with selective use of precision medicine and body composition assessment. Greater harmonization of clinical, behavioral, compositional, and policy domains is needed to achieve feasible, equitable, and sustainable improvements in metabolic and functional health outcomes.",
+    "ai_summary": "This narrative review of 47 obesity guidelines published between 2014 and 2026 across North America, Europe, Latin America, the Asia-Pacific region, and the WHO finds persistent gaps that fragment obesity care: most guidelines still rely primarily on BMI with limited use of anthropometry, body composition, and metabolic phenotyping; lifestyle recommendations remain largely descriptive; and access to pharmacotherapy and metabolic surgery is shaped by regulatory and socioeconomic factors. Emerging advances such as GLP-1 receptor agonists, dual incretin therapies, body composition-guided assessment, and anti-stigma approaches are only partially incorporated. The authors propose a pragmatic, implementation-oriented framework combining scalable strategies (anthropometric risk assessment, healthy dietary patterns, physical activity, behavioral support, non-stigmatizing care, equitable access to effective therapies) with selective precision medicine, calling for greater harmonization across clinical, behavioral, compositional, and policy domains.",
+    "source_link": "https://doi.org/10.1111/obr.70209",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43236177",
+    "title": "The centrosome linker and its emerging role in cancer.",
+    "authors": "Theotoki EI, Papavassiliou KA, Papavassiliou AG, Velentzas AD, Stravopodis DJ.",
+    "journal": "Frontiers in cell and developmental biology",
+    "date": "2026-12-09",
+    "abstract": "Centrosome, the primary microtubule-organizing center in animal cells, is responsible for proper cell polarity, motility and division. Gene mutation and/or aberrant expression of centrosomal proteins are closely linked to human pathology, including cancer. Centrosome linker, the structure connecting the two centrosomes, seems to have recently emerged as a critical oncogenic determinant, since defects in centrosome disjunction can often result in neoplastic transformation. Hitherto, there have been published an extremely limited number of centrosome-linker review articles. This necessitates the prompt and thorough investigation of all centrosome-linker protein structures, functions and roles in tumor initiation, progression and metastasis. In our review, we mainly focus on centrosome-linker architecture and composition, and their defects that are likely associated with the cell-transformation process. We, herein, aim to further illuminate the molecular mechanisms through which aberrant assembly or disassembly of the centrosome linker can cause abnormal mitosis, genomic instability and cancer.",
+    "ai_summary": "This review discusses the architecture and composition of the centrosome linker, the structure connecting the two centrosomes, and argues that defects in centrosome disjunction can drive neoplastic transformation. It highlights how aberrant assembly or disassembly of linker proteins may cause abnormal mitosis, genomic instability, and cancer, and calls for further investigation of linker protein structures and their roles in tumor initiation, progression, and metastasis.",
+    "source_link": "https://doi.org/10.3389/fcell.2026.2000789",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43219767",
+    "title": "Interpreting Kidney Volume Reduction and Infection Outcomes After Embolization in ADPKD.",
+    "authors": "Jiang Z, Liu D, Shao Y, Zhu Z, Xu J, Wang H.",
+    "journal": "Kidney international reports",
+    "date": "2026-11-19",
+    "abstract": null,
+    "ai_summary": null,
+    "source_link": "https://doi.org/10.1016/j.ekir.2026.107202",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43236236",
+    "title": "Kidney organoids: toward engineering a third option.",
+    "authors": "Zhang Y, Sun K, Jiao Y, Wang X.",
+    "journal": "Frontiers in cell and developmental biology",
+    "date": "2026-12-09",
+    "abstract": "Kidney organoid technology has become a key platform for kidney research and translational medicine, but its transition from laboratory model to clinical product has only begun. We survey progress across construction strategies, applications, and translational bottlenecks. Construction now spans defined cell sources, tunable hydrogels, bioprinting and organ-on-a-chip manufacturing, and directed differentiation, and the resulting platforms differ enough in maturity, perfusion, and scalability that platform choice should follow the application. In disease modeling, drug screening, and regenerative medicine, progress is bounded by a quantitative fact: the adult kidney contains roughly a million nephrons, current organoids tens to low hundreds, and no system yet demonstrates clinically relevant filtration, so present evidence reaches tissue engraftment and single-segment function rather than renal replacement. Among the regenerative paths, cell infusion is closest to clinical proof of concept, transplantation waits on vascularization and drainage, and <i>ex vivo</i> support is best regarded as an adjunct to dialysis. The main bottlenecks remain immature cells, batch-to-batch variability, poor vascularization, immune rejection, and the absence of dedicated regulatory frameworks, and we propose a minimum reporting standard (MIKOA) and tiered validation of organoid-based claims as concrete steps, with artificial intelligence as an instrument of standardization and process control. On that basis kidney organoids can move from <i>in vitro</i> models toward a third therapeutic option alongside dialysis and transplantation.",
+    "ai_summary": "This review surveys kidney organoid construction strategies (defined cell sources, tunable hydrogels, bioprinting, organ-on-a-chip, directed differentiation) and notes that platform choice should follow the intended application. It argues that current progress is limited by scale—adult kidneys contain roughly a million nephrons versus tens to low hundreds in organoids—and by the absence of clinically relevant filtration, so evidence supports tissue engraftment and single-segment function rather than renal replacement. Among regenerative paths, cell infusion is closest to clinical proof of concept, transplantation awaits vascularization and drainage solutions, and ex vivo support is best seen as an adjunct to dialysis; the authors propose a minimum reporting standard (MIKOA) and tiered validation of organoid-based claims, with AI aiding standardization and process control.",
+    "source_link": "https://doi.org/10.3389/fcell.2026.2048070",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43228633",
+    "title": "An in vivo hepatic extracellular vesicle biofactory enables self-assembled hepatocyte nuclear factor 4α mRNA delivery to promote liver-kidney repair.",
+    "authors": "Yang HB, Xu XW, Zhang YL, Wang J, Song J, Yang Q, Chen SJ, Zhang Y, Wu DP, Liu SS, Zhang H, Wang B, Lv LL, Liu BC, Tang TT.",
+    "journal": "Trends in biotechnology",
+    "date": "2026-12-22",
+    "abstract": "Engineered extracellular vesicles (EVs) hold great promise for therapeutic RNA delivery, but their clinical translation remains limited by complex ex vivo manufacturing and the lack of strategies for coordinated multi-organ therapy. Here, we develop the hepatic EV-based mRNA anchoring and launching (HEAL) strategy, which genetically programs the liver into an in vivo EV biofactory for endogenous production and systemic delivery of therapeutic mRNA-loaded EVs. HEAL integrates scaffold-based sorting and cargo genetic circuits to achieve efficient and selective mRNA loading into hepatic EVs. We further identify an endogenous albumin- low-density lipoprotein receptor-related protein 2 transport axis that mediates preferential liver-to-kidney EV trafficking, providing a mechanistic basis for tissue-selective delivery. In a murine model of high-fat diet-induced metabolic comorbidity, HEAL-mediated restoration of hepatocyte nuclear factor 4α re-established coordinated metabolic homeostasis across the liver and kidney, improving metabolic dysfunction and tissue injury. These findings establish a synthetic biology framework for programmable endogenous EV biofactories and coordinated multi-organ RNA therapeutics.",
+    "ai_summary": "A synthetic biology strategy (HEAL) genetically programs the liver to act as an in vivo biofactory, producing extracellular vesicles that selectively load and systemically deliver hepatocyte nuclear factor 4α mRNA. An endogenous albumin–LRP2 transport axis was identified as mediating preferential liver-to-kidney vesicle trafficking. In mice with high-fat diet-induced metabolic comorbidity, restoring HNF4α via this approach re-established coordinated liver and kidney metabolic homeostasis and reduced metabolic dysfunction and tissue injury.",
+    "source_link": "https://doi.org/10.1016/j.tibtech.2026.11.024",
+    "genes": [],
+    "diseases": [
+      "Ciliopathy"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43219651",
+    "title": "Acute Renal Intracystic Hemorrhage and Longitudinal Kidney Enlargement in Autosomal Dominant Polycystic Kidney Disease Before Dialysis Initiation.",
+    "authors": "Suwabe T, Ubara Y, Tanimizu H, Yoshimoto M, Oba Y, Mizuno H, Yamanouchi M, Inoue N, Sekine A, Tanaka K, Hasegawa E, Wada T, Sawa N.",
+    "journal": "Mayo Clinic proceedings. Innovations, quality & outcomes",
+    "date": "2026-12-12",
+    "abstract": "<h4>Objective</h4>To determine whether acute renal intracystic hemorrhage (ARIH) is associated with structural and functional disease trajectories in autosomal dominant polycystic kidney disease (ADPKD) before dialysis initiation.<h4>Patients and methods</h4>We examined the associations of height-adjusted ARIH volume (htARIH) with age and height-adjusted total kidney volume (htTKV) at dialysis initiation. We also assessed whether htARIH was associated with htTKV and estimated glomerular filtration rate (eGFR) trajectories during the 5 years before dialysis initiation.<h4>Results</h4>We enrolled 113 patients who initiated dialysis between January 1, 2014, and December 31, 2024 (37 men and 76 women; mean age, 60.1±10.5 years). The median htARIH was 29.3 mL/m (interquartile range, 9.1-70.7 mL/m). In multivariable analyses, sex, adjusted body mass index, heart rate, serum total protein, log(eGFR), and log(htARIH) were independently associated with age. Log(htARIH) was inversely correlated with age at dialysis initiation (<i>r</i>=-0.34, <i>P</i><.001). Sex, age, peritoneal dialysis, and log(htARIH) were independently associated with log(htTKV) at dialysis initiation, and log(htARIH) was positively correlated with log(htTKV) (<i>r</i>=0.43, <i>P</i><.001). Linear mixed-effects analysis reported that diastolic blood pressure and htARIH category were independently associated with longitudinal htTKV (<i>P</i><.001), whereas htARIH was not associated with longitudinal eGFR (<i>P</i>=.89).<h4>Conclusion</h4>ARIH was common in patients with ADPKD at dialysis initiation and was independently associated with younger age and greater htTKV. Greater htARIH was associated with longitudinal kidney enlargement during the preceding 5 years. These findings suggest that intracystic hemorrhage may identify a severe ADPKD phenotype with greater structural kidney enlargement and earlier progression to kidney failure.",
+    "ai_summary": "Acute renal intracystic hemorrhage was common in ADPKD patients at dialysis initiation and was independently associated with younger age at dialysis initiation and greater height-adjusted total kidney volume; greater hemorrhage volume also correlated with longitudinal kidney enlargement over the preceding 5 years, suggesting it may mark a more severe phenotype with earlier progression to kidney failure.",
+    "source_link": "https://doi.org/10.1016/j.mayocpiqo.2026.100789",
+    "genes": [],
+    "diseases": [
+      "Polycystic kidney disease"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43218482",
+    "title": "Implementing reproductive carrier screening to include diverse Asian populations: insights from Singapore.",
+    "authors": "Bylstra Y, Juann MY, Teo JX, Goh J, Choi C, Chan S, Song C, Yin Goh JC, Siew Chai NB, Lieviant JA, Toh HJ, Chan SH, Blythe R, Menezes M, Yang C, Hodgson J, Graves N, Sng J, Lim WW, Law HY, Amor DJ, Baynam G, Ky Chan J, Chan YH, Tan P, Ng I, Lim WK, Jamuar SS.",
+    "journal": "BMC medicine",
+    "date": "2026-10-07",
+    "abstract": "<h4>Background</h4>As part of Singapore's effort towards precision medicine tailored to Asian diversity, we describe the implementation of a nationwide reproductive carrier screening program. Using a customised 112-gene panel, targeting population-specific recessive genetic diseases, we outline the overall program design, and initial efforts of community and stakeholder engagement to inform culturally appropriate implementation.<h4>Methods</h4>Participants receive culturally tailored online education regarding our reproductive screening program and are provided results with genetic counselling and reproductive options. Engagement with religious leaders indicated support for the program. Community and stakeholder perspectives were assessed through questionnaires.<h4>Results</h4>Recruitment is nation-wide, and since initiation of our pilot phase in September 2024, 1,619 couples have registered interest, with 60% uptake of those deemed eligible. Among the 550 couples that have received results to date, six couples (1.0%) were identified to be at increased risk. Community questionnaire responses (n = 1,002), involving couples who participated in the program as well as the general public, indicated interest was high (59%) across the cohort but awareness, intent to participate and implications for reproductive options differed by sociodemographic factors such as ancestry and religion. Healthcare professional respondents (n = 113) acknowledged carrier screening will be routine in medical care, but report limited confidence and resources.<h4>Conclusions</h4>These early program outcomes and community engagement are guiding the implementation of expanding population-based carrier screening in Singapore, contingent on addressing practical challenges through equitable outreach and professional training.",
+    "ai_summary": "This paper describes the design and early rollout of Singapore's nationwide reproductive carrier screening program using a customised 112-gene panel targeting population-specific recessive diseases. Since the September 2024 pilot, 1,619 couples registered interest with 60% uptake among eligible couples, and of 550 couples receiving results, six (1.0%) were found to be at increased risk. Community surveys (n=1,002) showed high interest (59%) but awareness, intent to participate, and views on reproductive options varied by ancestry and religion, while healthcare professionals (n=113) expected screening to become routine but reported limited confidence and resources, pointing to the need for equitable outreach and professional training.",
+    "source_link": "https://doi.org/10.1186/s12916-026-05286-w",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43218810",
+    "title": "Informational Architecture in the Aging Brain: Tracking ΦID-Derived Neural Synergy and Redundancy in 34 910 UK Biobank Participants.",
+    "authors": "Wu X, Peng S, Guo Y, Lian Z, Yang S, Cheng Z, Becker B, Sahakian BJ, Yuan T, Feng J, Robbins TW, Luppi AI, Zhang J.",
+    "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+    "date": "2026-12-20",
+    "abstract": "Brain information processing exhibits substantial age-related changes. While traditional studies have primarily characterized brain organization using functional connectivity, which captures statistical dependencies but does not directly quantify information decomposition, we use Integrated Information Decomposition (ΦID) to quantify pairwise, time-lagged synergy and redundancy from regional BOLD signals. Using fMRI data from 34 910 UK Biobank participants, we characterize age-related changes in these ΦID-derived measures along the sensory-to-association hierarchy. Specifically, lower-order unimodal cortices exhibit decreased redundancy accompanied by increased synergy, whereas higher-order transmodal networks show accumulation of redundancy and synergy. Integrating multimodal biological and environmental data, we identify distinct biological and environmental correlates of these ΦID-derived measures. Unimodal redundancy showed associations with genomic variation implicated in neurodevelopmental processes and with environmental and lifestyle factors, whereas lower redundancy was associated with inflammation-related measures and poorer mental health in aging. Conversely, transmodal synergy showed associations with fluid intelligence, calcium channel-related genetic variation, and metabolic factors including hyperglycemia and diabetes, suggesting potential links between these ΦID-derived measures and biological processes related to cognition and metabolism. Together, these findings elucidate distinct age-related shifts in informational organization and their potential biological correlates, providing a framework for understanding how neural redundancy and synergy relate to brain aging and health.",
+    "ai_summary": "Using Integrated Information Decomposition on fMRI data from 34,910 UK Biobank participants, this study found that aging shifts brain information organization along the sensory-to-association hierarchy: lower-order unimodal cortices show decreased redundancy with increased synergy, while higher-order transmodal networks accumulate both redundancy and synergy. These measures had distinct biological and environmental correlates—unimodal redundancy linked to neurodevelopmental genomic variation and lifestyle factors, lower redundancy to inflammation and poorer mental health, and transmodal synergy to fluid intelligence, calcium channel-related genetic variation, and metabolic factors such as hyperglycemia and diabetes.",
+    "source_link": "https://doi.org/10.1002/advs.79228",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "42913649",
+    "title": "Genetic dissection of rapid proteolysis identifies TXNDC15 as a key factor of ERAD and lipid homeostasis.",
+    "authors": "Liu Y, Yaochai MY, Liu S, Alwaseem H, Birsoy K.",
+    "journal": "Cell chemical biology",
+    "date": "2026-10-22",
+    "abstract": "Biological systems face a constantly changing environment and must swiftly respond to stimuli; yet how cells sense and adapt to environmental and physiological cues is incompletely understood. Short-lived proteins can be rapidly induced upon perturbation, enabling swift activation of adaptive cellular responses. Here, leveraging genome-wide data on protein-transcript correlation, we systematically searched for rapid proteolysis substrates whose abundance reflects the activity of the underlying proteolytic machinery. Focusing on the candidate substrate ABHD2, we performed CRISPR-based genetic screens to dissect its degradation. These screens identified TXNDC15 as an essential factor in MARCHF6-mediated ER-associated protein degradation (ERAD). Mechanistically, TXNDC15 supports substrate exit and degradation from the ER via a catalysis-independent mechanism. Loss of TXNDC15 remodels the ER proteome and lipid homeostasis. Together, our work defines a missing component of ERAD and provides a generalizable strategy to decode post-translational regulatory circuits.",
+    "ai_summary": "Using genome-wide protein–transcript correlation data, the authors identified short-lived proteins whose abundance tracks proteolytic machinery activity and used the candidate substrate ABHD2 in CRISPR screens to dissect its degradation. The screens revealed TXNDC15 as an essential, catalysis-independent factor in MARCHF6-mediated ER-associated protein degradation (ERAD), supporting substrate exit from the ER and degradation; loss of TXNDC15 remodels the ER proteome and lipid homeostasis.",
+    "source_link": "https://doi.org/10.1016/j.chembiol.2026.09.021",
+    "genes": [
+      "TXNDC15"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "42960409",
+    "title": "Polyphyllin I Alleviates Alcoholic Liver Disease via Modulation of the Phosphodiesterase 6D-Cyclic Guanosine Monophosphate-Protein Kinase G Axis.",
+    "authors": "Feng H, Yuan X, Xie Y, Xia Z, Guo Z, Liu X, Li R, Wang W.",
+    "journal": "Phytotherapy research : PTR",
+    "date": "2026-10-30",
+    "abstract": "Alcoholic liver disease (ALD) is a multifaceted disorder in which oxidative injury, iron-dependent ferroptosis, steatosis, and inflammation are closely intertwined. Consequently, therapeutic strategies targeting a single pathway often produce limited clinical benefits. In this study, we identified polyphyllin I (PPI), a bioactive constituent isolated from Paris polyphylla, as a potent hepatoprotective agent that concurrently ameliorates these pathological phenotypes in ethanol-exposed hepatocytes and a murine ALD model. Cellular thermal shift assay (CETSA) confirmed cellular engagement between PPI and PDE6D. Mechanistically, PPI regulates PDE6D to elevate intracellular cGMP levels and subsequently activate PKG signaling. Genetic perturbation experiments revealed that PDE6D exacerbates ethanol-induced hepatocyte ferroptosis via cGMP downregulation, and the hepatoprotective effects of PPI could be recapitulated by the PDE6D degrader TMX-4100. Downstream of PKG activation, PPI simultaneously restores xCT/GPX4 expression, suppresses ACSL4-mediated lipid peroxidation to inhibit ferroptosis, promotes NRF2 nuclear translocation to strengthen antioxidant defenses, restores autophagic flux to eliminate lipid droplets, and attenuates canonical NF-κB activation to alleviate hepatic and systemic inflammation. Pharmacological inhibition of PKG abrogated all four aforementioned effects, verifying pathway dependency. These findings establish PDE6D as a druggable vulnerability in ALD and suggest that PPI simultaneously suppresses ferroptosis and reprograms metabolic and immune homeostasis through the PDE6D-cGMP-PKG axis.",
+    "ai_summary": "Gene: PDE6D\nFinding: Polyphyllin I binds PDE6D to raise cGMP and activate PKG signaling, thereby restoring xCT/GPX4 expression, suppressing ACSL4-mediated lipid peroxidation and ferroptosis, promoting NRF2 nuclear translocation, restoring autophagic flux, and attenuating NF-κB-driven inflammation; PDE6D knockdown or degradation (TMX-4100) recapitulated these protective effects, while PKG inhibition abolished them.\nDisease: Alcoholic liver disease",
+    "source_link": "https://doi.org/10.1002/ptr.70498",
+    "genes": [
+      "GPX4",
+      "PDE6D"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "42833608",
+    "title": "Mesenchymal stem cells and their exosomes modulate sebocyte fate and lipid-associated proteomic-lipidomic remodeling.",
+    "authors": "Adelipour M, Gab-Allah MA, Kim M, Lee S, Kim KK, Lee GS, Moon JH, Lubman DM, Kim J.",
+    "journal": "Biochimie",
+    "date": "2026-10-05",
+    "abstract": "Sebocytes regulate skin lipid production and inflammatory homeostasis, yet how mesenchymal stem cells (MSCs) and MSCs-derived exosomes reshape sebocyte function remains unclear. This study compared the effects of indirect MSCs co-culture and MSCs-derived exosome treatment on MTS-associated metabolic activity, intracellular lipid droplet accumulation, proteomic remodeling, and lipidomic profiles in sebocytes. Human sebocytes were indirectly co-cultured with bone marrow-derived MSCs using transwell inserts or treated with MSCs-derived exosomes under proliferative or low-serum, lipid accumulation-promoting conditions. MTS-associated metabolic activity was assessed using the MTS assay, intracellular lipid droplet accumulation using Nile Red staining, proteomic remodeling using label-free LC-MS/MS, and lipidomic changes using untargeted LC-MS lipidomics. Indirect MSCs co-culture reduced MTS-associated metabolic activity, particularly under low-serum conditions, while markedly increasing intracellular lipid droplet accumulation. Proteomic analysis indicated that MSCs co-culture promoted cytoskeletal, adhesion-related, and lipid-handling remodeling. Lipidomics further revealed broad lipid-class reprogramming, characterized by increased phospholipid-associated features and reduced lysophospholipid-associated features. In contrast, MSCs-derived exosomes increased MTS-associated metabolic activity under low-serum conditions, while intracellular lipid droplet accumulation remained largely comparable to control levels. Exosome treatment induced more selective proteomic changes related to proteostasis, mitochondrial adaptation, and vesicular trafficking/signaling, with limited lipidomic alterations that did not remain significant after FDR correction. MSCs co-culture and MSCs-derived exosomes exert biologically distinct effects on sebocytes. Whole MSCs co-culture drives extensive lipid-associated remodeling, whereas isolated exosomes mainly increase MTS-associated metabolic activity and induce adaptive proteomic responses, suggesting that exosomes transmit only part of the broader MSCs paracrine influence on sebocyte biology.",
+    "ai_summary": "Indirect co-culture with bone marrow-derived MSCs and treatment with MSC-derived exosomes have distinct effects on human sebocytes: whole-cell co-culture reduced MTS metabolic activity (especially under low-serum conditions) while markedly increasing intracellular lipid droplets, with proteomic shifts toward cytoskeletal, adhesion, and lipid-handling remodeling and broad lipid-class reprogramming (more phospholipid-associated, fewer lysophospholipid-associated features). Exosomes instead raised MTS metabolic activity under low-serum conditions without changing lipid droplet accumulation, producing selective proteomic changes in proteostasis, mitochondrial adaptation, and vesicular trafficking/signaling and only limited, non-significant lipidomic changes. Thus exosomes convey only part of the broader paracrine influence of MSCs on sebocyte biology.",
+    "source_link": "https://doi.org/10.1016/j.biochi.2026.10.003",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43230301",
+    "title": "Regulation of somatosensory ion channels activated by mechanical stimuli.",
+    "authors": "Rohacs T.",
+    "journal": "npj biological physics and mechanics",
+    "date": "2026-08-24",
+    "abstract": "PIEZO2 mediates rapidly adapting mechanically activated currents in somatosensory neurons and is essential for light touch and proprioception. This review focuses on how cellular signaling pathways, membrane lipids, associated proteins, and the cytoskeleton regulate PIEZO2 channels and the related PIEZO1. The molecular identity of other excitatory mechanically activated cation channels in somatosensory neurons is not yet firmly established. Candidate proteins for such channels will be briefly discussed, along with the regulation of mechanically activated two-pore domain potassium channels (K2P) in the TREK subfamily, which modulate excitability in sensory neurons.",
+    "ai_summary": "This review examines how cellular signaling pathways, membrane lipids, associated proteins, and the cytoskeleton regulate the mechanically activated ion channels PIEZO2 and PIEZO1. PIEZO2 mediates rapidly adapting mechanically activated currents in somatosensory neurons and is essential for light touch and proprioception. The abstract notes that the molecular identity of other excitatory mechanically activated cation channels in somatosensory neurons remains unresolved; candidate proteins are briefly discussed, along with regulation of mechanically activated two-pore domain potassium channels (K2P) in the TREK subfamily, which modulate sensory neuron excitability.",
+    "source_link": "https://doi.org/10.1038/s44341-026-00044-8",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43224522",
+    "title": "Overcoming breast cancer drug resistance and metastasis: mechanisms and emerging therapeutic strategies.",
+    "authors": "Shichkin VP, Milković L, Javrushyan H, Aydinlik S, Pourianazar NT, Morva A, Douni E, Mitrović A, Ciribilli Y, Jesenko T, Vo TH, Trnkova L, Dietis N, Fornaguera C, Rani S.",
+    "journal": "Experimental hematology & oncology",
+    "date": "2026-12-21",
+    "abstract": "The principal mechanisms of breast cancer drug resistance include genetic and epigenetic alterations, increased drug efflux and reduced drug uptake, activation of compensatory survival pathways, redox adaptation, enhanced DNA repair, apoptosis evasion, and cellular plasticity associated with epithelial-to-mesenchymal transition and breast cancer stem-cell states. These tumor-intrinsic mechanisms are reinforced by the tumor microenvironment, including hypoxia, cancer-associated fibroblasts, immune and inflammatory cells, extracellular-matrix remodeling, and extracellular vesicle-mediated intercellular communication. The same processes that protect tumor cells from therapy can also promote invasion, dissemination, pre-metastatic niche formation, dormancy, and metastatic colonization. Conversely, adaptation to distant-organ microenvironments can generate additional resistant phenotypes, establishing a bidirectional and self-reinforcing relationship between therapeutic resistance and metastatic progression. This review integrates current evidence on the molecular and cellular mechanisms connecting breast cancer drug resistance with metastasis and evaluates emerging strategies for disrupting this relationship. Particular attention is given to transporter-directed interventions, epigenetic and signaling-pathway inhibitors, biomolecule-based therapeutics, immunotherapy, extracellular vesicle-targeted approaches, and nanomedicine-based delivery systems. Durable disease control will likely require mechanism-informed combinations guided by longitudinal molecular profiling, liquid biopsy, single-cell and spatial multi-omics, and functional patient-derived models. Targeting both resistant tumor-cell states and their microenvironmental dependencies may constrain the evolutionary routes leading to recurrence and metastatic disease.",
+    "ai_summary": "This review synthesizes evidence that breast cancer drug resistance and metastasis are driven by shared, mutually reinforcing mechanisms, including genetic and epigenetic alterations, drug efflux, compensatory survival and redox adaptation, enhanced DNA repair, apoptosis evasion, and cellular plasticity linked to epithelial-to-mesenchymal transition and stem-cell states, all reinforced by the tumor microenvironment (hypoxia, cancer-associated fibroblasts, immune cells, matrix remodeling, and extracellular vesicles). Adaptation to distant-organ microenvironments can in turn generate new resistant phenotypes, creating a bidirectional relationship between resistance and metastatic progression. The authors evaluate emerging strategies to disrupt this link—transporter-directed interventions, epigenetic and signaling inhibitors, biomolecule-based therapeutics, immunotherapy, extracellular vesicle targeting, and nanomedicine delivery—and conclude that durable control will likely require mechanism-informed combination therapies guided by longitudinal molecular profiling, liquid biopsy, single-cell and spatial multi-omics, and functional patient-derived models.",
+    "source_link": "https://doi.org/10.1186/s40164-026-00872-3",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43224475",
+    "title": "Intranasal drug delivery for neurodegenerative diseases: therapeutic opportunities across molecules, organelles, and cells.",
+    "authors": "Guan TC, Frey Ii WH, Liu M, Liu Y, Wang Q, Wu YC, Tan EK, Zhou ZD.",
+    "journal": "Molecular neurodegeneration",
+    "date": "2026-09-12",
+    "abstract": "Neurodegenerative diseases (NDDs) are a heterogeneous group of disorders characterized by progressive neuronal loss that leads to cognitive, motor, and behavioral impairment. With population aging, NDDs impose an expanding medical and socioeconomic burden, yet most available treatments remain symptomatic rather than disease modifying. Disease mechanisms are increasingly understood as multicellular processes involving neurons, astrocytes, microglia, and other cell types, which complicates target selection and limits translation from conventional models. Intranasal administration offers a noninvasive route for delivering therapeutics to the central nervous system by leveraging olfactory and trigeminal pathways and reducing dependence on blood-brain barrier penetration. This review summarizes recent advances in intranasal strategies for NDDs across diverse therapeutic classes, including peptides and proteins, small molecules and metabolic modulators, nucleic acid-based cargos, and nanocarrier enabled formulations designed to improve retention, stability, and brain deposition. We further highlight emerging organelle centered and bioengineered approaches, such as mitochondrial delivery and other cell organelle or organelle derived systems, alongside cell-based and cell-free biologics including stem cells, secretomes, and extracellular vesicles that provide multi target neuroprotective and immunomodulatory effects. Finally, we discuss key translational challenges, including limited delivery efficiency due to mucociliary clearance, uncertainty in dosing regimens, manufacturing and quality control for complex biologics and organelles, and the need for robust biomarkers and imaging readouts to confirm central target engagement. Collectively, these advances position intranasal delivery as a versatile but evolving platform for next generation interventions in NDDs.",
+    "ai_summary": "This review summarizes intranasal drug delivery as a noninvasive route to the central nervous system for neurodegenerative diseases, bypassing the blood-brain barrier via olfactory and trigeminal pathways. It covers therapeutic classes including peptides and proteins, small molecules and metabolic modulators, nucleic acid cargos, and nanocarrier formulations, as well as emerging organelle-centered approaches (such as mitochondrial delivery) and cell-based or cell-free biologics like stem cells, secretomes, and extracellular vesicles. Key translational barriers remain, including mucociliary clearance limiting delivery efficiency, uncertain dosing, manufacturing and quality control challenges for complex biologics, and the need for biomarkers and imaging to confirm central target engagement.",
+    "source_link": "https://doi.org/10.1186/s13024-026-00994-6",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43234033",
+    "title": "Spatial compartmentation of PDE4 subfamilies gates primary cilium-dependent cAMP signaling and adipogenesis.",
+    "authors": "Erdelsky MR, Loureiro AM, Delios SB, Umana MB, Mewburn JB, Maurice DH.",
+    "journal": "Cellular signalling",
+    "date": "2026-12-23",
+    "abstract": "The primary cilium (PC) is a specialized, compartmentalized signaling hub that integrates extracellular cues to regulate differentiation and metabolic homeostasis. While free fatty acid receptor 4 (FFAR4) agonism at the PC promotes adipogenesis through localized cyclic AMP (cAMP) dynamics, the spatial mechanisms and enzymatic machinery that gate this discrete organellar cAMP pool remain poorly defined. Using a PC-dependent differentiation model in murine 3T3-L1 preadipocytes, we investigated the role of phosphodiesterase 4 (PDE4) in controlling ciliary cAMP microenvironments. Real-time FRET imaging with ciliary-targeted and cytosolic biosensors demonstrated that FFAR4 agonism selectively elevates cAMP within the PC, a response uniquely and synergistically potentiated by pan-PDE4 inhibition but insulated from the cytosol. Enriched targeting of a catalytically active fusions construct (NPHP3-PDE4D2-GFP) directly to the PC explicitly antagonized FFAR4-dependent induction of adipogenic transcription factors (PPARγ, C/EBPα), confirming local hydrolytic gating of differentiation. High-resolution confocal and super-resolution (Tau-STED) immunofluorescence microscopy uncovered a highly coordinated, rigid sub-organellar PDE4 topography in which endogenous PDE4A compartmentalized near the ciliary transition zone and PDE4D localized to the basal body and daughter centriole, a spatial blueprint that was preserved in primary tissue-derived adipocyte progenitor cells (APCs). Furthermore, ciliary FFAR4-driven adipogenesis occurred independently of the PDE4B up-regulation characteristic of non-PC dependent adipogenic cocktails. Together, our findings reveal that a spatially distinct ciliary-centrosomal PDE4 axis acts as a critical negative regulator of FFAR4-dependent signaling, establishing a molecular basis for independent, organelle-specific cAMP nanodomains that dictate metabolic fate.",
+    "ai_summary": "Using FRET imaging in 3T3-L1 preadipocytes, the authors show that FFAR4 activation raises cAMP selectively within the primary cilium, and that this ciliary pool is amplified by pan-PDE4 inhibition while remaining insulated from the cytosol. Targeting catalytically active PDE4D2 to the cilium (via an NPHP3 fusion) blocked FFAR4-driven induction of PPARγ and C/EBPα, and super-resolution microscopy revealed a defined topography with PDE4A at the transition zone and PDE4D at the basal body and daughter centriole, preserved in tissue-derived adipocyte progenitors. Ciliary FFAR4-driven adipogenesis did not require the PDE4B upregulation seen with conventional adipogenic cocktails, indicating that a spatially organized ciliary-centrosomal PDE4 axis negatively gates organelle-specific cAMP signaling and metabolic fate.",
+    "source_link": "https://doi.org/10.1016/j.cellsig.2026.113085",
+    "genes": [
+      "NPHP3"
+    ],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43230632",
+    "title": "Aberrant expression of the testis kinase TSSK6 activates FAK-STAT3 signaling to promote tumorigenic growth.",
+    "authors": "Delgado M, Costello I, Potturi S, Gibbs Z, Whitehurst AW.",
+    "journal": "Molecular oncology",
+    "date": "2026-12-23",
+    "abstract": "Cancer-testis antigens (CTAs) are germ-cell-restricted proteins aberrantly expressed in diverse malignancies, yet whether these proteins contribute to tumor progression remains poorly defined. The CTA testis-specific serine kinase 6 (TSSK6) is frequently expressed in colorectal cancer (CRC), where it promotes key hallmarks of tumor progression, including anchorage-independent growth, invasion, and in vivo tumor formation. However, the signaling network by which ectopic TSSK6 drives these phenotypes has not been established. Here, we define the signaling pathways regulated by TSSK6 in CRC cells. We demonstrate that TSSK6 promotes focal adhesion kinase (FAK) activation and enhances STAT3 nuclear accumulation and transcriptional activity. Transcriptomic analyses revealed induction of gene programs enriched for extracellular matrix remodeling, cytoskeletal organization, adhesion, and motility; a subset of which are STAT3-dependent. Furthermore, disruption of FAK or STAT3 signaling abrogated anchorage-independent growth and invasive outgrowth in a spheroid model. Collectively, these findings demonstrate that aberrant expression of a germline-restricted kinase engages focal adhesion and STAT3 signaling to promote anoikis resistance and invasive behavior in CRC.",
+    "ai_summary": "Ectopic expression of the testis-specific kinase TSSK6 in colorectal cancer cells activates focal adhesion kinase (FAK) and increases STAT3 nuclear accumulation and transcriptional activity, inducing gene programs related to extracellular matrix remodeling, cytoskeletal organization, adhesion, and motility, some of which depend on STAT3. Blocking FAK or STAT3 signaling abolished anchorage-independent growth and invasive outgrowth in spheroid models, indicating that TSSK6 drives anoikis resistance and invasion through FAK-STAT3 signaling in colorectal cancer.",
+    "source_link": "https://doi.org/10.1002/1878-0261.70370",
+    "genes": [
+      "STAT3"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43136027",
+    "title": "Proliferation of pre‑existing cardiomyocytes in cardiac regeneration: Signaling pathways and preclinical therapeutic strategies (Review).",
+    "authors": "Zhang R, Lian W, Li Q, Zhang Z, Chen C.",
+    "journal": "International journal of molecular medicine",
+    "date": "2026-12-04",
+    "abstract": "The substantial loss of functional cardiomyocytes following myocardial infarction (MI) contributes to ventricular remodeling and heart failure. In adult mammals, most cardiomyocytes withdraw from the cell cycle shortly after birth, leaving the adult heart with limited endogenous regenerative capacity. A growing body of evidence suggests that the proliferation of pre‑existing cardiomyocytes, defined here as cardiomyocytes present before injury, contributes substantially to the formation of new cardiomyocytes after injury and represents a biologically plausible strategy for achieving functional cardiac regeneration. However, adult cardiomyocyte proliferation remains limited following ischemic injury, and their regenerative response is constrained by multiple factors, including cell cycle arrest, metabolic maturation and epigenetic constraints. Therefore, identifying endogenous signals that restore the proliferative potential of mature cardiomyocytes is essential to advancing regenerative therapies for MI. The present review focused on the proliferation of pre‑existing cardiomyocytes, summarized the regulatory mechanisms of canonical regenerative pathways such as Hippo, Notch and Wnt/β‑catenin and further integrated the regulatory roles of non‑coding RNAs and emerging regulatory factors. Preclinical advances in gene therapy, pharmacological therapy, protein therapy and extracellular vesicle‑based therapy targeting these mechanisms are summarized. The safe, temporally controlled and cell‑type‑specific activation of endogenous proliferative programs will be critical to translating cardiac regenerative therapies into clinical practice.",
+    "ai_summary": "This review examines how proliferation of pre-existing cardiomyocytes contributes to cardiac regeneration after myocardial infarction, noting that adult mammalian cardiomyocytes largely exit the cell cycle after birth and that their regenerative response is limited by cell cycle arrest, metabolic maturation, and epigenetic constraints. It summarizes the regulatory roles of canonical pathways (Hippo, Notch, Wnt/β-catenin), non-coding RNAs, and emerging regulatory factors, and reviews preclinical gene, pharmacological, protein, and extracellular vesicle-based therapies targeting these mechanisms. The authors conclude that safe, temporally controlled, and cell-type-specific activation of endogenous proliferative programs will be critical for clinical translation.",
+    "source_link": "https://doi.org/10.3892/ijmm.2026.6075",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43224387",
+    "title": "Helicobacter pylori regulates pro- and anti-inflammatory macrophage responses to promote bacterial survival.",
+    "authors": "Diechler S, Liesinger L, Lahnsteiner A, Wätzig P, Schittmayer M, Risch A, Posselt G, Birner-Gruenberger R, Wessler S.",
+    "journal": "Cell communication and signaling : CCS",
+    "date": "2026-10-02",
+    "abstract": "<h4>Background</h4>Helicobacter pylori (H. pylori) establishes lifelong colonization of the human gastric mucosa and promotes chronic inflammation associated with gastric cancer. Although macrophages play a central role in pathogen clearance, H. pylori persists despite sustained immune activation, suggesting perturbed macrophage responses. However, the mechanism behind this paradox remains unclear.<h4>Methodology</h4>Here, we performed a comprehensive multi-omics analysis to define how H. pylori modulates macrophage polarization and transcriptional signatures controlling immune responses. We combined quantitative RNA-seq, proteomics, and lipidomics of H. pylori infected THP-1 macrophages, complemented by confocal microscopy analysis, cytokine profiling and bacterial survival assays.<h4>Results</h4>H. pylori induced a rapid pro-inflammatory response characterized by increased cytokine and chemokine production and enhanced phagocytosis. Concurrently, macrophages underwent a metabolic shift, including increased glycolysis, lipid remodeling, and lipid droplet accumulation. Time-resolved transcriptomics revealed a dynamic transition from early NF-κB dominated inflammatory responses to later STAT3 and HIF-1α associated regulatory and metabolic programs. Early induction of TNF-α and IL-10 was followed by sustained chemotactic signaling and partial attenuation of pro-inflammatory responses. Despite persisting induction of inflammatory cytokines such as IL-1β and IL-6, macrophages failed to fully clear internalized bacteria, suggesting the establishment of a non-resolving inflammatory state. Using isogenic H. pylori mutants, we found that CagA selectively enhanced HIF-1α stabilization, IL-6 secretion and increased bacterial survival, indicating that this virulence factor promotes bacterial persistence by modulating immuno-metabolic signaling.<h4>Conclusion</h4>Our findings demonstrate that H. pylori drives temporally structured macrophage responses, transitioning from early inflammatory activation to a hybrid state that supports bacterial persistence.",
+    "ai_summary": "H. pylori infection of THP-1 macrophages triggers an early NF-κB-driven pro-inflammatory response that later shifts toward STAT3- and HIF-1α-associated regulatory and metabolic programs, including increased glycolysis, lipid remodeling, and lipid droplet accumulation. Despite sustained IL-1β and IL-6 induction, macrophages fail to clear internalized bacteria, establishing a non-resolving inflammatory state; the CagA virulence factor selectively enhances HIF-1α stabilization, IL-6 secretion, and bacterial survival, promoting persistence.",
+    "source_link": "https://doi.org/10.1186/s12964-026-03277-1",
+    "genes": [
+      "STAT3"
+    ],
+    "diseases": [],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "42866380",
+    "title": "Macrophages in non-infectious uveitis: cell origin, disease stage, evidence provenance, and therapeutic maturity.",
+    "authors": "Yue H, Lu J, Zhou Y, Xiao L, Deng Y, Peng Q, Yang Y.",
+    "journal": "Frontiers in immunology",
+    "date": "2026-09-28",
+    "abstract": "Non-infectious uveitis (NIU) comprises a heterogeneous group of immune-mediated disorders in which myeloid cells influence leukocyte entry, inflammatory amplification, tissue injury, resolution, and relapse. The conventional dichotomy of classically activated (M1) and alternatively activated (M2) macrophages does not adequately capture this functional diversity. This narrative review organizes the evidence along three complementary dimensions: cell origin, disease stage, and evidence provenance; therapeutic maturity is evaluated separately. Experimental data support distinct roles for resident retinal microglia, retinal perivascular macrophages, vitreal hyalocytes, uveal macrophages, and recruited monocyte-derived macrophages. Microglial major histocompatibility complex class II signaling appears to amplify locally restimulated T-cell responses, whereas depletion with a broad colony-stimulating factor 1 receptor inhibitor cannot be interpreted as microglia-specific. Perivascular macrophages are positioned to regulate antigen presentation and leukocyte entry at the blood-retinal barrier, but their contribution to human NIU remains poorly defined. Recruited monocyte-derived macrophages contribute to inflammatory amplification in experimental autoimmune uveitis (EAU), while reparative and persistent states remain stage dependent. Human ocular fluid and single-cell studies provide direct observations of inflammatory myeloid states but rarely establish ontogeny or causality. In ankylosing spondylitis-associated acute anterior uveitis, cluster of differentiation 14-positive and intercellular adhesion molecule 1-high (CD14+ICAM1-high) monocytes showed trained-immunity-like transcriptional, functional, epigenetic, and metabolic features, with a computationally inferred transition toward macrophage states in aqueous humor. Clinically, tumor necrosis factor blockade provides the strongest therapeutic evidence. Janus kinase inhibition has randomized phase 2 support, whereas interleukin-6, interleukin-1, P2X purinoceptor 7, chemokine, inflammasome, metabolic, and reparative strategies remain less mature or are not myeloid specific. Progress will require phenotype- and stage-matched studies that combine longitudinal ocular and blood sampling with cell-resolved biomarkers, target engagement measures, and experiments involving delayed treatment in complementary animal models.",
+    "ai_summary": "This narrative review argues that the simple M1/M2 macrophage dichotomy is inadequate for non-infectious uveitis and instead organizes evidence by cell origin, disease stage, and evidence provenance. It distinguishes roles for resident retinal microglia (whose MHC class II signaling appears to amplify locally restimulated T-cell responses, though broad CSF1R-inhibitor depletion is not microglia-specific), perivascular macrophages at the blood-retinal barrier, vitreal hyalocytes, uveal macrophages, and recruited monocyte-derived macrophages that drive inflammatory amplification in experimental autoimmune uveitis. Human ocular fluid and single-cell data directly observe inflammatory myeloid states but rarely establish ontogeny or causality; in ankylosing spondylitis-associated acute anterior uveitis, CD14+ICAM1-high monocytes show trained-immunity-like features with a computationally inferred transition toward macrophage states in aqueous humor. Therapeutically, TNF blockade has the strongest clinical evidence, JAK inhibition has randomized phase 2 support, and IL-6, IL-1, P2X7, chemokine, inflammasome, metabolic, and reparative strategies remain immature or non-myeloid-specific; the authors call for phenotype- and stage-matched longitudinal studies with cell-resolved biomarkers and target engagement measures.",
+    "source_link": "https://doi.org/10.3389/fimmu.2026.1958864",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
+  },
+  {
+    "pmid": "43218502",
+    "title": "Single-nucleus transcriptomics reveals cellular signatures of adaptive remodeling in the adult oyster nervous system after the life-history transition.",
+    "authors": "Yang S, Li Y, Sun D, Shi C, Li Q, Liu S.",
+    "journal": "BMC biology",
+    "date": "2026-09-22",
+    "abstract": "<h4>Background</h4>How nervous systems adapt to major life-history transitions remains poorly understood in indirectly developing animals. The Pacific oyster (Magallana gigas) undergoes a planktonic-to-sessile transition during metamorphosis, but functional specialization of its adult ganglia remains unresolved.<h4>Results</h4>We used single-nucleus RNA sequencing to construct cell-type atlases of the adult cerebral ganglia (CG) and visceral ganglion (VG). Comparative analyses revealed ganglion-associated differences in cellular composition and neuronal transcriptional programs. Differential expression, KEGG enrichment, and AUCell analyses showed that CG neurons were transcriptionally biased toward homeostatic and protective processes, whereas VG neurons showed higher activity of pathways related to signal modulation and effector output. These differences persisted among transcriptionally matched neuronal populations and were associated with distinct transcription factor expression patterns. Serotonergic neurons were primarily identified in the VG, whereas no corresponding population was resolved in the CG. Computational perturbation, gene regulatory network, and pseudotime analyses identified a candidate Gata3-Pitx-Uncx regulatory module associated with the 5-HT program. VG-associated metabolic glial cells also displayed transport, redox, detoxification, and amino acid metabolism-related features. Cell-cell communication, pseudotime, and cross-species cell-type similarity analyses supported their glial-like identity and suggested potential neural-support roles.<h4>Conclusions</h4>Adult oyster CG and VG exhibit distinct cellular and molecular specializations. Together with previous studies of the larval apical organ, our findings support a working model in which functional emphasis may shift toward the adult VG after metamorphosis. This model provides a testable framework for investigating nervous system adaptation across life-history transitions and guides future experimental validation.",
+    "ai_summary": "Single-nucleus RNA sequencing of adult Pacific oyster cerebral and visceral ganglia revealed distinct cellular composition and neuronal transcriptional programs: cerebral ganglion neurons were biased toward homeostatic and protective processes, while visceral ganglion neurons showed higher activity in signal modulation and effector output pathways. Serotonergic neurons were found primarily in the visceral ganglion, linked to a candidate Gata3-Pitx-Uncx regulatory module, and visceral ganglion-associated metabolic glial cells showed transport, redox, detoxification, and amino acid metabolism features suggestive of neural-support roles. The authors propose a model in which functional emphasis shifts toward the adult visceral ganglion after metamorphosis.",
+    "source_link": "https://doi.org/10.1186/s12915-026-02743-z",
+    "genes": [],
+    "diseases": [
+      "Cilia"
+    ],
+    "first_seen": "2026-12-28"
   }
 ]
